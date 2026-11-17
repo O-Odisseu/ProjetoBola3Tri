@@ -12,6 +12,7 @@ public class PlayerInteraction : MonoBehaviour
 
     private Interactables currentInteract;
     private FlamesManager torchFlame;
+    private bool torchCheck;
 
     private Camera cam;
 
@@ -20,6 +21,7 @@ public class PlayerInteraction : MonoBehaviour
     {
         cam = Camera.main;
         playerTorch.SetActive(false);
+        torchCheck = false;
     }
 
     // Update is called once per frame
@@ -46,9 +48,10 @@ public class PlayerInteraction : MonoBehaviour
                 if (currentInteract.item.fogueira)
                 {
                     playerTorch.SetActive(true);
+                    torchCheck = true;
                 }
 
-                if (currentInteract.item.tocha)
+                if (currentInteract.item.tocha && torchCheck)
                 {
                     torchFlame = hit.collider.GetComponent<FlamesManager>();
                     torchFlame.LitTorch();
