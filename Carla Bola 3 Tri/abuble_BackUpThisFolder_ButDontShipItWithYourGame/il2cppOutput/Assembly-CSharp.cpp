@@ -82,6 +82,7 @@ struct Noise_tF72374704ECBA9EC78B10AE6C08652C1A1F990BF;
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct Override_t9A106C6229E674500EB029C890196C1473395DF3;
 struct PlayerCharacterCC_tA0D74256EA53F9FBD4C79EC65C36E685550546AC;
+struct PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F;
 struct PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575;
 struct RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187;
 struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB;
@@ -108,13 +109,16 @@ IL2CPP_EXTERN_C RuntimeClass* CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9
 IL2CPP_EXTERN_C RuntimeClass* FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Graph_t4234624F96D6D723BC397ADE9C8E35CAE5C89E13_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____411687189D8A01F15B1F6FE58294D03FD26A896917F2BB6EDA6BE0B1E7DAA427_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B4392E061C0DDBCE74637C5D645676219166F376001C820C55EFB06A756A9264_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____6EAC814119EC4EC5F8F36C4C3031CB83C51F0252C42A19E73D36955FE64F63F3_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CAB3F86DAC861B025FCA136518BDC0628ED231CD253673419341D7BD44103B40_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral163DCC8E458A1FCC2E86F0FD61BE2BCE27195238;
 IL2CPP_EXTERN_C String_t* _stringLiteral334701A88AB82677D9FD245104A254134213A944;
 IL2CPP_EXTERN_C String_t* _stringLiteral378F2A2277727E3F33599E270749A10E7C2B55E1;
@@ -262,6 +266,10 @@ struct Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA
 	int32_t ___x;
 	int32_t ___z;
 };
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
 struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
 {
 	union
@@ -289,6 +297,16 @@ struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C
 struct IntPtr_t 
 {
 	void* ___m_value;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
 };
 struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
 {
@@ -323,7 +341,7 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 	};
 };
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D464_t860946F8C7ED243734E45618D2DEA4708051D88D 
+struct __StaticArrayInitTypeSizeU3D487_t819AF83162E819D38AB4CC121B464DB538184F4B 
 {
 	union
 	{
@@ -333,12 +351,12 @@ struct __StaticArrayInitTypeSizeU3D464_t860946F8C7ED243734E45618D2DEA4708051D88D
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D464_t860946F8C7ED243734E45618D2DEA4708051D88D__padding[464];
+		uint8_t __StaticArrayInitTypeSizeU3D487_t819AF83162E819D38AB4CC121B464DB538184F4B__padding[487];
 	};
 };
 #pragma pack(pop, tp)
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D504_tA13D85D70AEDC91220BAB221416745947B8642E7 
+struct __StaticArrayInitTypeSizeU3D549_tC986F51E1D8F6C26093C64B74A70FA200B7702FF 
 {
 	union
 	{
@@ -348,7 +366,7 @@ struct __StaticArrayInitTypeSizeU3D504_tA13D85D70AEDC91220BAB221416745947B8642E7
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D504_tA13D85D70AEDC91220BAB221416745947B8642E7__padding[504];
+		uint8_t __StaticArrayInitTypeSizeU3D549_tC986F51E1D8F6C26093C64B74A70FA200B7702FF__padding[549];
 	};
 };
 #pragma pack(pop, tp)
@@ -800,6 +818,24 @@ struct PlayerCharacterCC_tA0D74256EA53F9FBD4C79EC65C36E685550546AC  : public Mon
 	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___lookInput;
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___mainCamera;
 };
+struct PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* ___characterController;
+	float ___walkSpeed;
+	float ___runningSpeed;
+	float ___jumpForce;
+	float ___gravity;
+	float ___lookSensitivity;
+	float ___lookAngleLimit;
+	float ___currentMoveSpeed;
+	float ___verticalVelocity;
+	float ___lookAngle;
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___moveInput;
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___runInput;
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___jumpInput;
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___lookInput;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___mainCamera;
+};
 struct PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	float ___rayDistance;
@@ -813,8 +849,8 @@ struct PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575  : public Mon
 };
 struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D464_t860946F8C7ED243734E45618D2DEA4708051D88D ___411687189D8A01F15B1F6FE58294D03FD26A896917F2BB6EDA6BE0B1E7DAA427;
-	__StaticArrayInitTypeSizeU3D504_tA13D85D70AEDC91220BAB221416745947B8642E7 ___B4392E061C0DDBCE74637C5D645676219166F376001C820C55EFB06A756A9264;
+	__StaticArrayInitTypeSizeU3D487_t819AF83162E819D38AB4CC121B464DB538184F4B ___6EAC814119EC4EC5F8F36C4C3031CB83C51F0252C42A19E73D36955FE64F63F3;
+	__StaticArrayInitTypeSizeU3D549_tC986F51E1D8F6C26093C64B74A70FA200B7702FF ___CAB3F86DAC861B025FCA136518BDC0628ED231CD253673419341D7BD44103B40;
 };
 struct String_t_StaticFields
 {
@@ -828,6 +864,10 @@ struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 struct IntPtr_t_StaticFields
 {
 	intptr_t ___Zero;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
 };
 struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
 {
@@ -1225,6 +1265,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterVR_HandleMovement_m2751FB8DA1E0DA05D46239932061320545D65602 (PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_moveVector, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_planeNormal, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Cross_mF93A280558BCE756D13B6CC5DCD7DE8A43148987_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88 (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
@@ -1285,6 +1330,9 @@ inline void BaseTexturesOutput_1__ctor_mEB77137A1D38D06435F74D939019DB280758368A
 	((  void (*) (BaseTexturesOutput_1_t87F277802A97B710D63083DB864929A70C03A3B4*, const RuntimeMethod*))BaseTexturesOutput_1__ctor_mF831BD574D89E68FE49E008EE6B6AD04AE73A7C7_gshared)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_euler, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -1314,17 +1362,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Start_mB2F703405C1EDAE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:31>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_0;
 		L_0 = Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040(__this, Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
 		__this->___characterController = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___characterController), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:32>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:32>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_1;
 		L_1 = Component_GetComponentInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mA91C303D066164328CA44BB875DDC3EBDC9C9BC0(__this, Component_GetComponentInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mA91C303D066164328CA44BB875DDC3EBDC9C9BC0_RuntimeMethod_var);
 		__this->___mainCamera = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mainCamera), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:34>
 		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
 		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_2;
 		L_2 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
@@ -1333,7 +1381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Start_mB2F703405C1EDAE
 		L_3 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_2, _stringLiteral378F2A2277727E3F33599E270749A10E7C2B55E1, (bool)0, NULL);
 		__this->___moveInput = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___moveInput), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:35>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:35>
 		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_4;
 		L_4 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
 		NullCheck(L_4);
@@ -1341,7 +1389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Start_mB2F703405C1EDAE
 		L_5 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_4, _stringLiteral163DCC8E458A1FCC2E86F0FD61BE2BCE27195238, (bool)0, NULL);
 		__this->___runInput = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___runInput), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:36>
 		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_6;
 		L_6 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
 		NullCheck(L_6);
@@ -1349,7 +1397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Start_mB2F703405C1EDAE
 		L_7 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_6, _stringLiteral70253F929BCE7F81DF1A5A1C0900BED744E86C9C, (bool)0, NULL);
 		__this->___jumpInput = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___jumpInput), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:37>
 		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_8;
 		L_8 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
 		NullCheck(L_8);
@@ -1357,14 +1405,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Start_mB2F703405C1EDAE
 		L_9 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_8, _stringLiteralFBA9CEB43D14830BEAAF5F87C6AAAD1A8A36A67F, (bool)0, NULL);
 		__this->___lookInput = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___lookInput), (void*)L_9);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:39>
 		Cursor_set_lockState_mD81F6E5F3D86506FFB88567689A3A00A7AD242E9(1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:40>
 		Cursor_set_visible_m612FCB2E86C15F91CE2E6148D1B556667954A2B7((bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:42>
 		float L_10 = __this->___walkSpeed;
 		__this->___currentMoveSpeed = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:44>
 		return;
 	}
 }
@@ -1386,13 +1434,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_Update_m4976D48365CE6F
 	float G_B3_0 = 0.0f;
 	PlayerCharacterCC_tA0D74256EA53F9FBD4C79EC65C36E685550546AC* G_B3_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:48>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_0 = __this->___moveInput;
 		NullCheck(L_0);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF(L_0, InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:50>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2 = __this->___runInput;
 		NullCheck(L_2);
 		bool L_3;
@@ -1422,19 +1470,19 @@ IL_0028:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___currentMoveSpeed = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:51>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
 		PlayerCharacterCC_HandleMovement_m671554C342CD83234E817CBBAFC45BD8E83FDE32(__this, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:53>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_7 = __this->___lookInput;
 		NullCheck(L_7);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
 		L_8 = InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF(L_7, InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF_RuntimeMethod_var);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:54>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_1;
 		PlayerCharacterCC_HandleCamera_m0D72E315C60C144425B0E50218C3B20D75F25BD8(__this, L_9, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:55>
 		return;
 	}
 }
@@ -1444,7 +1492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleMovement_m671554
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:59>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_0);
@@ -1469,7 +1517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleMovement_m671554
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		L_12 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_10, L_11, NULL);
 		V_0 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:61>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_13 = __this->___characterController;
 		NullCheck(L_13);
 		bool L_14;
@@ -1480,7 +1528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleMovement_m671554
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:63>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_15 = __this->___jumpInput;
 		NullCheck(L_15);
 		bool L_16;
@@ -1491,7 +1539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleMovement_m671554
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:65>
 		float L_17 = __this->___jumpForce;
 		__this->___verticalVelocity = L_17;
 		goto IL_008b;
@@ -1499,14 +1547,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleMovement_m671554
 
 IL_0065:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:69>
 		__this->___verticalVelocity = (-2.0f);
 		goto IL_008b;
 	}
 
 IL_0072:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:74>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:74>
 		float L_18 = __this->___verticalVelocity;
 		float L_19 = __this->___gravity;
 		float L_20;
@@ -1516,10 +1564,10 @@ IL_0072:
 
 IL_008b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:77>
 		float L_21 = __this->___verticalVelocity;
 		(&V_0)->___y = L_21;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:79>
 		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_22 = __this->___characterController;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
 		float L_24;
@@ -1529,7 +1577,7 @@ IL_008b:
 		NullCheck(L_22);
 		int32_t L_26;
 		L_26 = CharacterController_Move_mE3F7AC1B4A2D6955980811C088B68ED3A31D2DA4(L_22, L_25, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:80>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:80>
 		return;
 	}
 }
@@ -1537,20 +1585,20 @@ IL_008b:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleCamera_m0D72E315C60C144425B0E50218C3B20D75F25BD8 (PlayerCharacterCC_tA0D74256EA53F9FBD4C79EC65C36E685550546AC* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lookVector, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:84>
 		float L_0 = __this->___lookAngle;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = ___0_lookVector;
 		float L_2 = L_1.___y;
 		float L_3 = __this->___lookSensitivity;
 		__this->___lookAngle = ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((-L_2)), L_3))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:85>
 		float L_4 = __this->___lookAngle;
 		float L_5 = __this->___lookAngleLimit;
 		float L_6 = __this->___lookAngleLimit;
 		float L_7;
 		L_7 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_4, ((-L_5)), L_6, NULL);
 		__this->___lookAngle = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:86>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = __this->___mainCamera;
 		NullCheck(L_8);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
@@ -1560,7 +1608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleCamera_m0D72E315
 		L_11 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline(L_10, (0.0f), (0.0f), NULL);
 		NullCheck(L_9);
 		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_9, L_11, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:87>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
 		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = L_12;
@@ -1576,7 +1624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleCamera_m0D72E315
 		L_19 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_14, L_18, NULL);
 		NullCheck(L_13);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_13, L_19, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:88>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:88>
 		return;
 	}
 }
@@ -1584,17 +1632,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC_HandleCamera_m0D72E315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC__ctor_mBFEF8FDA61919B2D021B75E4939DA29D727DF481 (PlayerCharacterCC_tA0D74256EA53F9FBD4C79EC65C36E685550546AC* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:11>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:11>
 		__this->___walkSpeed = (5.5f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:12>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:12>
 		__this->___runningSpeed = (9.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:13>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:13>
 		__this->___jumpForce = (8.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:14>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:14>
 		__this->___gravity = (20.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:15>
 		__this->___lookSensitivity = (0.200000003f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/character controller pog/PlayerControllerCC.cs:16>
 		__this->___lookAngleLimit = (90.0f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -1612,11 +1660,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterCC__ctor_mBFEF8FDA61919B2
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlamesManager_Start_mB630DC9BA8EB45D9364902CDAC426ED96952256D (FlamesManager_tBE5F4AAF5159B41306B76749BDA093420CA4D573* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:10>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:10>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___myFlame;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:11>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:11>
 		return;
 	}
 }
@@ -1624,11 +1672,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlamesManager_Start_mB630DC9BA8EB45D9364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlamesManager_LitTorch_mE79321CDF01F8C4A90A39B17FB79DF74A7EAB235 (FlamesManager_tBE5F4AAF5159B41306B76749BDA093420CA4D573* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:15>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___myFlame;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/FlamesManager.cs:16>
 		return;
 	}
 }
@@ -1681,35 +1729,309 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Item__ctor_m741D59B05082743C60D2F1149112
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
 // Method Definition Index: 71097
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_Start_m868A30225A3AE97C5B98644326D7D87971263C02 (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterVR_Start_m41A5D050504C4031971EB39591546B99E2606B76 (PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:22>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
-		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
-		__this->___cam = L_0;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___cam), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:23>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___playerTorch;
-		NullCheck(L_1);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:24>
-		__this->___torchCheck = (bool)0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:25>
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mA91C303D066164328CA44BB875DDC3EBDC9C9BC0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral163DCC8E458A1FCC2E86F0FD61BE2BCE27195238);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral378F2A2277727E3F33599E270749A10E7C2B55E1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral70253F929BCE7F81DF1A5A1C0900BED744E86C9C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFBA9CEB43D14830BEAAF5F87C6AAAD1A8A36A67F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:31>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_0;
+		L_0 = Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040(__this, Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
+		__this->___characterController = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___characterController), (void*)L_0);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:32>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_1;
+		L_1 = Component_GetComponentInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mA91C303D066164328CA44BB875DDC3EBDC9C9BC0(__this, Component_GetComponentInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mA91C303D066164328CA44BB875DDC3EBDC9C9BC0_RuntimeMethod_var);
+		__this->___mainCamera = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mainCamera), (void*)L_1);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:34>
+		il2cpp_codegen_runtime_class_init_inline(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var);
+		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_2;
+		L_2 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
+		NullCheck(L_2);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3;
+		L_3 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_2, _stringLiteral378F2A2277727E3F33599E270749A10E7C2B55E1, (bool)0, NULL);
+		__this->___moveInput = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___moveInput), (void*)L_3);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:35>
+		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_4;
+		L_4 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
+		NullCheck(L_4);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_5;
+		L_5 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_4, _stringLiteral163DCC8E458A1FCC2E86F0FD61BE2BCE27195238, (bool)0, NULL);
+		__this->___runInput = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___runInput), (void*)L_5);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:36>
+		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_6;
+		L_6 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
+		NullCheck(L_6);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_7;
+		L_7 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_6, _stringLiteral70253F929BCE7F81DF1A5A1C0900BED744E86C9C, (bool)0, NULL);
+		__this->___jumpInput = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___jumpInput), (void*)L_7);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:37>
+		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_8;
+		L_8 = InputSystem_get_actions_mE8D99B32AF6B8AB69DCF5DBBEC60C0F010C79B6C(NULL);
+		NullCheck(L_8);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_9;
+		L_9 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_8, _stringLiteralFBA9CEB43D14830BEAAF5F87C6AAAD1A8A36A67F, (bool)0, NULL);
+		__this->___lookInput = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lookInput), (void*)L_9);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:39>
+		Cursor_set_lockState_mD81F6E5F3D86506FFB88567689A3A00A7AD242E9(1, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:40>
+		Cursor_set_visible_m612FCB2E86C15F91CE2E6148D1B556667954A2B7((bool)0, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:42>
+		float L_10 = __this->___walkSpeed;
+		__this->___currentMoveSpeed = L_10;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:44>
 		return;
 	}
 }
 // Method Definition Index: 71098
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_Update_m950BD41999CC4730C75E4E6820D593BC3AA4291C (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterVR_Update_mC0B9F546E1BDBA422CD35B490A9545849469B7DC (PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:30>
-		PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:31>
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* G_B2_0 = NULL;
+	PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* G_B1_0 = NULL;
+	float G_B3_0 = 0.0f;
+	PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* G_B3_1 = NULL;
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:48>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_0 = __this->___moveInput;
+		NullCheck(L_0);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF(L_0, InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:50>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2 = __this->___runInput;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = InputAction_IsPressed_m40DF920F0E7D18170B62666DA2A2131AD336A301(L_2, NULL);
+		if (L_3)
+		{
+			G_B2_0 = __this;
+			goto IL_0022;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		float L_4 = __this->___walkSpeed;
+		G_B3_0 = L_4;
+		G_B3_1 = G_B1_0;
+		goto IL_0028;
+	}
+
+IL_0022:
+	{
+		float L_5 = __this->___runningSpeed;
+		G_B3_0 = L_5;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0028:
+	{
+		NullCheck(G_B3_1);
+		G_B3_1->___currentMoveSpeed = G_B3_0;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:51>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
+		PlayerCharacterVR_HandleMovement_m2751FB8DA1E0DA05D46239932061320545D65602(__this, L_6, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:53>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_7 = __this->___lookInput;
+		NullCheck(L_7);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF(L_7, InputAction_ReadValue_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m8D02BA85303ABD48D9963369E106B0C83A393FBF_RuntimeMethod_var);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:55>
 		return;
 	}
 }
 // Method Definition Index: 71099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterVR_HandleMovement_m2751FB8DA1E0DA05D46239932061320545D65602 (PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_moveVector, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:83>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___mainCamera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_1, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_2, L_3, NULL);
+		V_2 = L_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_2), NULL);
+		V_0 = L_5;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:84>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_Cross_mF93A280558BCE756D13B6CC5DCD7DE8A43148987_inline(L_6, L_7, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:85>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = ___0_moveVector;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_8, L_10, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = ___0_moveVector;
+		float L_14 = L_13.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_14, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_11, L_15, NULL);
+		float L_17 = __this->___currentMoveSpeed;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_16, L_17, NULL);
+		V_1 = L_18;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:87>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_19 = __this->___characterController;
+		NullCheck(L_19);
+		bool L_20;
+		L_20 = CharacterController_get_isGrounded_m548072EC190878925C0F97595B6C307714EFDD67(L_19, NULL);
+		if (!L_20)
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:89>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_21 = __this->___jumpInput;
+		NullCheck(L_21);
+		bool L_22;
+		L_22 = InputAction_WasPressedThisFrame_m9D3F0284EB46EEB7F720DCC96BBDF027C9B6A75F(L_21, NULL);
+		if (!L_22)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:91>
+		float L_23 = __this->___jumpForce;
+		__this->___verticalVelocity = L_23;
+		goto IL_00a4;
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:95>
+		__this->___verticalVelocity = (-2.0f);
+		goto IL_00a4;
+	}
+
+IL_008b:
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:100>
+		float L_24 = __this->___verticalVelocity;
+		float L_25 = __this->___gravity;
+		float L_26;
+		L_26 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___verticalVelocity = ((float)il2cpp_codegen_subtract(L_24, ((float)il2cpp_codegen_multiply(L_25, L_26))));
+	}
+
+IL_00a4:
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:103>
+		float L_27 = __this->___verticalVelocity;
+		(&V_1)->___y = L_27;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:104>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_28 = __this->___characterController;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_1;
+		float L_30;
+		L_30 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_29, L_30, NULL);
+		NullCheck(L_28);
+		int32_t L_32;
+		L_32 = CharacterController_Move_mE3F7AC1B4A2D6955980811C088B68ED3A31D2DA4(L_28, L_31, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:105>
+		return;
+	}
+}
+// Method Definition Index: 71100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerCharacterVR__ctor_mED9C5835E495B33366504F44E55FCBB3E37EA95F (PlayerCharacterVR_t353C8DE8867929653A05C1EB96BB82FA2DA6537F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:11>
+		__this->___walkSpeed = (5.5f);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:12>
+		__this->___runningSpeed = (9.0f);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:13>
+		__this->___jumpForce = (8.0f);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:14>
+		__this->___gravity = (20.0f);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:15>
+		__this->___lookSensitivity = (0.200000003f);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerControllerVR.cs:16>
+		__this->___lookAngleLimit = (90.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 71101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_Start_m868A30225A3AE97C5B98644326D7D87971263C02 (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:22>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		__this->___cam = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cam), (void*)L_0);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:23>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___playerTorch;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:24>
+		__this->___torchCheck = (bool)0;
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 71102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_Update_m950BD41999CC4730C75E4E6820D593BC3AA4291C (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:30>
+		PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88(__this, NULL);
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 71103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88 (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1725,7 +2047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m29
 	memset((&V_0), 0, sizeof(V_0));
 	Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* V_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:36>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -1733,7 +2055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m29
 		NullCheck(L_0);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_0, L_1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:38>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3 = __this->___cam;
 		NullCheck(L_3);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
@@ -1751,14 +2073,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m29
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:40>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_8;
 		L_8 = RaycastHit_get_collider_m84B160439BBEAB6D9E94B799F720E25C9E2D444D((&V_0), NULL);
 		NullCheck(L_8);
 		Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* L_9;
 		L_9 = Component_GetComponent_TisInteractables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA_mB6C8D520F7826578A8DF5893F564DFF39D95AB4E(L_8, Component_GetComponent_TisInteractables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA_mB6C8D520F7826578A8DF5893F564DFF39D95AB4E_RuntimeMethod_var);
 		V_1 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:42>
 		Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* L_10 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
@@ -1782,11 +2104,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m29
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:46>
 		Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* L_15 = V_1;
 		__this->___currentInteract = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentInteract), (void*)L_15);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:48>
 		Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* L_16 = __this->___currentInteract;
 		NullCheck(L_16);
 		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_17 = L_16->___item;
@@ -1798,17 +2120,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction_CheckInteractables_m29
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:50>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = __this->___playerTorch;
 		NullCheck(L_19);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_19, (bool)1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:51>
 		__this->___torchCheck = (bool)1;
 	}
 
 IL_0095:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:54>
 		Interactables_tCC0548122132F32B4EC5FB506E25B0BA443E57FA* L_20 = __this->___currentInteract;
 		NullCheck(L_20);
 		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_21 = L_20->___item;
@@ -1827,7 +2149,7 @@ IL_0095:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:56>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_24;
 		L_24 = RaycastHit_get_collider_m84B160439BBEAB6D9E94B799F720E25C9E2D444D((&V_0), NULL);
 		NullCheck(L_24);
@@ -1835,7 +2157,7 @@ IL_0095:
 		L_25 = Component_GetComponent_TisFlamesManager_tBE5F4AAF5159B41306B76749BDA093420CA4D573_m9BC88BAA0CACE69884BFEE7B687AB3E48BA79ED3(L_24, Component_GetComponent_TisFlamesManager_tBE5F4AAF5159B41306B76749BDA093420CA4D573_m9BC88BAA0CACE69884BFEE7B687AB3E48BA79ED3_RuntimeMethod_var);
 		__this->___torchFlame = L_25;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___torchFlame), (void*)L_25);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:57>
 		FlamesManager_tBE5F4AAF5159B41306B76749BDA093420CA4D573* L_26 = __this->___torchFlame;
 		NullCheck(L_26);
 		FlamesManager_LitTorch_mE79321CDF01F8C4A90A39B17FB79DF74A7EAB235(L_26, NULL);
@@ -1843,11 +2165,11 @@ IL_0095:
 
 IL_00cc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Scripts/PlayerInteraction.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 71100
+// Method Definition Index: 71104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction__ctor_m11DCD8535CF194C89DCDACA8CD4FFAA4CAD203D8 (PlayerInteraction_t720F21A1CF044E4EF086A17FA57326D84EA5C575* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1863,7 +2185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerInteraction__ctor_m11DCD8535CF194C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71101
+// Method Definition Index: 71105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1879,7 +2201,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Readme__ctor_m69C325C4C171DCB0312B646A90
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71102
+// Method Definition Index: 71106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1895,41 +2217,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Section__ctor_m5F732533E4DFC0167D965E5F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71103
+// Method Definition Index: 71107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____411687189D8A01F15B1F6FE58294D03FD26A896917F2BB6EDA6BE0B1E7DAA427_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B4392E061C0DDBCE74637C5D645676219166F376001C820C55EFB06A756A9264_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____6EAC814119EC4EC5F8F36C4C3031CB83C51F0252C42A19E73D36955FE64F63F3_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CAB3F86DAC861B025FCA136518BDC0628ED231CD253673419341D7BD44103B40_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)504));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)549));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B4392E061C0DDBCE74637C5D645676219166F376001C820C55EFB06A756A9264_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CAB3F86DAC861B025FCA136518BDC0628ED231CD253673419341D7BD44103B40_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)464));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)487));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____411687189D8A01F15B1F6FE58294D03FD26A896917F2BB6EDA6BE0B1E7DAA427_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____6EAC814119EC4EC5F8F36C4C3031CB83C51F0252C42A19E73D36955FE64F63F3_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
 		(&V_0)->___TypesData = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
-		(&V_0)->___TotalFiles = ((int32_t)9);
-		(&V_0)->___TotalTypes = ((int32_t)13);
+		(&V_0)->___TotalFiles = ((int32_t)10);
+		(&V_0)->___TotalTypes = ((int32_t)14);
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 71104
+// Method Definition Index: 71108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2015,7 +2337,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71105
+// Method Definition Index: 71109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200_Generate_mA6CD1BFFC85B471D5F0A5F8BA10D76343A23AA5E (CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2031,13 +2353,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200_Generate_mA6CD1BFFC85B471D5
 	MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:36>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_0 = ___0_data;
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_1 = ___1_stop;
 		MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* L_2;
 		L_2 = BaseTexturesOutput_1_BaseGenerate_m6039C4B28A8EB104107F004C90554DA477E65963(__this, L_0, L_1, BaseTexturesOutput_1_BaseGenerate_m6039C4B28A8EB104107F004C90554DA477E65963_RuntimeMethod_var);
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:39>
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_3 = ___1_stop;
 		if (!L_3)
 		{
@@ -2054,13 +2376,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200_Generate_mA6CD1BFFC85B471D5
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:39>
 		return;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:40>
 		bool L_6 = ((Generator_tCF939C58AE66DE775CA3426AF377E0F9AA03A1DD*)__this)->___enabled;
 		if (!L_6)
 		{
@@ -2068,14 +2390,14 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
 		V_1 = 0;
 		goto IL_0048;
 	}
 
 IL_0021:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:43>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_7 = ___0_data;
 		CTSLayerU5BU5D_t73D6D90D50859F6D629D9BF922BC7CA994EDE81B* L_8 = ((BaseTexturesOutput_1_t641DF580D614E988A313ABE60895D82C6C3D9EE1*)__this)->___layers;
 		int32_t L_9 = V_1;
@@ -2098,14 +2420,14 @@ IL_0021:
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
 		NullCheck(L_7);
 		TileData_StoreOutput_m8D50C61A1F33476E347FBCFF133AB357115C386C(L_7, L_11, L_13, L_17, L_21, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
 		int32_t L_22 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:42>
 		int32_t L_23 = V_1;
 		CTSLayerU5BU5D_t73D6D90D50859F6D629D9BF922BC7CA994EDE81B* L_24 = ((BaseTexturesOutput_1_t641DF580D614E988A313ABE60895D82C6C3D9EE1*)__this)->___layers;
 		NullCheck(L_24);
@@ -2115,7 +2437,7 @@ IL_0048:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:44>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_25 = ___0_data;
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_26 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_26, NULL, (intptr_t)((void*)CTSOutput200_Finalize_m5C4A4E730567F4E029945025696B01A6671892D2_RuntimeMethod_var), NULL);
@@ -2127,17 +2449,17 @@ IL_0048:
 
 IL_0067:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:47>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:47>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_28 = ___0_data;
 		il2cpp_codegen_runtime_class_init_inline(CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_29 = ((CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_StaticFields*)il2cpp_codegen_static_fields_for(CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_il2cpp_TypeInfo_var))->___finalizeAction;
 		NullCheck(L_28);
 		TileData_RemoveFinalize_m4BA10DB9CF75E20652AF9EBF0D21BC0F92ECF51C(L_28, L_29, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 71106
+// Method Definition Index: 71110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* CTSOutput200_get_FinalizeAction_m6F54483D673F61BB1D714E3C4698DC48D9BE8BE6 (CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2147,29 +2469,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A1861
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:50>
 		il2cpp_codegen_runtime_class_init_inline(CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = ((CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_StaticFields*)il2cpp_codegen_static_fields_for(CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_il2cpp_TypeInfo_var))->___finalizeAction;
 		return L_0;
 	}
 }
-// Method Definition Index: 71107
+// Method Definition Index: 71111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200_Finalize_m5C4A4E730567F4E029945025696B01A6671892D2 (TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 71108
+// Method Definition Index: 71112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200_ClearApplied_m46F036F98178DC26C18BDC079710EF1B962463A8 (CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___1_terrain, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 71109
+// Method Definition Index: 71113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200__ctor_mBB35213DEA280D4C2E60107873D05BFDA8A31424 (CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2183,7 +2505,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200__ctor_mBB35213DEA280D4C2E60
 		return;
 	}
 }
-// Method Definition Index: 71110
+// Method Definition Index: 71114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200__cctor_m43D922762D8F272AC6A465D73E6DF80DDBBF2B16 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2195,7 +2517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200__cctor_m43D922762D8F272AC6A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/CTS/CTSOutput.cs:51>
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_0, NULL, (intptr_t)((void*)CTSOutput200_Finalize_m5C4A4E730567F4E029945025696B01A6671892D2_RuntimeMethod_var), NULL);
 		((CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_StaticFields*)il2cpp_codegen_static_fields_for(CTSOutput200_t98DCA284484C0D14F2997FDA54E0598EC6F9B09B_il2cpp_TypeInfo_var))->___finalizeAction = L_0;
@@ -2211,7 +2533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSOutput200__cctor_m43D922762D8F272AC6A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71111
+// Method Definition Index: 71115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSLayer__ctor_m7F61A313ADC12497E9F733A27FC4B5D76CB34C8A (CTSLayer_tB70F4816A85217615F9AFB86AFEE90F7B2B91290* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2227,7 +2549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CTSLayer__ctor_m7F61A313ADC12497E9F733A2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71112
+// Method Definition Index: 71116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200_Generate_m9AA7241329E66D0DD30929778694DF2EA802E364 (MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2243,13 +2565,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200_Generate_m9AA7241329E
 	MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:40>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_0 = ___0_data;
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_1 = ___1_stop;
 		MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* L_2;
 		L_2 = BaseTexturesOutput_1_BaseGenerate_m0F8AB3E398B12CFD0A3F6FE46D48F31D4D5ECCFC(__this, L_0, L_1, BaseTexturesOutput_1_BaseGenerate_m0F8AB3E398B12CFD0A3F6FE46D48F31D4D5ECCFC_RuntimeMethod_var);
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:43>
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_3 = ___1_stop;
 		if (!L_3)
 		{
@@ -2266,13 +2588,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200_Generate_m9AA7241329E
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:43>
 		return;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:44>
 		bool L_6 = ((Generator_tCF939C58AE66DE775CA3426AF377E0F9AA03A1DD*)__this)->___enabled;
 		if (!L_6)
 		{
@@ -2280,14 +2602,14 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
 		V_1 = 0;
 		goto IL_0048;
 	}
 
 IL_0021:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:47>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:47>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_7 = ___0_data;
 		MegaSplatLayerU5BU5D_t0B912D26F952C68EACD4B8CF171F1C027AF579DF* L_8 = ((BaseTexturesOutput_1_tDA6E7641066B937779FDAC2D9FCBB625622E5138*)__this)->___layers;
 		int32_t L_9 = V_1;
@@ -2310,14 +2632,14 @@ IL_0021:
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
 		NullCheck(L_7);
 		TileData_StoreOutput_m8D50C61A1F33476E347FBCFF133AB357115C386C(L_7, L_11, L_13, L_17, L_21, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
 		int32_t L_22 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:46>
 		int32_t L_23 = V_1;
 		MegaSplatLayerU5BU5D_t0B912D26F952C68EACD4B8CF171F1C027AF579DF* L_24 = ((BaseTexturesOutput_1_tDA6E7641066B937779FDAC2D9FCBB625622E5138*)__this)->___layers;
 		NullCheck(L_24);
@@ -2327,7 +2649,7 @@ IL_0048:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:48>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_25 = ___0_data;
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_26 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_26, NULL, (intptr_t)((void*)MegaSplatOutput200_Finalize_mA009AA5A2539203422F07E5D3C7E88FB6D02169C_RuntimeMethod_var), NULL);
@@ -2339,17 +2661,17 @@ IL_0048:
 
 IL_0067:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:51>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_28 = ___0_data;
 		il2cpp_codegen_runtime_class_init_inline(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_29 = ((MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_StaticFields*)il2cpp_codegen_static_fields_for(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var))->___finalizeAction;
 		NullCheck(L_28);
 		TileData_RemoveFinalize_m4BA10DB9CF75E20652AF9EBF0D21BC0F92ECF51C(L_28, L_29, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 71113
+// Method Definition Index: 71117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* MegaSplatOutput200_get_FinalizeAction_m46F16E54B18B9917542948B5289F38766682130F (MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2359,29 +2681,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A1861
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:55>
 		il2cpp_codegen_runtime_class_init_inline(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = ((MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_StaticFields*)il2cpp_codegen_static_fields_for(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var))->___finalizeAction;
 		return L_0;
 	}
 }
-// Method Definition Index: 71114
+// Method Definition Index: 71118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200_Finalize_mA009AA5A2539203422F07E5D3C7E88FB6D02169C (TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:97>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 71115
+// Method Definition Index: 71119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200_ClearApplied_mB3B79B3E15D280539A41759E40C4791D2F0EEF74 (MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___1_terrain, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:103>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 71116
+// Method Definition Index: 71120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__ctor_mB7BFAD546D75BB542887C48CB06D35E324E3FB42 (MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2392,7 +2714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__ctor_mB7BFAD546D75BB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:27>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)0);
 		__this->___clusterNames = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___clusterNames), (void*)L_0);
@@ -2400,7 +2722,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__ctor_mB7BFAD546D75BB
 		return;
 	}
 }
-// Method Definition Index: 71117
+// Method Definition Index: 71121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__cctor_mB5B0F5A372F247048A7BF5E521920A12B262FE36 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2412,11 +2734,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__cctor_mB5B0F5A372F24
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:25>
 		((MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_StaticFields*)il2cpp_codegen_static_fields_for(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var))->___clusterNoiseScale = (0.0500000007f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:29>
 		((MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_StaticFields*)il2cpp_codegen_static_fields_for(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var))->___smoothFallof = (bool)0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/MegaSplat/MegaSplatOutput.cs:56>
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_0, NULL, (intptr_t)((void*)MegaSplatOutput200_Finalize_mA009AA5A2539203422F07E5D3C7E88FB6D02169C_RuntimeMethod_var), NULL);
 		((MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_StaticFields*)il2cpp_codegen_static_fields_for(MegaSplatOutput200_t18DAE00148AA6FD08843D33FCA10FA3B332D804A_il2cpp_TypeInfo_var))->___finalizeAction = L_0;
@@ -2432,7 +2754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatOutput200__cctor_mB5B0F5A372F24
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71118
+// Method Definition Index: 71122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatLayer__ctor_mB0339B000E45ECD55A65DCD41FCD9EB814D8C1EA (MegaSplatLayer_t191DD3BC1B81FE77A1203F8AAE64EF0D629AF488* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2448,7 +2770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MegaSplatLayer__ctor_mB0339B000E45ECD55A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71119
+// Method Definition Index: 71123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Generate_mDC0F179B9F4C1411BC714CD0AFD0A7DFF7A880A2 (RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2464,13 +2786,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Generate_mDC0F179B9F4C1411B
 	MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:33>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_0 = ___0_data;
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_1 = ___1_stop;
 		MatrixWorldU5BU5D_t3ECFCCA84EAD8F9D9ECA6FE4816DE09224A15586* L_2;
 		L_2 = BaseTexturesOutput_1_BaseGenerate_mD852727E856446D988E964258416E2407ED1A11D(__this, L_0, L_1, BaseTexturesOutput_1_BaseGenerate_mD852727E856446D988E964258416E2407ED1A11D_RuntimeMethod_var);
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:36>
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_3 = ___1_stop;
 		if (!L_3)
 		{
@@ -2487,13 +2809,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Generate_mDC0F179B9F4C1411B
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:36>
 		return;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:37>
 		bool L_6 = ((Generator_tCF939C58AE66DE775CA3426AF377E0F9AA03A1DD*)__this)->___enabled;
 		if (!L_6)
 		{
@@ -2501,14 +2823,14 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
 		V_1 = 0;
 		goto IL_0048;
 	}
 
 IL_0021:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:40>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_7 = ___0_data;
 		RTPLayerU5BU5D_t61E13B044DF24EE851CF3CEB5E77011BD8F5DDFD* L_8 = ((BaseTexturesOutput_1_t87F277802A97B710D63083DB864929A70C03A3B4*)__this)->___layers;
 		int32_t L_9 = V_1;
@@ -2531,14 +2853,14 @@ IL_0021:
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
 		NullCheck(L_7);
 		TileData_StoreOutput_m8D50C61A1F33476E347FBCFF133AB357115C386C(L_7, L_11, L_13, L_17, L_21, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
 		int32_t L_22 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:39>
 		int32_t L_23 = V_1;
 		RTPLayerU5BU5D_t61E13B044DF24EE851CF3CEB5E77011BD8F5DDFD* L_24 = ((BaseTexturesOutput_1_t87F277802A97B710D63083DB864929A70C03A3B4*)__this)->___layers;
 		NullCheck(L_24);
@@ -2548,7 +2870,7 @@ IL_0048:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:41>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:41>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_25 = ___0_data;
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_26 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_26, NULL, (intptr_t)((void*)RTPOutput200_Finalize_m982C2E498A4414648604880A089E9BED7753FE2C_RuntimeMethod_var), NULL);
@@ -2560,17 +2882,17 @@ IL_0048:
 
 IL_0067:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:44>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_28 = ___0_data;
 		il2cpp_codegen_runtime_class_init_inline(RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_29 = ((RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_StaticFields*)il2cpp_codegen_static_fields_for(RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var))->___finalizeAction;
 		NullCheck(L_28);
 		TileData_RemoveFinalize_m4BA10DB9CF75E20652AF9EBF0D21BC0F92ECF51C(L_28, L_29, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 71120
+// Method Definition Index: 71124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* RTPOutput200_get_FinalizeAction_m0AE5093C3C86E8B7D0A89636EDFD5C923576CA62 (RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2580,13 +2902,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FinalizeAction_tF44D086900C5DBD9CC04A725A1861
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:48>
 		il2cpp_codegen_runtime_class_init_inline(RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var);
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = ((RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_StaticFields*)il2cpp_codegen_static_fields_for(RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var))->___finalizeAction;
 		return L_0;
 	}
 }
-// Method Definition Index: 71121
+// Method Definition Index: 71125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Finalize_m982C2E498A4414648604880A089E9BED7753FE2C (TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* ___1_stop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2613,7 +2935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Finalize_m982C2E498A4414648
 	Action_4_tC8B0FC8DA2DB0993EEC9D244756FDC1A724322B5* G_B16_0 = NULL;
 	Action_4_tC8B0FC8DA2DB0993EEC9D244756FDC1A724322B5* G_B15_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:53>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_0 = ___0_data;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
@@ -2628,7 +2950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Finalize_m982C2E498A4414648
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:55>
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_4 = ___1_stop;
 		if (!L_4)
 		{
@@ -2645,27 +2967,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_Finalize_m982C2E498A4414648
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:55>
 		return;
 	}
 
 IL_001f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:56>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_7 = ___0_data;
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_8;
 		L_8 = ApplyData_get_Empty_mB202FA6C564305CB50F0C5023026F8745839BEE2(NULL);
 		NullCheck(L_7);
 		TileData_MarkApply_mBBD6206DC0034F6B827159DBC260AA718CFC2B8E(L_7, L_8, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:57>
 		return;
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:61>
 		V_0 = (ColorU5BU5DU5BU5D_tB01C021D6A49B4720087D84E09D3CE1CA679702F*)NULL;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:65>
 		StopToken_t42E84D7DBF99C174744C382FD0DA80093900707A* L_9 = ___1_stop;
 		if (!L_9)
 		{
@@ -2682,17 +3004,17 @@ IL_002b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:65>
 		return;
 	}
 
 IL_0039:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:66>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:67>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:68>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:69>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:66>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:67>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:68>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:70>
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_12 = (ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204*)il2cpp_codegen_object_new(ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204_il2cpp_TypeInfo_var);
 		ApplyData__ctor_m426BDACFA3A2437E5404EAFC833EE6ED20E737A7(L_12, NULL);
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_13 = L_12;
@@ -2740,14 +3062,14 @@ IL_0061:
 		G_B11_1->___textureNames = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B11_1->___textureNames), (void*)L_20);
 		V_1 = G_B11_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
 		V_2 = 0;
 		goto IL_0091;
 	}
 
 IL_0070:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:73>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:73>
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_21 = V_1;
 		NullCheck(L_21);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = L_21->___textureNames;
@@ -2760,14 +3082,14 @@ IL_0070:
 		L_26 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral334701A88AB82677D9FD245104A254134213A944, L_25, NULL);
 		NullCheck(L_22);
 		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(L_23), (String_t*)L_26);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
 		int32_t L_27 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0091:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:72>
 		int32_t L_28 = V_2;
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_29 = V_1;
 		NullCheck(L_29);
@@ -2779,7 +3101,7 @@ IL_0091:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:75>
 		Action_4_tC8B0FC8DA2DB0993EEC9D244756FDC1A724322B5* L_31 = ((Graph_t4234624F96D6D723BC397ADE9C8E35CAE5C89E13_StaticFields*)il2cpp_codegen_static_fields_for(Graph_t4234624F96D6D723BC397ADE9C8E35CAE5C89E13_il2cpp_TypeInfo_var))->___OnOutputFinalized;
 		Action_4_tC8B0FC8DA2DB0993EEC9D244756FDC1A724322B5* L_32 = L_31;
 		if (L_32)
@@ -2808,24 +3130,24 @@ IL_00a7:
 
 IL_00b9:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:76>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:76>
 		TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* L_38 = ___0_data;
 		ApplyData_t5D74BA49A239D139ECC3592ED7B3D7DD49648204* L_39 = V_1;
 		NullCheck(L_38);
 		TileData_MarkApply_mBBD6206DC0034F6B827159DBC260AA718CFC2B8E(L_38, L_39, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 71122
+// Method Definition Index: 71126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200_ClearApplied_mBD3CB2B0360C527FF7757B34ECDD1228D15FEFF5 (RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187* __this, TileData_t8AC97B2D5F6839D77E0214A15645DA1759616523* ___0_data, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___1_terrain, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:83>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 71123
+// Method Definition Index: 71127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200__ctor_m643926BC764C2EE47C8C93C64F21BF0390BA6916 (RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2839,7 +3161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200__ctor_m643926BC764C2EE47C8C
 		return;
 	}
 }
-// Method Definition Index: 71124
+// Method Definition Index: 71128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200__cctor_mF2E593219D6A6E1691DF545C4C515D09806D6EDE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2851,7 +3173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200__cctor_mF2E593219D6A6E1691D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Compatibility/RTP/RTPOutput.cs:49>
 		FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5* L_0 = (FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5*)il2cpp_codegen_object_new(FinalizeAction_tF44D086900C5DBD9CC04A725A186137B5D75D3A5_il2cpp_TypeInfo_var);
 		FinalizeAction__ctor_m03A41375FF2864FA4C95AC216D23E432BC4A10A4(L_0, NULL, (intptr_t)((void*)RTPOutput200_Finalize_m982C2E498A4414648604880A089E9BED7753FE2C_RuntimeMethod_var), NULL);
 		((RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_StaticFields*)il2cpp_codegen_static_fields_for(RTPOutput200_t504436B8B6312B9171ABF2011B6EC22395923187_il2cpp_TypeInfo_var))->___finalizeAction = L_0;
@@ -2867,7 +3189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPOutput200__cctor_mF2E593219D6A6E1691D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71125
+// Method Definition Index: 71129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RTPLayer__ctor_m2F5886ECBA19814AEBFF25345BF6338055BA5D55 (RTPLayer_t33C9D4D14C3F7939E68C71BCCEDE6E915D0D9793* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3099,6 +3421,137 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_64;
 	}
 }
+// Method Definition Index: 35079
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35064
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_planeNormal, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	bool V_1 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float V_3 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	{
+		float L_0;
+		L_0 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline((&___1_planeNormal), (&___1_planeNormal), NULL);
+		V_0 = L_0;
+		float L_1 = V_0;
+		float L_2 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		V_1 = (bool)((((float)L_1) < ((float)L_2))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_vector;
+		V_2 = L_4;
+		goto IL_006f;
+	}
+
+IL_001b:
+	{
+		float L_5;
+		L_5 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline((&___0_vector), (&___1_planeNormal), NULL);
+		float L_6 = V_0;
+		V_3 = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_vector;
+		float L_8 = L_7.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___1_planeNormal;
+		float L_10 = L_9.___x;
+		float L_11 = V_3;
+		(&V_4)->___x = ((float)il2cpp_codegen_subtract(L_8, ((float)il2cpp_codegen_multiply(L_10, L_11))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = ___0_vector;
+		float L_13 = L_12.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ___1_planeNormal;
+		float L_15 = L_14.___y;
+		float L_16 = V_3;
+		(&V_4)->___y = ((float)il2cpp_codegen_subtract(L_13, ((float)il2cpp_codegen_multiply(L_15, L_16))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = ___0_vector;
+		float L_18 = L_17.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = ___1_planeNormal;
+		float L_20 = L_19.___z;
+		float L_21 = V_3;
+		(&V_4)->___z = ((float)il2cpp_codegen_subtract(L_18, ((float)il2cpp_codegen_multiply(L_20, L_21))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_4;
+		V_2 = L_22;
+		goto IL_006f;
+	}
+
+IL_006f:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_2;
+		return L_23;
+	}
+}
+// Method Definition Index: 35061
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35052
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Cross_mF93A280558BCE756D13B6CC5DCD7DE8A43148987_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
+		float L_1 = L_0.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
+		float L_3 = L_2.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_lhs;
+		float L_5 = L_4.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
+		float L_11 = L_10.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = ___0_lhs;
+		float L_13 = L_12.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ___1_rhs;
+		float L_15 = L_14.___z;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_9, L_11)), ((float)il2cpp_codegen_multiply(L_13, L_15))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_lhs;
+		float L_17 = L_16.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_rhs;
+		float L_19 = L_18.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___0_lhs;
+		float L_21 = L_20.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = ___1_rhs;
+		float L_23 = L_22.___x;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_17, L_19)), ((float)il2cpp_codegen_multiply(L_21, L_23))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = V_0;
+		return L_24;
+	}
+}
 // Method Definition Index: 35049
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
@@ -3117,4 +3570,109 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_mC8C8B8A8D0B
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 35063
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_lhs;
+		float L_1 = L_0->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___1_rhs;
+		float L_3 = L_2->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_lhs;
+		float L_5 = L_4->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = ___1_rhs;
+		float L_7 = L_6->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = ___0_lhs;
+		float L_9 = L_8->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___1_rhs;
+		float L_11 = L_10->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
+	}
+}
+// Method Definition Index: 35059
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		G_B3_0 = L_3;
+		goto IL_004d;
+	}
+
+IL_0017:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		G_B3_0 = L_13;
+	}
+
+IL_004d:
+	{
+		V_2 = G_B3_0;
+		goto IL_0050;
+	}
+
+IL_0050:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_2;
+		return L_14;
+	}
+}
+// Method Definition Index: 35068
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_6;
+		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
+		return ((float)L_6);
+	}
 }

@@ -17,6 +17,10 @@ extern void FlamesManager_LitTorch_mE79321CDF01F8C4A90A39B17FB79DF74A7EAB235 (vo
 extern void FlamesManager__ctor_mBB831F0F3593BDAFFF9A52C862E182725685C02A (void);
 extern void Interactables__ctor_m650DFD5365162EA76871A27B525A62F7A3C7BAC0 (void);
 extern void Item__ctor_m741D59B05082743C60D2F1149112B571E89CAFAF (void);
+extern void PlayerCharacterVR_Start_m41A5D050504C4031971EB39591546B99E2606B76 (void);
+extern void PlayerCharacterVR_Update_mC0B9F546E1BDBA422CD35B490A9545849469B7DC (void);
+extern void PlayerCharacterVR_HandleMovement_m2751FB8DA1E0DA05D46239932061320545D65602 (void);
+extern void PlayerCharacterVR__ctor_mED9C5835E495B33366504F44E55FCBB3E37EA95F (void);
 extern void PlayerInteraction_Start_m868A30225A3AE97C5B98644326D7D87971263C02 (void);
 extern void PlayerInteraction_Update_m950BD41999CC4730C75E4E6820D593BC3AA4291C (void);
 extern void PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88 (void);
@@ -46,7 +50,7 @@ extern void RTPOutput200_ClearApplied_mBD3CB2B0360C527FF7757B34ECDD1228D15FEFF5 
 extern void RTPOutput200__ctor_m643926BC764C2EE47C8C93C64F21BF0390BA6916 (void);
 extern void RTPOutput200__cctor_mF2E593219D6A6E1691DF545C4C515D09806D6EDE (void);
 extern void RTPLayer__ctor_m2F5886ECBA19814AEBFF25345BF6338055BA5D55 (void);
-static Il2CppMethodPointer s_methodPointers[39] = 
+static Il2CppMethodPointer s_methodPointers[43] = 
 {
 	PlayerCharacterCC_Start_mB2F703405C1EDAECDEA019476437CCBA3306EEB1,
 	PlayerCharacterCC_Update_m4976D48365CE6F9C01AC0FE8EA8CB1FB13655EE4,
@@ -58,6 +62,10 @@ static Il2CppMethodPointer s_methodPointers[39] =
 	FlamesManager__ctor_mBB831F0F3593BDAFFF9A52C862E182725685C02A,
 	Interactables__ctor_m650DFD5365162EA76871A27B525A62F7A3C7BAC0,
 	Item__ctor_m741D59B05082743C60D2F1149112B571E89CAFAF,
+	PlayerCharacterVR_Start_m41A5D050504C4031971EB39591546B99E2606B76,
+	PlayerCharacterVR_Update_mC0B9F546E1BDBA422CD35B490A9545849469B7DC,
+	PlayerCharacterVR_HandleMovement_m2751FB8DA1E0DA05D46239932061320545D65602,
+	PlayerCharacterVR__ctor_mED9C5835E495B33366504F44E55FCBB3E37EA95F,
 	PlayerInteraction_Start_m868A30225A3AE97C5B98644326D7D87971263C02,
 	PlayerInteraction_Update_m950BD41999CC4730C75E4E6820D593BC3AA4291C,
 	PlayerInteraction_CheckInteractables_m299BE8AD410EB2AC564F06F482C567379CAC3E88,
@@ -88,7 +96,7 @@ static Il2CppMethodPointer s_methodPointers[39] =
 	RTPOutput200__cctor_mF2E593219D6A6E1691DF545C4C515D09806D6EDE,
 	RTPLayer__ctor_m2F5886ECBA19814AEBFF25345BF6338055BA5D55,
 };
-static const int32_t s_InvokerIndices[39] = 
+static const int32_t s_InvokerIndices[43] = 
 {
 	14158,
 	14158,
@@ -99,6 +107,10 @@ static const int32_t s_InvokerIndices[39] =
 	14158,
 	14158,
 	14158,
+	14158,
+	14158,
+	14158,
+	10913,
 	14158,
 	14158,
 	14158,
@@ -134,7 +146,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	39,
+	43,
 	s_methodPointers,
 	0,
 	NULL,

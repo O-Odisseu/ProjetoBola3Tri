@@ -2517,11 +2517,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder__ctor_m457C64EF0E0E44BD5B6F30544
 	int32_t V_0 = 0;
 	RuntimeObject* V_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:299>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:299>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:301>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:301>
 		V_0 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:302>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:302>
 		bool L_0 = ___4_addId;
 		if (!L_0)
 		{
@@ -2529,13 +2529,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder__ctor_m457C64EF0E0E44BD5B6F30544
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:304>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:304>
 		Dictionary_2_t5C96F4B6841710A9013966F76224BAE01FB4B4D1* L_1 = ___2_serializedObjsIds;
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = Dictionary_2_get_Count_mEE80B960C3B902E5FB4D2458CEB323B68A954926(L_1, Dictionary_2_get_Count_mEE80B960C3B902E5FB4D2458CEB323B68A954926_RuntimeMethod_var);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_2, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:305>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:305>
 		Dictionary_2_t5C96F4B6841710A9013966F76224BAE01FB4B4D1* L_3 = ___2_serializedObjsIds;
 		RuntimeObject* L_4 = ___1_val;
 		int32_t L_5 = V_0;
@@ -2545,7 +2545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder__ctor_m457C64EF0E0E44BD5B6F30544
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:308>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:308>
 		RuntimeObject* L_6 = ___1_val;
 		V_1 = ((RuntimeObject*)IsInst((RuntimeObject*)L_6, ISerializationCallbackReceiver_tB0598F522C7DF0BCDD3306914260F6ACEFAA79AE_il2cpp_TypeInfo_var));
 		RuntimeObject* L_7 = V_1;
@@ -2555,7 +2555,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:309>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:309>
 		RuntimeObject* L_8 = V_1;
 		NullCheck(L_8);
 		InterfaceActionInvoker0::Invoke(0, ISerializationCallbackReceiver_tB0598F522C7DF0BCDD3306914260F6ACEFAA79AE_il2cpp_TypeInfo_var, L_8);
@@ -2563,12 +2563,12 @@ IL_001d:
 
 IL_002d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:311>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:311>
 		StringBuilder_t* L_9 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_9, NULL);
 		__this->___builder = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___builder), (void*)L_9);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:312>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:312>
 		StringBuilder_t* L_10 = __this->___builder;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_11;
@@ -2603,7 +2603,7 @@ IL_002d:
 		NullCheck(L_10);
 		StringBuilder_t* L_25;
 		L_25 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_10, L_24, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:313>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:313>
 		return;
 	}
 }
@@ -2617,12 +2617,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_Dispose_m36628D60A77780B57CDDFE8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:317>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:317>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_0, _stringLiteralA0BC0DDE05F2C6C9622C6E5C5BB9B48E7B1915C1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:318>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:318>
 		return;
 	}
 }
@@ -2636,18 +2636,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_AddLine_m795FF1CD051F1CF64129ECB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:323>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_0, _stringLiteralC18C9BB6DF0D5C60CE5A5D2D3D6111BEB6F8CCEB, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:324>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:324>
 		StringBuilder_t* L_2 = __this->___builder;
 		String_t* L_3 = ___0_s;
 		NullCheck(L_2);
 		StringBuilder_t* L_4;
 		L_4 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:325>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:325>
 		return;
 	}
 }
@@ -2661,18 +2661,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_Add_m4817BAAA382A3499C954BAA3656
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_0, _stringLiteralC18C9BB6DF0D5C60CE5A5D2D3D6111BEB6F8CCEB, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
 		StringBuilder_t* L_2 = __this->___builder;
 		String_t* L_3 = ___0_s;
 		NullCheck(L_2);
 		StringBuilder_t* L_4;
 		L_4 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:327>
 		return;
 	}
 }
@@ -2686,12 +2686,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_AddSpace_m870FE0791D5301374CD9AC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:329>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:329>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_0, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:329>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:329>
 		return;
 	}
 }
@@ -2699,7 +2699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_AddSpace_m870FE0791D5301374CD9AC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Builder_ToString_m2FE21A837036D51AFB50CF244686EE4B284BACDA (Builder_t2860739ACE8C8ECFE41C75826AEEB149D14559F1* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:331>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:331>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -2916,14 +2916,14 @@ FAULT_0580:
 IL_0060_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:233>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:233>
 				Type_t* L_2 = __this->___type;
 				NullCheck(L_2);
 				Type_t* L_3;
 				L_3 = VirtualFuncInvoker0< Type_t* >::Invoke(111, L_2);
 				__this->___U3CbaseTypeU3E5__2 = L_3;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CbaseTypeU3E5__2), (void*)L_3);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:234>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:234>
 				Type_t* L_4 = __this->___U3CbaseTypeU3E5__2;
 				RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (&il2cpp_defaults.object_class->byval_arg) };
 				il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
@@ -2950,7 +2950,7 @@ IL_0060_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
 				Type_t* L_12 = __this->___U3CbaseTypeU3E5__2;
 				RuntimeObject* L_13 = __this->___val;
 				RuntimeObject* L_14;
@@ -2966,13 +2966,13 @@ IL_0060_1:
 
 IL_00cf_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
 				RuntimeObject* L_16 = __this->___U3CU3E7__wrap3;
 				NullCheck(L_16);
 				MemberInfo_t* L_17;
 				L_17 = InterfaceFuncInvoker0< MemberInfo_t* >::Invoke(0, IEnumerator_1_t17A98E9C91AD59AC8DCA7D9C70E659E9F6583901_il2cpp_TypeInfo_var, L_16);
 				V_2 = ((FieldInfo_t*)CastclassClass((RuntimeObject*)L_17, FieldInfo_t_il2cpp_TypeInfo_var));
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:236>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:236>
 				FieldInfo_t* L_18 = V_2;
 				__this->___U3CU3E2__current = L_18;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_18);
@@ -2988,7 +2988,7 @@ IL_00f5_1:
 
 IL_00fd_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:235>
 				RuntimeObject* L_19 = __this->___U3CU3E7__wrap3;
 				NullCheck(L_19);
 				bool L_20;
@@ -3006,13 +3006,13 @@ IL_00fd_1:
 
 IL_0117_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:238>
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:239>
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:240>
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:241>
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:242>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:238>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:239>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:240>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:241>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:242>
 				__this->___U3CbindU3E5__3 = ((int32_t)54);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:244>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:244>
 				RuntimeObject* L_21 = __this->___val;
 				if (!((RuntimeObject*)IsInst((RuntimeObject*)L_21, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var)))
 				{
@@ -3033,7 +3033,7 @@ IL_0117_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:246>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:246>
 				Type_t* L_26 = __this->___type;
 				int32_t L_27 = __this->___U3CbindU3E5__3;
 				NullCheck(L_26);
@@ -3049,7 +3049,7 @@ IL_0117_1:
 IL_0173_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:247>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:247>
 				Type_t* L_29 = __this->___type;
 				int32_t L_30 = __this->___U3CbindU3E5__3;
 				NullCheck(L_29);
@@ -3065,7 +3065,7 @@ IL_0173_1:
 IL_01a4_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:248>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:248>
 				Type_t* L_32 = __this->___type;
 				int32_t L_33 = __this->___U3CbindU3E5__3;
 				NullCheck(L_32);
@@ -3086,7 +3086,7 @@ IL_01d5_1:
 
 IL_01e1_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:251>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:251>
 				RuntimeObject* L_35 = __this->___val;
 				if (!((RuntimeObject*)IsInst((RuntimeObject*)L_35, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var)))
 				{
@@ -3107,7 +3107,7 @@ IL_01e1_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:253>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:253>
 				Type_t* L_40 = __this->___type;
 				int32_t L_41 = __this->___U3CbindU3E5__3;
 				NullCheck(L_40);
@@ -3121,7 +3121,7 @@ IL_01e1_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:255>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:255>
 				Type_t* L_44 = __this->___type;
 				int32_t L_45 = __this->___U3CbindU3E5__3;
 				NullCheck(L_44);
@@ -3137,7 +3137,7 @@ IL_01e1_1:
 IL_0256_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:256>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:256>
 				Type_t* L_47 = __this->___type;
 				int32_t L_48 = __this->___U3CbindU3E5__3;
 				NullCheck(L_47);
@@ -3153,7 +3153,7 @@ IL_0256_1:
 IL_0287_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:257>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:257>
 				Type_t* L_50 = __this->___type;
 				int32_t L_51 = __this->___U3CbindU3E5__3;
 				NullCheck(L_50);
@@ -3169,7 +3169,7 @@ IL_0287_1:
 IL_02b8_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:258>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:258>
 				Type_t* L_53 = __this->___type;
 				int32_t L_54 = __this->___U3CbindU3E5__3;
 				NullCheck(L_53);
@@ -3185,7 +3185,7 @@ IL_02b8_1:
 IL_02e9_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:259>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:259>
 				Type_t* L_56 = __this->___type;
 				int32_t L_57 = __this->___U3CbindU3E5__3;
 				NullCheck(L_56);
@@ -3206,7 +3206,7 @@ IL_031b_1:
 
 IL_0327_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:263>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:263>
 				Type_t* L_59 = __this->___type;
 				int32_t L_60 = __this->___U3CbindU3E5__3;
 				NullCheck(L_59);
@@ -3222,7 +3222,7 @@ IL_0327_1:
 IL_0352_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:264>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:264>
 				Type_t* L_62 = __this->___type;
 				int32_t L_63 = __this->___U3CbindU3E5__3;
 				NullCheck(L_62);
@@ -3238,7 +3238,7 @@ IL_0352_1:
 IL_0384_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:265>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:265>
 				Type_t* L_65 = __this->___type;
 				int32_t L_66 = __this->___U3CbindU3E5__3;
 				NullCheck(L_65);
@@ -3254,7 +3254,7 @@ IL_0384_1:
 IL_03b6_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:266>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:266>
 				Type_t* L_68 = __this->___type;
 				int32_t L_69 = __this->___U3CbindU3E5__3;
 				NullCheck(L_68);
@@ -3270,7 +3270,7 @@ IL_03b6_1:
 IL_03e8_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:267>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:267>
 				Type_t* L_71 = __this->___type;
 				int32_t L_72 = __this->___U3CbindU3E5__3;
 				NullCheck(L_71);
@@ -3291,7 +3291,7 @@ IL_041a_1:
 
 IL_0426_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:271>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:271>
 				RuntimeObject* L_74 = __this->___val;
 				if (!((AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)IsInstClass((RuntimeObject*)L_74, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var)))
 				{
@@ -3312,7 +3312,7 @@ IL_0426_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:273>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:273>
 				Type_t* L_79 = __this->___type;
 				int32_t L_80 = __this->___U3CbindU3E5__3;
 				NullCheck(L_79);
@@ -3328,7 +3328,7 @@ IL_0426_1:
 IL_047b_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:274>
 				Type_t* L_82 = __this->___type;
 				int32_t L_83 = __this->___U3CbindU3E5__3;
 				NullCheck(L_82);
@@ -3344,7 +3344,7 @@ IL_047b_1:
 IL_04ad_1:
 			{
 				__this->___U3CU3E1__state = (-1);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:275>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:275>
 				Type_t* L_85 = __this->___type;
 				int32_t L_86 = __this->___U3CbindU3E5__3;
 				NullCheck(L_85);
@@ -3365,14 +3365,14 @@ IL_04df_1:
 
 IL_04eb_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:280>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:280>
 				Type_t* L_88 = __this->___type;
 				int32_t L_89 = __this->___U3CbindU3E5__3;
 				NullCheck(L_88);
 				FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_90;
 				L_90 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(85, L_88, L_89);
 				V_3 = L_90;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
 				FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_91 = V_3;
 				__this->___U3CU3E7__wrap4 = L_91;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap4), (void*)L_91);
@@ -3382,14 +3382,14 @@ IL_04eb_1:
 
 IL_050d_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
 				FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_92 = __this->___U3CU3E7__wrap4;
 				int32_t L_93 = __this->___U3CU3E7__wrap5;
 				NullCheck(L_92);
 				int32_t L_94 = L_93;
 				FieldInfo_t* L_95 = (L_92)->GetAt(static_cast<il2cpp_array_size_t>(L_94));
 				V_4 = L_95;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:284>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:284>
 				FieldInfo_t* L_96 = V_4;
 				NullCheck(L_96);
 				bool L_97;
@@ -3400,7 +3400,7 @@ IL_050d_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:285>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:285>
 				FieldInfo_t* L_98 = V_4;
 				NullCheck(L_98);
 				bool L_99;
@@ -3411,7 +3411,7 @@ IL_050d_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:286>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:286>
 				FieldInfo_t* L_100 = V_4;
 				NullCheck(L_100);
 				Type_t* L_101;
@@ -3425,7 +3425,7 @@ IL_050d_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:288>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:288>
 				FieldInfo_t* L_103 = V_4;
 				__this->___U3CU3E2__current = L_103;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_103);
@@ -3447,7 +3447,7 @@ IL_0557_1:
 
 IL_0565_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:282>
 				int32_t L_105 = __this->___U3CU3E7__wrap5;
 				FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_106 = __this->___U3CU3E7__wrap4;
 				NullCheck(L_106);
@@ -3463,7 +3463,7 @@ IL_0565_1:
 
 IL_057c_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:291>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/Serialize.cs:291>
 				V_0 = (bool)0;
 				goto IL_0587;
 			}
@@ -3624,17 +3624,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Tools_ReadBlock_mDA8D310249F084F96E
 	int32_t V_4 = 0;
 	Il2CppChar V_5 = 0x0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:16>
 		V_0 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:17>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:17>
 		V_1 = (bool)0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:18>
 		V_2 = (bool)0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:20>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_0 = (List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7*)il2cpp_codegen_object_new(List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7_il2cpp_TypeInfo_var);
 		List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82(L_0, List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82_RuntimeMethod_var);
 		V_3 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
 		int32_t L_1 = ___1_start;
 		V_4 = L_1;
 		goto IL_007e;
@@ -3642,14 +3642,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Tools_ReadBlock_mDA8D310249F084F96E
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:24>
 		String_t* L_2 = ___0_str;
 		int32_t L_3 = V_4;
 		NullCheck(L_2);
 		Il2CppChar L_4;
 		L_4 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_2, L_3, NULL);
 		V_5 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:26>
 		bool L_5 = ___4_skipStrings;
 		if (!L_5)
 		{
@@ -3664,7 +3664,7 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:28>
 		bool L_7 = V_2;
 		if (!L_7)
 		{
@@ -3690,24 +3690,24 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:29>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_12 = V_3;
 		NullCheck(L_12);
 		List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_inline(L_12, ((int32_t)34), List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:29>
 		goto IL_0078;
 	}
 
 IL_0044:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:31>
 		bool L_13 = V_2;
 		V_2 = (bool)((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:34>
 		bool L_14 = V_2;
 		if (L_14)
 		{
@@ -3715,7 +3715,7 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:36>
 		Il2CppChar L_15 = V_5;
 		Il2CppChar L_16 = ___2_blockOpen;
 		if ((!(((uint32_t)L_15) == ((uint32_t)L_16))))
@@ -3724,16 +3724,16 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:38>
 		int32_t L_17 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:39>
 		V_1 = (bool)1;
 	}
 
 IL_0057:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:42>
 		bool L_18 = V_1;
 		if (!L_18)
 		{
@@ -3741,12 +3741,12 @@ IL_0057:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:44>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_19 = V_3;
 		Il2CppChar L_20 = V_5;
 		NullCheck(L_19);
 		List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_inline(L_19, L_20, List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:46>
 		Il2CppChar L_21 = V_5;
 		Il2CppChar L_22 = ___3_blockClose;
 		if ((!(((uint32_t)L_21) == ((uint32_t)L_22))))
@@ -3755,14 +3755,14 @@ IL_0057:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:47>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:47>
 		int32_t L_23 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_23, 1));
 	}
 
 IL_006b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:49>
 		int32_t L_24 = V_0;
 		if (L_24)
 		{
@@ -3770,13 +3770,13 @@ IL_006b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:50>
 		goto IL_0088;
 	}
 
 IL_0070:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:55>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_25 = V_3;
 		Il2CppChar L_26 = V_5;
 		NullCheck(L_25);
@@ -3785,14 +3785,14 @@ IL_0070:
 
 IL_0078:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
 		int32_t L_27 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_007e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:22>
 		int32_t L_28 = V_4;
 		String_t* L_29 = ___0_str;
 		NullCheck(L_29);
@@ -3806,7 +3806,7 @@ IL_007e:
 
 IL_0088:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:58>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_31 = V_3;
 		NullCheck(L_31);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_32;
@@ -3849,39 +3849,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Tools_SplitBlock_mCA0FC3CB70AE
 	Il2CppChar V_6 = 0x0;
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_7 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:70>
 		V_0 = (bool)0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:72>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_0, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
 		V_1 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:73>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:73>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_1 = (List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7*)il2cpp_codegen_object_new(List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7_il2cpp_TypeInfo_var);
 		List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82(L_1, List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82_RuntimeMethod_var);
 		V_2 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:75>
 		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_2 = (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*)il2cpp_codegen_object_new(Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF_il2cpp_TypeInfo_var);
 		Stack_1__ctor_mA511D719C08FB27A2C92A7F91489447ADCCCC603(L_2, Stack_1__ctor_mA511D719C08FB27A2C92A7F91489447ADCCCC603_RuntimeMethod_var);
 		V_3 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:76>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:76>
 		Stack_1_t82914CB0FB56609FEBD055ED247D7715971987A3* L_3 = (Stack_1_t82914CB0FB56609FEBD055ED247D7715971987A3*)il2cpp_codegen_object_new(Stack_1_t82914CB0FB56609FEBD055ED247D7715971987A3_il2cpp_TypeInfo_var);
 		Stack_1__ctor_mA1E540B4F0036324D07E5254B02EA9F92193DC2D(L_3, Stack_1__ctor_mA1E540B4F0036324D07E5254B02EA9F92193DC2D_RuntimeMethod_var);
 		V_4 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
 		V_5 = 0;
 		goto IL_00e0;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:80>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:80>
 		String_t* L_4 = ___0_str;
 		int32_t L_5 = V_5;
 		NullCheck(L_4);
 		Il2CppChar L_6;
 		L_6 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_4, L_5, NULL);
 		V_6 = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:83>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:83>
 		bool L_7 = ___4_skipStrings;
 		if (!L_7)
 		{
@@ -3896,7 +3896,7 @@ IL_0023:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:85>
 		bool L_9 = V_0;
 		if (!L_9)
 		{
@@ -3922,24 +3922,24 @@ IL_0023:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:86>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_14 = V_2;
 		NullCheck(L_14);
 		List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_inline(L_14, ((int32_t)34), List_1_Add_mF3227B0AAB9F7FED1883246395F1CEA0D0B06DC5_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:86>
 		goto IL_00da;
 	}
 
 IL_0059:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:88>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:88>
 		bool L_15 = V_0;
 		V_0 = (bool)((((int32_t)L_15) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:92>
 		bool L_16 = V_0;
 		if (!L_16)
 		{
@@ -3947,7 +3947,7 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:93>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:93>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_17 = V_2;
 		Il2CppChar L_18 = V_6;
 		NullCheck(L_17);
@@ -3957,7 +3957,7 @@ IL_005e:
 
 IL_006b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:98>
 		Il2CppChar L_19 = V_6;
 		Il2CppChar L_20 = ___1_splitSymbol;
 		if ((!(((uint32_t)L_19) == ((uint32_t)L_20))))
@@ -3966,12 +3966,12 @@ IL_006b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:100>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_21 = V_1;
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_22 = V_2;
 		bool L_23 = ___5_trim;
 		Tools_AddString_m4C848D26AF7BBB4A71297678261BC7AEBA3857DD(L_21, L_22, L_23, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:101>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_24 = V_2;
 		NullCheck(L_24);
 		List_1_Clear_m0586B319F89682059DD157C1EDC282A2888ECB9B_inline(L_24, List_1_Clear_m0586B319F89682059DD157C1EDC282A2888ECB9B_RuntimeMethod_var);
@@ -3980,7 +3980,7 @@ IL_006b:
 
 IL_0081:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:104>
 		Il2CppChar L_25 = V_6;
 		Il2CppChar L_26 = ___2_blockOpen;
 		if ((!(((uint32_t)L_25) == ((uint32_t)L_26))))
@@ -3989,21 +3989,21 @@ IL_0081:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:106>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:106>
 		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_27 = V_3;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_28 = V_1;
 		NullCheck(L_27);
 		Stack_1_Push_mCB7FEFCA8DD08E141804687B85E7EBD726F32BFB(L_27, L_28, Stack_1_Push_mCB7FEFCA8DD08E141804687B85E7EBD726F32BFB_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:107>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_29 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_29, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
 		V_1 = L_29;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:109>
 		Stack_1_t82914CB0FB56609FEBD055ED247D7715971987A3* L_30 = V_4;
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_31 = V_2;
 		NullCheck(L_30);
 		Stack_1_Push_m6C609A708B36CBB8E5A48632A028316CFA6AFB18(L_30, L_31, Stack_1_Push_m6C609A708B36CBB8E5A48632A028316CFA6AFB18_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:110>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_32 = (List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7*)il2cpp_codegen_object_new(List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7_il2cpp_TypeInfo_var);
 		List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82(L_32, List_1__ctor_mC679EFF5E634878F1897D71DC5160A96EA719E82_RuntimeMethod_var);
 		V_2 = L_32;
@@ -4012,7 +4012,7 @@ IL_0081:
 
 IL_00a3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:113>
 		Il2CppChar L_33 = V_6;
 		Il2CppChar L_34 = ___3_blockClose;
 		if ((!(((uint32_t)L_33) == ((uint32_t)L_34))))
@@ -4021,30 +4021,30 @@ IL_00a3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:115>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:115>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_35 = V_1;
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_36 = V_2;
 		bool L_37 = ___5_trim;
 		Tools_AddString_m4C848D26AF7BBB4A71297678261BC7AEBA3857DD(L_35, L_36, L_37, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:116>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_38 = V_1;
 		NullCheck(L_38);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_39;
 		L_39 = List_1_ToArray_mD7E4F8E7C11C3C67CB5739FCC0A6E86106A6291F(L_38, List_1_ToArray_mD7E4F8E7C11C3C67CB5739FCC0A6E86106A6291F_RuntimeMethod_var);
 		V_7 = L_39;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:118>
 		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_40 = V_3;
 		NullCheck(L_40);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_41;
 		L_41 = Stack_1_Pop_m2F4B269E1B3806830E40FA48571EBF67D0086A53(L_40, Stack_1_Pop_m2F4B269E1B3806830E40FA48571EBF67D0086A53_RuntimeMethod_var);
 		V_1 = L_41;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:119>
 		Stack_1_t82914CB0FB56609FEBD055ED247D7715971987A3* L_42 = V_4;
 		NullCheck(L_42);
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_43;
 		L_43 = Stack_1_Pop_mD5F32FFB07BA4FEBAB9D8BA444AF3D5866A0944B(L_42, Stack_1_Pop_mD5F32FFB07BA4FEBAB9D8BA444AF3D5866A0944B_RuntimeMethod_var);
 		V_2 = L_43;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:121>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_44 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_45 = V_7;
 		NullCheck(L_44);
@@ -4054,7 +4054,7 @@ IL_00a3:
 
 IL_00d2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:125>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_46 = V_2;
 		Il2CppChar L_47 = V_6;
 		NullCheck(L_46);
@@ -4063,14 +4063,14 @@ IL_00d2:
 
 IL_00da:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
 		int32_t L_48 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_00e0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:78>
 		int32_t L_49 = V_5;
 		String_t* L_50 = ___0_str;
 		NullCheck(L_50);
@@ -4082,12 +4082,12 @@ IL_00e0:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:131>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:131>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_52 = V_1;
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_53 = V_2;
 		bool L_54 = ___5_trim;
 		Tools_AddString_m4C848D26AF7BBB4A71297678261BC7AEBA3857DD(L_52, L_53, L_54, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:132>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_55 = V_1;
 		NullCheck(L_55);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_56;
@@ -4107,7 +4107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tools_AddString_m4C848D26AF7BBB4A7129767
 	}
 	String_t* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:140>
 		List_1_t1FDED00FA37F39564E09D01CFDF33C22BCF5C8A7* L_0 = ___1_charArr;
 		NullCheck(L_0);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1;
@@ -4115,7 +4115,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tools_AddString_m4C848D26AF7BBB4A7129767
 		String_t* L_2;
 		L_2 = String_CreateString_mFBC28D2E3EB87D497F7E702E4FFAD65F635E44DF(NULL, L_1, NULL);
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:141>
 		bool L_3 = ___2_trim;
 		if (!L_3)
 		{
@@ -4123,7 +4123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tools_AddString_m4C848D26AF7BBB4A7129767
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:141>
 		String_t* L_4 = V_0;
 		NullCheck(L_4);
 		String_t* L_5;
@@ -4133,7 +4133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tools_AddString_m4C848D26AF7BBB4A7129767
 
 IL_0016:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:142>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:142>
 		String_t* L_6 = V_0;
 		NullCheck(L_6);
 		int32_t L_7;
@@ -4144,7 +4144,7 @@ IL_0016:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:143>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:143>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_8 = ___0_strList;
 		String_t* L_9 = V_0;
 		NullCheck(L_8);
@@ -4153,7 +4153,7 @@ IL_0016:
 
 IL_0025:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:144>
 		return;
 	}
 }
@@ -4252,7 +4252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tools_CheckEquality_m136E87DCBF8241B8
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B69_2 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B69_3 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:150>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:150>
 		HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* L_0 = ___2_used;
 		if (L_0)
 		{
@@ -4260,7 +4260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tools_CheckEquality_m136E87DCBF8241B8
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:150>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:150>
 		HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* L_1 = (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885*)il2cpp_codegen_object_new(HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m9132EE1422BAA45E44B7FFF495F378790D36D90E(L_1, HashSet_1__ctor_m9132EE1422BAA45E44B7FFF495F378790D36D90E_RuntimeMethod_var);
 		___2_used = L_1;
@@ -4268,7 +4268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tools_CheckEquality_m136E87DCBF8241B8
 
 IL_000a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:151>
 		HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* L_2 = ___2_used;
 		RuntimeObject* L_3 = ___0_srcObj;
 		NullCheck(L_2);
@@ -4280,21 +4280,21 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:151>
 		return 0;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:152>
 		HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* L_5 = ___2_used;
 		RuntimeObject* L_6 = ___0_srcObj;
 		NullCheck(L_5);
 		bool L_7;
 		L_7 = HashSet_1_Add_m2CD7657B3459B61DD4BBA47024AC71F7D319658B(L_5, L_6, HashSet_1_Add_m2CD7657B3459B61DD4BBA47024AC71F7D319658B_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:153>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:153>
 		V_0 = 1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:155>
 		RuntimeObject* L_8 = ___0_srcObj;
 		if (L_8)
 		{
@@ -4309,13 +4309,13 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:155>
 		return 1;
 	}
 
 IL_0027:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:156>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:156>
 		RuntimeObject* L_10 = ___0_srcObj;
 		if (L_10)
 		{
@@ -4330,7 +4330,7 @@ IL_0027:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:156>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:156>
 		RuntimeObject* L_12 = ___1_dstObj;
 		if (L_12)
 		{
@@ -4366,7 +4366,7 @@ IL_003e:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:157>
 		RuntimeObject* L_17 = ___0_srcObj;
 		if (!L_17)
 		{
@@ -4381,7 +4381,7 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:157>
 		RuntimeObject* L_19 = ___0_srcObj;
 		if (L_19)
 		{
@@ -4417,13 +4417,13 @@ IL_0060:
 
 IL_006b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:159>
 		RuntimeObject* L_24 = ___0_srcObj;
 		NullCheck(L_24);
 		Type_t* L_25;
 		L_25 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(L_24, NULL);
 		V_1 = L_25;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:161>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:161>
 		Type_t* L_26 = V_1;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_27 = { reinterpret_cast<intptr_t> (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
@@ -4438,13 +4438,13 @@ IL_006b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:161>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:161>
 		return 0;
 	}
 
 IL_0086:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:162>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:162>
 		Type_t* L_30 = V_1;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_31 = { reinterpret_cast<intptr_t> (MemberInfo_t_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
@@ -4459,13 +4459,13 @@ IL_0086:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:162>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:162>
 		return 0;
 	}
 
 IL_009a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:163>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_34 = { reinterpret_cast<intptr_t> (IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
 		Type_t* L_35;
@@ -4480,13 +4480,13 @@ IL_009a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:163>
 		return 0;
 	}
 
 IL_00ae:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:165>
 		Type_t* L_38 = V_1;
 		RuntimeObject* L_39 = ___1_dstObj;
 		NullCheck(L_39);
@@ -4501,7 +4501,7 @@ IL_00ae:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:166>
 		Type_t* L_42 = V_1;
 		Type_t* L_43 = L_42;
 		if (L_43)
@@ -4578,7 +4578,7 @@ IL_00e5:
 
 IL_00f0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:168>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:168>
 		Type_t* L_51 = V_1;
 		NullCheck(L_51);
 		bool L_52;
@@ -4610,7 +4610,7 @@ IL_00f0:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:169>
 		RuntimeObject* L_59 = ___0_srcObj;
 		if (L_59)
 		{
@@ -4646,7 +4646,7 @@ IL_011f:
 
 IL_012a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:172>
 		Type_t* L_64 = V_1;
 		NullCheck(L_64);
 		bool L_65;
@@ -4657,13 +4657,13 @@ IL_012a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:174>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:174>
 		RuntimeObject* L_66 = ___0_srcObj;
 		V_2 = ((RuntimeArray*)CastclassClass((RuntimeObject*)L_66, il2cpp_defaults.array_class));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:175>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:175>
 		RuntimeObject* L_67 = ___1_dstObj;
 		V_3 = ((RuntimeArray*)CastclassClass((RuntimeObject*)L_67, il2cpp_defaults.array_class));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:177>
 		Type_t* L_68 = V_1;
 		NullCheck(L_68);
 		Type_t* L_69;
@@ -4677,14 +4677,14 @@ IL_012a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
 		V_4 = 0;
 		goto IL_01a0;
 	}
 
 IL_0155:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:180>
 		RuntimeArray* L_71 = V_2;
 		int32_t L_72 = V_4;
 		NullCheck(L_71);
@@ -4704,7 +4704,7 @@ IL_0155:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:181>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:181>
 		RuntimeObject* L_78 = ___0_srcObj;
 		if (L_78)
 		{
@@ -4776,14 +4776,14 @@ IL_018f:
 
 IL_019a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
 		int32_t L_86 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_86, 1));
 	}
 
 IL_01a0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:179>
 		int32_t L_87 = V_4;
 		RuntimeArray* L_88 = V_2;
 		NullCheck(L_88);
@@ -4800,14 +4800,14 @@ IL_01a0:
 
 IL_01af:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
 		V_5 = 0;
 		goto IL_01d3;
 	}
 
 IL_01b4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:186>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:186>
 		int32_t L_90 = V_0;
 		RuntimeArray* L_91 = V_2;
 		int32_t L_92 = V_5;
@@ -4823,14 +4823,14 @@ IL_01b4:
 		int32_t L_98;
 		L_98 = Tools_CheckEquality_m136E87DCBF8241B89CB4E578889C352FC9A0C700(L_93, L_96, L_97, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_90, L_98));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
 		int32_t L_99 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_99, 1));
 	}
 
 IL_01d3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:185>
 		int32_t L_100 = V_5;
 		RuntimeArray* L_101 = V_2;
 		NullCheck(L_101);
@@ -4847,27 +4847,27 @@ IL_01d3:
 
 IL_01e2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:193>
 		Type_t* L_103 = V_1;
 		NullCheck(L_103);
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_104;
 		L_104 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(85, L_103, ((int32_t)52));
 		V_6 = L_104;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
 		V_7 = 0;
 		goto IL_02bd;
 	}
 
 IL_01f4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:196>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:196>
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_105 = V_6;
 		int32_t L_106 = V_7;
 		NullCheck(L_105);
 		int32_t L_107 = L_106;
 		FieldInfo_t* L_108 = (L_105)->GetAt(static_cast<il2cpp_array_size_t>(L_107));
 		V_8 = L_108;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:198>
 		FieldInfo_t* L_109 = V_8;
 		NullCheck(L_109);
 		bool L_110;
@@ -4878,7 +4878,7 @@ IL_01f4:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:199>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:199>
 		FieldInfo_t* L_111 = V_8;
 		NullCheck(L_111);
 		Type_t* L_112;
@@ -4892,7 +4892,7 @@ IL_01f4:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:202>
 		FieldInfo_t* L_114 = V_8;
 		NullCheck(L_114);
 		Type_t* L_115;
@@ -4906,7 +4906,7 @@ IL_01f4:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:204>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:204>
 		FieldInfo_t* L_117 = V_8;
 		RuntimeObject* L_118 = ___0_srcObj;
 		NullCheck(L_117);
@@ -4926,7 +4926,7 @@ IL_01f4:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:205>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_124 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)6);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_125 = L_124;
 		NullCheck(L_125);
@@ -5039,7 +5039,7 @@ IL_0292:
 
 IL_029e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:209>
 		int32_t L_145 = V_0;
 		FieldInfo_t* L_146 = V_8;
 		RuntimeObject* L_147 = ___0_srcObj;
@@ -5059,14 +5059,14 @@ IL_029e:
 
 IL_02b7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
 		int32_t L_154 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_154, 1));
 	}
 
 IL_02bd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:194>
 		int32_t L_155 = V_7;
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_156 = V_6;
 		NullCheck(L_156);
@@ -5078,7 +5078,7 @@ IL_02bd:
 
 IL_02c8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:214>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/SerailizationTools.cs:214>
 		int32_t L_157 = V_0;
 		return L_157;
 	}
@@ -5095,13 +5095,13 @@ IL_02c8:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniversalSerializer_Serialize_mDC344D2356F8EF99D3234A5A26EA89F9ADA642C6 (UniversalSerializer_t939096808782FDBBB00AAA805B9A192570D2D687* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:18>
 		RuntimeObject* L_0 = ___0_obj;
 		String_t* L_1;
 		L_1 = JsonUtility_ToJson_m53A1FEE0D388CF3A629E093C04B5E1A6D5463B53(L_0, (bool)1, NULL);
 		__this->___data = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___data), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:19>
 		return;
 	}
 }
@@ -5109,11 +5109,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniversalSerializer_Serialize_mDC344D235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniversalSerializer_Deserialize_m141C75BDACE339C374192AC48787EFB6D12F818B (UniversalSerializer_t939096808782FDBBB00AAA805B9A192570D2D687* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:23>
 		String_t* L_0 = __this->___data;
 		RuntimeObject* L_1 = ___0_obj;
 		JsonUtility_FromJsonOverwrite_mF60C8238431C1A42F7F482BB717757B281570D56(L_0, L_1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:24>
 		return;
 	}
 }
@@ -5121,7 +5121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniversalSerializer_Deserialize_m141C75B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniversalSerializer_Clone_mFACD6773EA97BD79A22B53090655D808D5376987 (UniversalSerializer_t939096808782FDBBB00AAA805B9A192570D2D687* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Serializer/UniversalSerializer.cs:29>
 		return NULL;
 	}
 }
@@ -5197,20 +5197,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mB8218DCC139B7D1D823426BF4E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
 		__this->___arr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		CoordRect__ctor_mDE0D401D93E2198B90EE9CBA186CD88DB23BA6F9((&L_1), 0, 0, 0, 0, NULL);
 		__this->___rect = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
 		__this->___count = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:25>
 		return;
 	}
 }
@@ -5218,9 +5218,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mB8218DCC139B7D1D823426BF4E
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_m7F96DDA0E129253B57386C48F8C687ECF3A6419E (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, int32_t ___0_offsetX, int32_t ___1_offsetZ, int32_t ___2_sizeX, int32_t ___3_sizeZ, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___4_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:27>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:29>
 		int32_t L_0 = ___0_offsetX;
 		int32_t L_1 = ___1_offsetZ;
 		int32_t L_2 = ___2_sizeX;
@@ -5229,15 +5229,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_m7F96DDA0E129253B57386C48F8
 		memset((&L_4), 0, sizeof(L_4));
 		CoordRect__ctor_mDE0D401D93E2198B90EE9CBA186CD88DB23BA6F9((&L_4), L_0, L_1, L_2, L_3, NULL);
 		__this->___rect = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:30>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_5 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_6;
 		L_6 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_5, NULL);
 		__this->___count = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:31>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = ___4_array;
 		Matrix_DefineArray_mB4619DC38A76BE2B625837F374D44BD5B5062B9F(__this, L_7, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:32>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:32>
 		return;
 	}
 }
@@ -5245,19 +5245,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_m7F96DDA0E129253B57386C48F8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A ___0_rect, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:34>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:36>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = ___0_rect;
 		__this->___rect = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:37>
 		int32_t L_1;
 		L_1 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20((&___0_rect), NULL);
 		__this->___count = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:38>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = ___1_array;
 		Matrix_DefineArray_mB4619DC38A76BE2B625837F374D44BD5B5062B9F(__this, L_2, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:39>
 		return;
 	}
 }
@@ -5265,24 +5265,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mCC54E1715DC71F91B6A990B22D
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mD4E135BEE23842EC128E91974CA10DAF2FD54D96 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___0_offset, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_size, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___2_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:41>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:41>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:43>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___0_offset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_size;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&L_2), L_0, L_1, NULL);
 		__this->___rect = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:44>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_3 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_4;
 		L_4 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_3, NULL);
 		__this->___count = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:45>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = ___2_array;
 		Matrix_DefineArray_mB4619DC38A76BE2B625837F374D44BD5B5062B9F(__this, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:46>
 		return;
 	}
 }
@@ -5290,22 +5290,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mD4E135BEE23842EC128E91974C
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_m585A085B1391B941058389AC4F7671938621EE08 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___0_src, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:48>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:50>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_src;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = L_0->___rect;
 		__this->___rect = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:51>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_3;
 		L_3 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_2, NULL);
 		__this->___count = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:53>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = ___1_array;
 		Matrix_DefineArray_mB4619DC38A76BE2B625837F374D44BD5B5062B9F(__this, L_4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:54>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_5 = ___0_src;
 		NullCheck(L_5);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = L_5->___arr;
@@ -5313,7 +5313,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_m585A085B1391B941058389AC4F
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = __this->___arr;
 		NullCheck(L_8);
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_6, (RuntimeArray*)L_7, ((int32_t)(((RuntimeArray*)L_8)->max_length)), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:55>
 		return;
 	}
 }
@@ -5328,9 +5328,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mD3237AEA6B653D084D48CD0ADE
 	}
 	ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:57>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:59>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -5343,23 +5343,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mD3237AEA6B653D084D48CD0ADE
 		memset((&L_4), 0, sizeof(L_4));
 		CoordRect__ctor_mDE0D401D93E2198B90EE9CBA186CD88DB23BA6F9((&L_4), 0, 0, L_1, L_3, NULL);
 		__this->___rect = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:60>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_5 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_6;
 		L_6 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_5, NULL);
 		__this->___count = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:61>
 		int32_t L_7 = __this->___count;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_7);
 		__this->___arr = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_8);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:63>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = ___0_texture;
 		NullCheck(L_9);
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_10;
 		L_10 = Texture2D_GetPixels_m77A00D71DF5CDC7DAA0EE66FF2C90A24C7604039(L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:64>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:64>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_11 = V_0;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_12 = ___0_texture;
 		NullCheck(L_12);
@@ -5371,7 +5371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix__ctor_mD3237AEA6B653D084D48CD0ADE
 		L_15 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_14);
 		int32_t L_16 = ___1_channel;
 		Matrix_ImportColors_m7C7EE5CCBCFF341EDE6DB023A6FFEC92E7D92A9E(__this, L_11, L_13, L_15, L_16, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:65>
 		return;
 	}
 }
@@ -5387,7 +5387,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_DefineArray_mB4619DC38A76BE2B6258
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:69>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_0 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_1 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_0->___size);
 		int32_t L_2 = L_1->___x;
@@ -5395,7 +5395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_DefineArray_mB4619DC38A76BE2B6258
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_4 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_3->___size);
 		int32_t L_5 = L_4->___z;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_2, L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:70>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = ___0_array;
 		if (!L_6)
 		{
@@ -5403,7 +5403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_DefineArray_mB4619DC38A76BE2B6258
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:72>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = ___0_array;
 		NullCheck(L_7);
 		int32_t L_8 = V_0;
@@ -5413,7 +5413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_DefineArray_mB4619DC38A76BE2B6258
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:73>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:73>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = ___0_array;
 		NullCheck(L_9);
 		V_1 = ((int32_t)(((RuntimeArray*)L_9)->max_length));
@@ -5430,7 +5430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_DefineArray_mB4619DC38A76BE2B6258
 
 IL_0052:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:74>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:74>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = ___0_array;
 		__this->___arr = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_14);
@@ -5439,12 +5439,12 @@ IL_0052:
 
 IL_005a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:76>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:76>
 		int32_t L_15 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_16 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_15);
 		__this->___arr = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_16);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:77>
 		return;
 	}
 }
@@ -5452,7 +5452,7 @@ IL_005a:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_get_Item_m3277584B90D36C0395BC494BA5DA227DA43D4391 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, int32_t ___0_x, int32_t ___1_z, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:86>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = ___1_z;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5475,7 +5475,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_get_Item_m3277584B90D36C0395BC49
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_set_Item_m64437CAB459DC0572527A855677AFABC8F00F23A (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, int32_t ___0_x, int32_t ___1_z, float ___2_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:87>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = ___1_z;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5491,7 +5491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_set_Item_m64437CAB459DC0572527A85
 		float L_12 = ___2_value;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_1, L_4)), L_7)), L_8)), L_11))), (float)L_12);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:87>
 		return;
 	}
 }
@@ -5499,7 +5499,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_set_Item_m64437CAB459DC0572527A85
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_get_Item_m1C7E16878DB568BBB5181FA042100CBA8D7E3C4D (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___0_c, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:93>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:93>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___0_c;
 		int32_t L_2 = L_1.___z;
@@ -5524,7 +5524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_get_Item_m1C7E16878DB568BBB5181F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_set_Item_m9E380EE1BDC4159B535D22F14D98172C00606A50 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___0_c, float ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:94>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___0_c;
 		int32_t L_2 = L_1.___z;
@@ -5542,7 +5542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_set_Item_m9E380EE1BDC4159B535D22F
 		float L_14 = ___1_value;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_2, L_5)), L_8)), L_10)), L_13))), (float)L_14);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:94>
 		return;
 	}
 }
@@ -5552,10 +5552,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetFloored_m3102D2BA340AD98B6E6D
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
 		float L_0 = ___0_fx;
 		V_0 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
 		float L_1 = ___0_fx;
 		if ((!(((float)L_1) < ((float)(0.0f)))))
 		{
@@ -5563,17 +5563,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetFloored_m3102D2BA340AD98B6E6D
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:100>
 		int32_t L_2 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_2, 1));
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
 		float L_3 = ___1_fz;
 		V_1 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)L_3));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
 		float L_4 = ___1_fz;
 		if ((!(((float)L_4) < ((float)(0.0f)))))
 		{
@@ -5581,14 +5581,14 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:101>
 		int32_t L_5 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
 	}
 
 IL_0020:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:103>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:103>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = __this->___arr;
 		int32_t L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_8 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5620,10 +5620,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetInterpolated_m815FA177B7C8ACA
 	float V_7 = 0.0f;
 	float V_8 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
 		float L_0 = ___0_fx;
 		V_0 = il2cpp_codegen_cast_double_to_int<int32_t>(L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
 		float L_1 = ___0_fx;
 		if ((!(((float)L_1) < ((float)(0.0f)))))
 		{
@@ -5631,14 +5631,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetInterpolated_m815FA177B7C8ACA
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
 		int32_t L_2 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_2, 1));
 	}
 
 IL_000f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
 		int32_t L_3 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_4 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_5 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_4->___offset);
@@ -5652,17 +5652,17 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:110>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
 	}
 
 IL_0037:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
 		float L_11 = ___1_fz;
 		V_1 = il2cpp_codegen_cast_double_to_int<int32_t>(L_11);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
 		float L_12 = ___1_fz;
 		if ((!(((float)L_12) < ((float)(0.0f)))))
 		{
@@ -5670,14 +5670,14 @@ IL_0037:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
 		int32_t L_13 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_13, 1));
 	}
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
 		int32_t L_14 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_15 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_16 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_15->___offset);
@@ -5691,22 +5691,22 @@ IL_0046:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:111>
 		int32_t L_21 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_21, 1));
 	}
 
 IL_006e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:113>
 		float L_22 = ___0_fx;
 		int32_t L_23 = V_0;
 		V_2 = ((float)il2cpp_codegen_subtract(L_22, ((float)L_23)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:114>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:114>
 		float L_24 = ___1_fz;
 		int32_t L_25 = V_1;
 		V_3 = ((float)il2cpp_codegen_subtract(L_24, ((float)L_25)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:116>
 		int32_t L_26 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_27 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_28 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_27->___offset);
@@ -5717,7 +5717,7 @@ IL_006e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:116>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_30 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_31 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_30->___offset);
 		int32_t L_32 = L_31->___x;
@@ -5726,7 +5726,7 @@ IL_006e:
 
 IL_009c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:117>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:117>
 		int32_t L_33 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_34 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_35 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_34->___offset);
@@ -5737,7 +5737,7 @@ IL_009c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:117>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:117>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_37 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_38 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_37->___offset);
 		int32_t L_39 = L_38->___z;
@@ -5746,10 +5746,10 @@ IL_009c:
 
 IL_00c0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
 		int32_t L_40 = V_0;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_40, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
 		int32_t L_41 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_42 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_43 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_42->___offset);
@@ -5763,7 +5763,7 @@ IL_00c0:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:118>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_48 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_49 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_48->___offset);
 		int32_t L_50 = L_49->___x;
@@ -5775,10 +5775,10 @@ IL_00c0:
 
 IL_010f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
 		int32_t L_54 = V_1;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_54, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
 		int32_t L_55 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_56 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_57 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_56->___offset);
@@ -5792,7 +5792,7 @@ IL_010f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:119>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_62 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_63 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_62->___offset);
 		int32_t L_64 = L_63->___z;
@@ -5804,7 +5804,7 @@ IL_010f:
 
 IL_015e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:121>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_68 = __this->___arr;
 		int32_t L_69 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_70 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5820,7 +5820,7 @@ IL_015e:
 		NullCheck(L_68);
 		int32_t L_80 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_69, L_72)), L_75)), L_76)), L_79));
 		float L_81 = (L_68)->GetAt(static_cast<il2cpp_array_size_t>(L_80));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:122>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_82 = __this->___arr;
 		int32_t L_83 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_84 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5837,11 +5837,11 @@ IL_015e:
 		int32_t L_94 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_83, L_86)), L_89)), L_90)), L_93));
 		float L_95 = (L_82)->GetAt(static_cast<il2cpp_array_size_t>(L_94));
 		V_6 = L_95;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:125>
 		float L_96 = V_2;
 		float L_97 = V_6;
 		float L_98 = V_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:127>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_99 = __this->___arr;
 		int32_t L_100 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_101 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5857,7 +5857,7 @@ IL_015e:
 		NullCheck(L_99);
 		int32_t L_111 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_100, L_103)), L_106)), L_107)), L_110));
 		float L_112 = (L_99)->GetAt(static_cast<il2cpp_array_size_t>(L_111));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:128>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:128>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_113 = __this->___arr;
 		int32_t L_114 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_115 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -5874,12 +5874,12 @@ IL_015e:
 		int32_t L_125 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_114, L_117)), L_120)), L_121)), L_124));
 		float L_126 = (L_113)->GetAt(static_cast<il2cpp_array_size_t>(L_125));
 		V_7 = L_126;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:131>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:131>
 		float L_127 = V_2;
 		float L_128 = V_7;
 		float L_129 = V_2;
 		V_8 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_112, ((float)il2cpp_codegen_subtract((1.0f), L_127)))), ((float)il2cpp_codegen_multiply(L_128, L_129))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:133>
 		float L_130 = V_3;
 		float L_131 = V_8;
 		float L_132 = V_3;
@@ -5892,7 +5892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mF7D0E9123949960EE27
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:140>
 		float L_0 = ___0_rx;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_2 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_1->___size);
@@ -5901,7 +5901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mF7D0E9123949960EE27
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_5 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_4->___offset);
 		int32_t L_6 = L_5->___x;
 		V_0 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, ((float)L_3))), ((float)L_6)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:141>
 		float L_7 = ___1_rz;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_8 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_9 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_8->___size);
@@ -5910,7 +5910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mF7D0E9123949960EE27
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_12 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_11->___offset);
 		int32_t L_13 = L_12->___z;
 		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_7, ((float)L_10))), ((float)L_13)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:143>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:143>
 		float L_14 = V_0;
 		float L_15 = V_1;
 		float L_16;
@@ -5924,7 +5924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mD84DA31F58315FE715E
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:150>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:150>
 		float L_0 = ___0_rx;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = ___2_customRect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1.___size;
@@ -5933,7 +5933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mD84DA31F58315FE715E
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = L_4.___offset;
 		int32_t L_6 = L_5.___x;
 		V_0 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, ((float)L_3))), ((float)L_6)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:151>
 		float L_7 = ___1_rz;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8 = ___2_customRect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9 = L_8.___size;
@@ -5942,7 +5942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelative_mD84DA31F58315FE715E
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12 = L_11.___offset;
 		int32_t L_13 = L_12.___z;
 		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_7, ((float)L_10))), ((float)L_13)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:153>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:153>
 		float L_14 = V_0;
 		float L_15 = V_1;
 		float L_16;
@@ -5968,23 +5968,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelativeWithRotation_m71E614D
 	float V_4 = 0.0f;
 	float V_5 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:161>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:161>
 		float L_0 = ___0_sx;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_1 = ___3_rotationPivot;
 		float L_2 = L_1.___x;
 		V_0 = ((float)il2cpp_codegen_subtract(L_0, L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:161>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:161>
 		float L_3 = ___1_sz;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_4 = ___3_rotationPivot;
 		float L_5 = L_4.___z;
 		V_1 = ((float)il2cpp_codegen_subtract(L_3, L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:163>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_6 = ___2_rotationDirection;
 		float L_7 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671_il2cpp_TypeInfo_var);
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_8;
 		L_8 = Vector2D_op_Multiply_m31041719D6CB0CA4B06020EF99191A1B4BD8CA54(L_6, L_7, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:164>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_9 = ___2_rotationDirection;
 		float L_10 = L_9.___z;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_11 = ___2_rotationDirection;
@@ -5996,26 +5996,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelativeWithRotation_m71E614D
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_15;
 		L_15 = Vector2D_op_Multiply_m31041719D6CB0CA4B06020EF99191A1B4BD8CA54(L_13, L_14, NULL);
 		V_2 = L_15;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:165>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_16 = V_2;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_17;
 		L_17 = Vector2D_op_Addition_m5F6C4BF1B5A6FBB2FE714D675B7EA7FB47EC54A4(L_8, L_16, NULL);
 		V_3 = L_17;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:167>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:167>
 		float* L_18 = (float*)(&(&V_3)->___x);
 		float* L_19 = L_18;
 		float L_20 = *((float*)L_19);
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_21 = ___3_rotationPivot;
 		float L_22 = L_21.___x;
 		*((float*)L_19) = (float)((float)il2cpp_codegen_add(L_20, L_22));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:167>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:167>
 		float* L_23 = (float*)(&(&V_3)->___z);
 		float* L_24 = L_23;
 		float L_25 = *((float*)L_24);
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_26 = ___3_rotationPivot;
 		float L_27 = L_26.___z;
 		*((float*)L_24) = (float)((float)il2cpp_codegen_add(L_25, L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:169>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_28 = V_3;
 		float L_29 = L_28.___x;
 		if ((((float)L_29) < ((float)(0.0f))))
@@ -6034,13 +6034,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_GetRelativeWithRotation_m71E614D
 
 IL_0079:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:169>
 		return (0.0f);
 	}
 
 IL_007f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:170>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:170>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_32 = V_3;
 		float L_33 = L_32.___z;
 		if ((((float)L_33) < ((float)(0.0f))))
@@ -6059,13 +6059,13 @@ IL_007f:
 
 IL_0099:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:170>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:170>
 		return (0.0f);
 	}
 
 IL_009f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:172>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_36 = V_3;
 		float L_37 = L_36.___x;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_38 = ___4_customRect;
@@ -6075,7 +6075,7 @@ IL_009f:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = L_41.___offset;
 		int32_t L_43 = L_42.___x;
 		V_4 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_37, ((float)L_40))), ((float)L_43)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:173>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:173>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_44 = V_3;
 		float L_45 = L_44.___z;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_46 = ___4_customRect;
@@ -6085,7 +6085,7 @@ IL_009f:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_50 = L_49.___offset;
 		int32_t L_51 = L_50.___z;
 		V_5 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_45, ((float)L_48))), ((float)L_51)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:175>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:175>
 		float L_52 = V_4;
 		float L_53 = V_5;
 		float L_54;
@@ -6097,13 +6097,13 @@ IL_009f:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_mA36F4466ACE9C413398EC105023D985AB73E0FC7 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_tex, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:183>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:183>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ImportTexture_m6D580639B2903BF9EDD20A1BEE1F1A74FE0AC50D(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:183>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:183>
 		return;
 	}
 }
@@ -6116,7 +6116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 	memset((&V_1), 0, sizeof(V_1));
 	ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:192>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:192>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -6126,7 +6126,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 		int32_t L_3;
 		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_2);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:193>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_4 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_0;
@@ -6136,7 +6136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_4, L_7, NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:195>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = L_10.___offset;
@@ -6158,7 +6158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_26;
 		L_26 = Texture2D_GetPixels_m009D80DF4554A3B45EE4007ACA38E33764A080DE(L_9, ((int32_t)il2cpp_codegen_subtract(L_12, L_14)), ((int32_t)il2cpp_codegen_subtract(L_17, L_19)), L_22, L_25, NULL);
 		V_2 = L_26;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:196>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:196>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_27 = V_2;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_28 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = L_28.___offset;
@@ -6166,7 +6166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_31 = L_30.___size;
 		int32_t L_32 = ___2_channel;
 		Matrix_ImportColors_mE35FBF0268F7A8E5048EC6714CD370A6C342F897(__this, L_27, L_29, L_31, L_32, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:197>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:197>
 		return;
 	}
 }
@@ -6174,13 +6174,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTexture_m6D580639B2903BF9ED
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTextureRaw_m21977BBD39F9988B7D684004755F797991AD84AE (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_tex, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:200>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ImportTextureRaw_m3472D1F1D2FCB6512AA2F5CD8D04D841C67E8F8A(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:200>
 		return;
 	}
 }
@@ -6192,7 +6192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTextureRaw_m3472D1F1D2FCB65
 	int32_t V_1 = 0;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:204>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:204>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -6202,13 +6202,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTextureRaw_m3472D1F1D2FCB65
 		int32_t L_3;
 		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_2);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:206>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_4 = ___0_tex;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = Texture2D_get_format_mE39DD922F83CA1097383309278BB6F20636A7D9D(L_4, NULL);
 		V_1 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:207>
 		int32_t L_6 = V_1;
 		if ((((int32_t)L_6) == ((int32_t)4)))
 		{
@@ -6244,7 +6244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTextureRaw_m3472D1F1D2FCB65
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:208>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:208>
 		Exception_t* L_11 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_11, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1C01F88E4526638C15485C49F5B74F6D18692FD8)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_11, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ImportTextureRaw_m3472D1F1D2FCB6512AA2F5CD8D04D841C67E8F8A_RuntimeMethod_var)));
@@ -6252,7 +6252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportTextureRaw_m3472D1F1D2FCB65
 
 IL_003b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:210>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_12 = ___0_tex;
 		NullCheck(L_12);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13;
@@ -6304,22 +6304,22 @@ IL_003b:
 
 IL_006c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:214>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:214>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_17 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_18 = V_0;
 		int32_t L_19 = ___2_channel;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_16, L_17, L_18, L_19, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:214>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:214>
 		return;
 	}
 
 IL_0078:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
 		int32_t L_20 = ___2_channel;
 		___2_channel = ((int32_t)il2cpp_codegen_add(L_20, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
 		int32_t L_21 = ___2_channel;
 		if ((!(((uint32_t)L_21) == ((uint32_t)5))))
 		{
@@ -6327,48 +6327,48 @@ IL_0078:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
 		___2_channel = 0;
 	}
 
 IL_0084:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_23 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_24 = V_0;
 		int32_t L_25 = ___2_channel;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_22, L_23, L_24, L_25, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:215>
 		return;
 	}
 
 IL_0090:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:216>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:216>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_27 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = V_0;
 		int32_t L_29 = ___2_channel;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_26, L_27, L_28, L_29, 3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:216>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:216>
 		return;
 	}
 
 IL_009c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:217>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_31 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = V_0;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_30, L_31, L_32, 0, 1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:217>
 		return;
 	}
 
 IL_00a8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:218>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:218>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_34 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_35 = V_0;
@@ -6377,7 +6377,7 @@ IL_00a8:
 
 IL_00b1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:220>
 		return;
 	}
 }
@@ -6385,7 +6385,7 @@ IL_00b1:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_m7C7EE5CCBCFF341EDE6DB023A6FFEC92E7D92A9E (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_colors, int32_t ___1_width, int32_t ___2_height, int32_t ___3_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:223>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:223>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_0 = ___0_colors;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -6396,7 +6396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_m7C7EE5CCBCFF341EDE6
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&L_5), L_3, L_4, NULL);
 		int32_t L_6 = ___3_channel;
 		Matrix_ImportColors_mE35FBF0268F7A8E5048EC6714CD370A6C342F897(__this, L_0, L_2, L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:223>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:223>
 		return;
 	}
 }
@@ -6404,14 +6404,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_m7C7EE5CCBCFF341EDE6
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_m594D4EB2CE8C35DBE21CA13369D0CB4B29FB6BE7 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_colors, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_colorsSize, int32_t ___2_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:224>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:224>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_0 = ___0_colors;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3 = ___1_colorsSize;
 		int32_t L_4 = ___2_channel;
 		Matrix_ImportColors_mE35FBF0268F7A8E5048EC6714CD370A6C342F897(__this, L_0, L_2, L_3, L_4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:224>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:224>
 		return;
 	}
 }
@@ -6430,7 +6430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_mE35FBF0268F7A8E5048
 	int32_t V_6 = 0;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:230>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_colorsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = ___2_colorsSize;
@@ -6440,15 +6440,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_mE35FBF0268F7A8E5048
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_4;
 		L_4 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_3, NULL);
 		V_0 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:231>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:231>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6;
 		L_6 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = V_1;
 		int32_t L_8 = L_7.___x;
 		V_3 = L_8;
@@ -6457,7 +6457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportColors_mE35FBF0268F7A8E5048
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9 = V_1;
 		int32_t L_10 = L_9.___z;
 		V_4 = L_10;
@@ -6466,7 +6466,7 @@ IL_002f:
 
 IL_003c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:236>
 		int32_t L_11 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_12 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_13 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_12->___offset);
@@ -6479,7 +6479,7 @@ IL_003c:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_20 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_19->___offset);
 		int32_t L_21 = L_20->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_11, L_14)), L_17)), L_18)), L_21));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:237>
 		int32_t L_22 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_23 = ___1_colorsOffset;
 		int32_t L_24 = L_23.___z;
@@ -6516,55 +6516,55 @@ IL_003c:
 
 IL_00a9:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:242>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_31 = ___0_colors;
 		int32_t L_32 = V_6;
 		NullCheck(L_31);
 		float L_33 = ((L_31)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_32)))->___r;
 		V_7 = L_33;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:242>
 		goto IL_011e;
 	}
 
 IL_00ba:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:243>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:243>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_34 = ___0_colors;
 		int32_t L_35 = V_6;
 		NullCheck(L_34);
 		float L_36 = ((L_34)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_35)))->___g;
 		V_7 = L_36;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:243>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:243>
 		goto IL_011e;
 	}
 
 IL_00cb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:244>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:244>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_37 = ___0_colors;
 		int32_t L_38 = V_6;
 		NullCheck(L_37);
 		float L_39 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)))->___b;
 		V_7 = L_39;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:244>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:244>
 		goto IL_011e;
 	}
 
 IL_00dc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:245>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:245>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_40 = ___0_colors;
 		int32_t L_41 = V_6;
 		NullCheck(L_40);
 		float L_42 = ((L_40)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_41)))->___a;
 		V_7 = L_42;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:245>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:245>
 		goto IL_011e;
 	}
 
 IL_00ed:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:246>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:246>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_43 = ___0_colors;
 		int32_t L_44 = V_6;
 		NullCheck(L_43);
@@ -6582,20 +6582,20 @@ IL_00ed:
 
 IL_011e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:249>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:249>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_52 = __this->___arr;
 		int32_t L_53 = V_5;
 		float L_54 = V_7;
 		NullCheck(L_52);
 		(L_52)->SetAt(static_cast<il2cpp_array_size_t>(L_53), (float)L_54);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
 		int32_t L_55 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_55, 1));
 	}
 
 IL_012f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:234>
 		int32_t L_56 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_57 = V_2;
 		int32_t L_58 = L_57.___z;
@@ -6605,14 +6605,14 @@ IL_012f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
 		int32_t L_59 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_0140:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:233>
 		int32_t L_60 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_61 = V_2;
 		int32_t L_62 = L_61.___x;
@@ -6622,7 +6622,7 @@ IL_0140:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:251>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:251>
 		return;
 	}
 }
@@ -6630,7 +6630,7 @@ IL_0140:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_mE8A8ECBCAFB64A918291C4D9F430223E7D99DB33 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, int32_t ___3_start, int32_t ___4_step, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:254>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -6642,7 +6642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_mE8A8ECBCAFB64A918
 		int32_t L_6 = ___3_start;
 		int32_t L_7 = ___4_step;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_0, L_2, L_5, L_6, L_7, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:254>
 		return;
 	}
 }
@@ -6650,7 +6650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_mE8A8ECBCAFB64A918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_m9EFD09EA422F9A8904CE2244BFD50CC466E6B02A (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_bytesSize, int32_t ___2_start, int32_t ___3_step, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:255>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:255>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -6658,7 +6658,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_m9EFD09EA422F9A890
 		int32_t L_4 = ___2_start;
 		int32_t L_5 = ___3_step;
 		Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA(__this, L_0, L_2, L_3, L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:255>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:255>
 		return;
 	}
 }
@@ -6677,8 +6677,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_m8537CDD9FE60A428E
 	int32_t V_6 = 0;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:275>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:276>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:275>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:276>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		NullCheck(L_0);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___2_bytesSize;
@@ -6720,7 +6720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawBytes_m8537CDD9FE60A428E
 
 IL_004f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:277>
 		Exception_t* L_18 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_18, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ImportRawBytes_m8537CDD9FE60A428E2D510EF65CCCBEB480225DA_RuntimeMethod_var)));
@@ -6728,7 +6728,7 @@ IL_004f:
 
 IL_005a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:279>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:279>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_19 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_20 = ___1_bytesOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_21 = ___2_bytesSize;
@@ -6738,15 +6738,15 @@ IL_005a:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_23;
 		L_23 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_19, L_22, NULL);
 		V_0 = L_23;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:280>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:280>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_24;
 		L_24 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_24;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:280>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:280>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_25;
 		L_25 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_25;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_26 = V_1;
 		int32_t L_27 = L_26.___x;
 		V_3 = L_27;
@@ -6755,7 +6755,7 @@ IL_005a:
 
 IL_0089:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = V_1;
 		int32_t L_29 = L_28.___z;
 		V_4 = L_29;
@@ -6764,7 +6764,7 @@ IL_0089:
 
 IL_0093:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:285>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:285>
 		int32_t L_30 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_31 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_32 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_31->___offset);
@@ -6777,7 +6777,7 @@ IL_0093:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_39 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_38->___offset);
 		int32_t L_40 = L_39->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_30, L_33)), L_36)), L_37)), L_40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:286>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:286>
 		int32_t L_41 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = ___1_bytesOffset;
 		int32_t L_43 = L_42.___z;
@@ -6787,32 +6787,32 @@ IL_0093:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_47 = ___1_bytesOffset;
 		int32_t L_48 = L_47.___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_41, L_43)), L_45)), L_46)), L_48));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:287>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:287>
 		int32_t L_49 = V_6;
 		int32_t L_50 = ___4_step;
 		int32_t L_51 = ___3_start;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_49, L_50)), L_51));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:289>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:289>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_52 = ___0_bytes;
 		int32_t L_53 = V_6;
 		NullCheck(L_52);
 		int32_t L_54 = L_53;
 		uint8_t L_55 = (L_52)->GetAt(static_cast<il2cpp_array_size_t>(L_54));
 		V_7 = ((float)(((float)L_55)/(255.0f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:290>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:290>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_56 = __this->___arr;
 		int32_t L_57 = V_5;
 		float L_58 = V_7;
 		NullCheck(L_56);
 		(L_56)->SetAt(static_cast<il2cpp_array_size_t>(L_57), (float)L_58);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
 		int32_t L_59 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_010f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:283>
 		int32_t L_60 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_61 = V_2;
 		int32_t L_62 = L_61.___z;
@@ -6822,14 +6822,14 @@ IL_010f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
 		int32_t L_63 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_0120:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:282>
 		int32_t L_64 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_65 = V_2;
 		int32_t L_66 = L_65.___x;
@@ -6839,7 +6839,7 @@ IL_0120:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:292>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:292>
 		return;
 	}
 }
@@ -6847,7 +6847,7 @@ IL_0120:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m88284EAF84E6F8781398576C37B1036D106EA9C7 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:297>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:297>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -6857,7 +6857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m88284EAF84E6F8781398
 		memset((&L_5), 0, sizeof(L_5));
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&L_5), L_3, L_4, NULL);
 		Matrix_ImportRaw16_m5B57212B0296D620BFB8151E06E1D845B9F3B0C4(__this, L_0, L_2, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:297>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:297>
 		return;
 	}
 }
@@ -6865,13 +6865,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m88284EAF84E6F8781398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m908738E6EE4195874EB1A02693027EE8C57DDF8A (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_texSize, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:298>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:298>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3 = ___1_texSize;
 		Matrix_ImportRaw16_m5B57212B0296D620BFB8151E06E1D845B9F3B0C4(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:298>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:298>
 		return;
 	}
 }
@@ -6890,7 +6890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m5B57212B0296D620BFB8
 	int32_t V_6 = 0;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:316>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:316>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___2_texSize;
 		int32_t L_1 = L_0.___x;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = ___2_texSize;
@@ -6903,7 +6903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m5B57212B0296D620BFB8
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:317>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:317>
 		Exception_t* L_5 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ImportRaw16_m5B57212B0296D620BFB8151E06E1D845B9F3B0C4_RuntimeMethod_var)));
@@ -6911,7 +6911,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRaw16_m5B57212B0296D620BFB8
 
 IL_001f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:319>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:319>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___2_texSize;
@@ -6921,15 +6921,15 @@ IL_001f:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10;
 		L_10 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:320>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:320>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:320>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:320>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_1;
 		int32_t L_14 = L_13.___x;
 		V_3 = L_14;
@@ -6938,7 +6938,7 @@ IL_001f:
 
 IL_004e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_15 = V_1;
 		int32_t L_16 = L_15.___z;
 		V_4 = L_16;
@@ -6947,7 +6947,7 @@ IL_004e:
 
 IL_005b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:325>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:325>
 		int32_t L_17 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_18 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_19 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_18->___offset);
@@ -6960,7 +6960,7 @@ IL_005b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
 		int32_t L_27 = L_26->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_17, L_20)), L_23)), L_24)), L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:326>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:326>
 		int32_t L_28 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = ___1_texOffset;
 		int32_t L_30 = L_29.___z;
@@ -6970,10 +6970,10 @@ IL_005b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_34 = ___1_texOffset;
 		int32_t L_35 = L_34.___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_28, L_30)), L_32)), L_33)), L_35));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:327>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:327>
 		int32_t L_36 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_multiply(L_36, 2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:329>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:329>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_37 = ___0_bytes;
 		int32_t L_38 = V_6;
 		NullCheck(L_37);
@@ -6985,20 +6985,20 @@ IL_005b:
 		int32_t L_43 = L_42;
 		uint8_t L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
 		V_7 = ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)L_40), (256.0f))), ((float)L_44)))/(65536.0f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:330>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:330>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_45 = __this->___arr;
 		int32_t L_46 = V_5;
 		float L_47 = V_7;
 		NullCheck(L_45);
 		(L_45)->SetAt(static_cast<il2cpp_array_size_t>(L_46), (float)L_47);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
 		int32_t L_48 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_00e1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:323>
 		int32_t L_49 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_50 = V_2;
 		int32_t L_51 = L_50.___z;
@@ -7008,14 +7008,14 @@ IL_00e1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
 		int32_t L_52 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_52, 1));
 	}
 
 IL_00f2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:322>
 		int32_t L_53 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_54 = V_2;
 		int32_t L_55 = L_54.___x;
@@ -7025,7 +7025,7 @@ IL_00f2:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:332>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:332>
 		return;
 	}
 }
@@ -7033,7 +7033,7 @@ IL_00f2:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m28328B35BD0E248693FD01C162A6A872798AAB2B (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, float ___3_mult, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:336>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:336>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		int32_t L_1 = ___1_width;
 		int32_t L_2 = ___2_height;
@@ -7044,7 +7044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m28328B35BD0E24869
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = L_4->___offset;
 		float L_6 = ___3_mult;
 		Matrix_ImportRawFloat_m10701D7B2161E41F2961A09F631B09EE33147DF8(__this, L_0, L_3, L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:336>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:336>
 		return;
 	}
 }
@@ -7052,14 +7052,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m28328B35BD0E24869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_mB02681E4C603CFF431A2CC86D8220C61618FE8DB (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_texSize, float ___2_mult, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:337>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:337>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_texSize;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3 = L_2->___offset;
 		float L_4 = ___2_mult;
 		Matrix_ImportRawFloat_m10701D7B2161E41F2961A09F631B09EE33147DF8(__this, L_0, L_1, L_3, L_4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:337>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:337>
 		return;
 	}
 }
@@ -7084,12 +7084,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m10701D7B2161E41F2
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:357>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:357>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___2_texSize;
 		int32_t L_1 = L_0.___x;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = ___2_texSize;
 		int32_t L_3 = L_2.___z;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:358>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:358>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_bytes;
 		NullCheck(L_4);
 		if ((((int32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(L_1, L_3)), 4))) <= ((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length)))))
@@ -7098,7 +7098,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m10701D7B2161E41F2
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:359>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:359>
 		Exception_t* L_5 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ImportRawFloat_m10701D7B2161E41F2961A09F631B09EE33147DF8_RuntimeMethod_var)));
@@ -7106,7 +7106,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportRawFloat_m10701D7B2161E41F2
 
 IL_001f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:361>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:361>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___2_texSize;
@@ -7116,19 +7116,19 @@ IL_001f:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10;
 		L_10 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:362>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:362>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:362>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:362>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:364>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:364>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_13 = (FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE*)il2cpp_codegen_object_new(FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE_il2cpp_TypeInfo_var);
 		FloatToBytes__ctor_mC840B06632D0162D1374AE7B8D471EB9F3814464(L_13, NULL);
 		V_3 = L_13;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_14 = V_1;
 		int32_t L_15 = L_14.___x;
 		V_4 = L_15;
@@ -7137,7 +7137,7 @@ IL_001f:
 
 IL_0055:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_16 = V_1;
 		int32_t L_17 = L_16.___z;
 		V_5 = L_17;
@@ -7146,7 +7146,7 @@ IL_0055:
 
 IL_0062:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:369>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:369>
 		int32_t L_18 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_19 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_20 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_19->___offset);
@@ -7159,7 +7159,7 @@ IL_0062:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_27 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_26->___offset);
 		int32_t L_28 = L_27->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_18, L_21)), L_24)), L_25)), L_28));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:370>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:370>
 		int32_t L_29 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_30 = ___1_texOffset;
 		int32_t L_31 = L_30.___z;
@@ -7169,10 +7169,10 @@ IL_0062:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_35 = ___1_texOffset;
 		int32_t L_36 = L_35.___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_29, L_31)), L_33)), L_34)), L_36));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:371>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:371>
 		int32_t L_37 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_multiply(L_37, 4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:373>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:373>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_38 = V_3;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = ___0_bytes;
 		int32_t L_40 = V_7;
@@ -7181,7 +7181,7 @@ IL_0062:
 		uint8_t L_42 = (L_39)->GetAt(static_cast<il2cpp_array_size_t>(L_41));
 		NullCheck(L_38);
 		L_38->___b0 = L_42;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:374>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:374>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_43 = V_3;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = ___0_bytes;
 		int32_t L_45 = V_7;
@@ -7190,7 +7190,7 @@ IL_0062:
 		uint8_t L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
 		NullCheck(L_43);
 		L_43->___b1 = L_47;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:375>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:375>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_48 = V_3;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = ___0_bytes;
 		int32_t L_50 = V_7;
@@ -7199,7 +7199,7 @@ IL_0062:
 		uint8_t L_52 = (L_49)->GetAt(static_cast<il2cpp_array_size_t>(L_51));
 		NullCheck(L_48);
 		L_48->___b2 = L_52;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:376>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:376>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_53 = V_3;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = ___0_bytes;
 		int32_t L_55 = V_7;
@@ -7208,7 +7208,7 @@ IL_0062:
 		uint8_t L_57 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_56));
 		NullCheck(L_53);
 		L_53->___b3 = L_57;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:378>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:378>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_58 = __this->___arr;
 		int32_t L_59 = V_6;
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_60 = V_3;
@@ -7217,14 +7217,14 @@ IL_0062:
 		float L_62 = ___3_mult;
 		NullCheck(L_58);
 		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(L_59), (float)((float)il2cpp_codegen_multiply(L_61, L_62)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
 		int32_t L_63 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_0104:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:367>
 		int32_t L_64 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_65 = V_2;
 		int32_t L_66 = L_65.___z;
@@ -7234,14 +7234,14 @@ IL_0104:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
 		int32_t L_67 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_67, 1));
 	}
 
 IL_0117:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:366>
 		int32_t L_68 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_69 = V_2;
 		int32_t L_70 = L_69.___x;
@@ -7251,7 +7251,7 @@ IL_0117:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:380>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:380>
 		return;
 	}
 }
@@ -7259,12 +7259,12 @@ IL_0117:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeights_m654BB1B5897C52CBC58F4BBC9C8DE434E4C10730 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* ___0_heights, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:403>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:403>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_0 = ___0_heights;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Matrix_ImportHeights_m5196BF6D15EE0B4CAC90FFBC4D3B164B66E46E12(__this, L_0, L_2, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:403>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:403>
 		return;
 	}
 }
@@ -7287,7 +7287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeights_m5196BF6D15EE0B4CAC
 	int32_t V_8 = 0;
 	int32_t V_9 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:406>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:406>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_0 = ___0_heights;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -7297,25 +7297,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeights_m5196BF6D15EE0B4CAC
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:407>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:407>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_heightsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:409>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:409>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:410>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:410>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:410>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:410>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -7324,7 +7324,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeights_m5196BF6D15EE0B4CAC
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -7333,7 +7333,7 @@ IL_0049:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:415>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:415>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -7346,19 +7346,19 @@ IL_0053:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:416>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:416>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:417>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:417>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:419>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:419>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_7;
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_36 = ___0_heights;
@@ -7369,14 +7369,14 @@ IL_0053:
 		L_39 = (L_36)->GetAt(L_37, L_38);
 		NullCheck(L_34);
 		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (float)L_39);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
 		int32_t L_40 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00c6:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:413>
 		int32_t L_41 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = V_4;
 		int32_t L_43 = L_42.___z;
@@ -7386,14 +7386,14 @@ IL_00c6:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
 		int32_t L_44 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 	}
 
 IL_00d7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:412>
 		int32_t L_45 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_46 = V_4;
 		int32_t L_47 = L_46.___x;
@@ -7403,7 +7403,7 @@ IL_00d7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:421>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:421>
 		return;
 	}
 }
@@ -7411,12 +7411,12 @@ IL_00d7:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeightStrips_mD10EF2BAEF8595C8EEBFB9122C3C1C0909B6229A (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* ___0_heights, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:424>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:424>
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_0 = ___0_heights;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Matrix_ImportHeightStrips_m074218F078B9F48FA2AE9B2E9270A181B2822DB6(__this, L_0, L_2, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:424>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:424>
 		return;
 	}
 }
@@ -7426,16 +7426,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportHeightStrips_m074218F078B9F
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:428>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:428>
 		V_0 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
 		V_1 = 0;
 		goto IL_0026;
 	}
 
 IL_0006:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:431>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:431>
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_0 = ___0_heights;
 		int32_t L_1 = V_1;
 		NullCheck(L_0);
@@ -7446,7 +7446,7 @@ IL_0006:
 		memset((&L_5), 0, sizeof(L_5));
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&L_5), 0, L_4, NULL);
 		Matrix_ImportHeights_m5196BF6D15EE0B4CAC90FFBC4D3B164B66E46E12(__this, L_3, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:432>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:432>
 		int32_t L_6 = V_0;
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_7 = ___0_heights;
 		int32_t L_8 = V_1;
@@ -7457,14 +7457,14 @@ IL_0006:
 		int32_t L_11;
 		L_11 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_10, 0, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, L_11));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0026:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:429>
 		int32_t L_13 = V_1;
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_14 = ___0_heights;
 		NullCheck(L_14);
@@ -7474,7 +7474,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:434>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:434>
 		return;
 	}
 }
@@ -7482,13 +7482,13 @@ IL_0026:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportSplats_m51C0A47C1BD0E7ABB0AC19F70B179D4B7D1E4E02 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* ___0_splats, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:456>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:456>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_0 = ___0_splats;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ImportSplats_m26DFCB93A34BE569EEF9E610565DF2C5F3C88A18(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:456>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:456>
 		return;
 	}
 }
@@ -7511,7 +7511,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportSplats_m26DFCB93A34BE569EEF
 	int32_t V_8 = 0;
 	int32_t V_9 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:459>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:459>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_0 = ___0_splats;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -7521,25 +7521,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportSplats_m26DFCB93A34BE569EEF
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:460>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:460>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_splatsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:462>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:462>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:463>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:463>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:463>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:463>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -7548,7 +7548,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportSplats_m26DFCB93A34BE569EEF
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -7557,7 +7557,7 @@ IL_0049:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:468>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:468>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -7570,19 +7570,19 @@ IL_0053:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:469>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:469>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:470>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:470>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:472>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:472>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_7;
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_36 = ___0_splats;
@@ -7594,14 +7594,14 @@ IL_0053:
 		L_40 = (L_36)->GetAt(L_37, L_38, L_39);
 		NullCheck(L_34);
 		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (float)L_40);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
 		int32_t L_41 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_41, 1));
 	}
 
 IL_00c7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:466>
 		int32_t L_42 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_43 = V_4;
 		int32_t L_44 = L_43.___z;
@@ -7611,14 +7611,14 @@ IL_00c7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
 		int32_t L_45 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 	}
 
 IL_00d8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:465>
 		int32_t L_46 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_47 = V_4;
 		int32_t L_48 = L_47.___x;
@@ -7628,7 +7628,7 @@ IL_00d8:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:474>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:474>
 		return;
 	}
 }
@@ -7636,7 +7636,7 @@ IL_00d8:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportDetail_m75E0D2E7280FD759FAD0AAD785DDB141B05F61CD (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* ___0_detail, float ___1_density, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:497>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:497>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_0 = ___0_detail;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -7664,7 +7664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportDetail_m21FF6DCA7E95452284E
 	int32_t V_9 = 0;
 	float V_10 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:500>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:500>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_0 = ___0_detail;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -7674,25 +7674,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportDetail_m21FF6DCA7E95452284E
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:501>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:501>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_detailOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:503>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:503>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:504>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:504>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:504>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:504>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -7701,7 +7701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportDetail_m21FF6DCA7E95452284E
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -7710,7 +7710,7 @@ IL_0049:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:509>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:509>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -7723,19 +7723,19 @@ IL_0053:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:510>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:510>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:511>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:511>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:513>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:513>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_34 = ___0_detail;
 		int32_t L_35 = V_9;
 		int32_t L_36 = V_8;
@@ -7743,21 +7743,21 @@ IL_0053:
 		int32_t L_37;
 		L_37 = (L_34)->GetAt(L_35, L_36);
 		V_10 = ((float)L_37);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:514>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:514>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_38 = __this->___arr;
 		int32_t L_39 = V_7;
 		float L_40 = V_10;
 		float L_41 = ___2_density;
 		NullCheck(L_38);
 		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(L_39), (float)((float)(L_40/L_41)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
 		int32_t L_42 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00cd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:507>
 		int32_t L_43 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_44 = V_4;
 		int32_t L_45 = L_44.___z;
@@ -7767,14 +7767,14 @@ IL_00cd:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
 		int32_t L_46 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_46, 1));
 	}
 
 IL_00e1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:506>
 		int32_t L_47 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_48 = V_4;
 		int32_t L_49 = L_48.___x;
@@ -7784,7 +7784,7 @@ IL_00e1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:516>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:516>
 		return;
 	}
 }
@@ -7792,14 +7792,14 @@ IL_00e1:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportData_mA87C0E727403CC54929EDB88953900D6E456B4D5 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_data, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:520>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:520>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_0 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = (-1);
 		___1_channel = L_3;
 		Matrix_ImportData_m24171F5443E2C851E344F3B69B08439084062FB2(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:520>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:520>
 		return;
 	}
 }
@@ -7815,7 +7815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ImportData_m24171F5443E2C851E344F
 	SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* V_4 = NULL;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:525>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:525>
 		int32_t L_0 = ___2_channel;
 		if ((((int32_t)L_0) == ((int32_t)(-1))))
 		{
@@ -7843,11 +7843,11 @@ IL_000c:
 IL_0012:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:527>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:527>
 		int32_t L_5 = V_0;
 		int32_t L_6 = V_0;
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_1), L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:528>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:528>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___1_dataOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9 = V_1;
@@ -7857,7 +7857,7 @@ IL_0012:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_11;
 		L_11 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_7, L_10, NULL);
 		V_2 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:529>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:529>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_12 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = L_12.___size;
 		int32_t L_14 = L_13.___x;
@@ -7878,13 +7878,13 @@ IL_0012:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:529>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:529>
 		return;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:531>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:531>
 		int32_t L_18 = ___2_channel;
 		if ((!(((uint32_t)L_18) == ((uint32_t)(-1)))))
 		{
@@ -7892,7 +7892,7 @@ IL_004a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:533>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:533>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_19 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_20 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_21 = L_20.___offset;
@@ -7914,7 +7914,7 @@ IL_004a:
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_36;
 		L_36 = TerrainData_GetHeights_m3E5C109E98E72A23E39B92F7DF48D87888B2D488(L_19, ((int32_t)il2cpp_codegen_subtract(L_22, L_24)), ((int32_t)il2cpp_codegen_subtract(L_27, L_29)), L_32, L_35, NULL);
 		V_3 = L_36;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:534>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:534>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_37 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_38 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_39 = L_38.___offset;
@@ -7924,7 +7924,7 @@ IL_004a:
 
 IL_009d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:539>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:539>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_40 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_41 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = L_41.___offset;
@@ -7946,13 +7946,13 @@ IL_009d:
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_57;
 		L_57 = TerrainData_GetAlphamaps_m2DEF5D2068D54BDAE78661483C1FC4936B06EA01(L_40, ((int32_t)il2cpp_codegen_subtract(L_43, L_45)), ((int32_t)il2cpp_codegen_subtract(L_48, L_50)), L_53, L_56, NULL);
 		V_4 = L_57;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:540>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:540>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_58 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_59 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_60 = L_59.___offset;
 		int32_t L_61 = ___2_channel;
 		Matrix_ImportSplats_m26DFCB93A34BE569EEF9E610565DF2C5F3C88A18(__this, L_58, L_60, L_61, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:542>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:542>
 		return;
 	}
 }
@@ -7960,13 +7960,13 @@ IL_009d:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m932978115163C5742FB46DA1395AF60C00F92826 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_tex, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:549>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:549>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ExportTexture_m831CE8A734ADCFBDB5E74E2A534CA92A1E8E5E48(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:549>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:549>
 		return;
 	}
 }
@@ -7985,7 +7985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m831CE8A734ADCFBDB5
 	memset((&V_1), 0, sizeof(V_1));
 	ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:556>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:556>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -7995,7 +7995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m831CE8A734ADCFBDB5
 		int32_t L_3;
 		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_2);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:558>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:558>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_4 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_0;
@@ -8005,7 +8005,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m831CE8A734ADCFBDB5
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_4, L_7, NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:561>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:561>
 		int32_t L_9 = ___2_channel;
 		if ((((int32_t)L_9) >= ((int32_t)0)))
 		{
@@ -8013,7 +8013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m831CE8A734ADCFBDB5
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:562>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:562>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = L_10.___size;
 		int32_t L_12 = L_11.___x;
@@ -8027,7 +8027,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTexture_m831CE8A734ADCFBDB5
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:564>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:564>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_17 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_18 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_19 = L_18.___offset;
@@ -8053,7 +8053,7 @@ IL_0049:
 
 IL_008a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:566>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:566>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_35 = V_2;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_36 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_37 = L_36.___offset;
@@ -8061,7 +8061,7 @@ IL_008a:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_39 = L_38.___size;
 		int32_t L_40 = ___2_channel;
 		Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D89D0BF8ADE644A38B8964(__this, L_35, L_37, L_39, L_40, (bool)1, (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)NULL, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:567>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:567>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_41 = ___0_tex;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_42 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_43 = L_42.___offset;
@@ -8082,11 +8082,11 @@ IL_008a:
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_58 = V_2;
 		NullCheck(L_41);
 		Texture2D_SetPixels_mDB995CC94B081D08FC97B93CED45A80F45EB2237(L_41, ((int32_t)il2cpp_codegen_subtract(L_44, L_46)), ((int32_t)il2cpp_codegen_subtract(L_49, L_51)), L_54, L_57, L_58, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:569>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:569>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_59 = ___0_tex;
 		NullCheck(L_59);
 		Texture2D_Apply_mA014182C9EE0BBF6EEE3B286854F29E50EB972DC(L_59, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:570>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:570>
 		return;
 	}
 }
@@ -8104,7 +8104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTextureRaw_m12DCF5737525182
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:577>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:577>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -8133,7 +8133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTextureRaw_m12DCF5737525182
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:578>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:578>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)((int32_t)9));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
 		NullCheck(L_11);
@@ -8195,7 +8195,7 @@ IL_0033:
 
 IL_00bf:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:582>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:582>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_36 = ___0_tex;
 		NullCheck(L_36);
 		int32_t L_37;
@@ -8254,163 +8254,163 @@ IL_00bf:
 
 IL_00ff:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:585>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:585>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_41 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_42;
 		L_42 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_41, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_42, 4)));
 		V_0 = L_43;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:586>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:586>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_45 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_46 = L_45->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_47 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_48 = L_47->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_44, L_46, L_48, 0, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:587>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:587>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_50 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_51 = L_50->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_52 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_53 = L_52->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_49, L_51, L_53, 1, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:588>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:588>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_55 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_56 = L_55->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_57 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_58 = L_57->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_54, L_56, L_58, 2, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:589>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:589>
 		goto IL_0325;
 	}
 
 IL_0174:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:592>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:592>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_59 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_60;
 		L_60 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_59, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_61 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_60, 4)));
 		V_0 = L_61;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:593>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:593>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_63 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_64 = L_63->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_65 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_66 = L_65->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_62, L_64, L_66, 1, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:594>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:594>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_67 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_68 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_69 = L_68->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_70 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_71 = L_70->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_67, L_69, L_71, 2, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:595>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:595>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_72 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_73 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_74 = L_73->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_75 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_76 = L_75->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_72, L_74, L_76, 3, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:596>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:596>
 		goto IL_0325;
 	}
 
 IL_01e9:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:599>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:599>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_77 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_78;
 		L_78 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_77, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_79 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_78, 3)));
 		V_0 = L_79;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:600>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:600>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_81 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_82 = L_81->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_83 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_84 = L_83->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_80, L_82, L_84, 0, 3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:601>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:601>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_85 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_86 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_87 = L_86->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_88 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_89 = L_88->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_85, L_87, L_89, 1, 3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:602>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:602>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_90 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_91 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_92 = L_91->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_93 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_94 = L_93->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_90, L_92, L_94, 2, 3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:603>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:603>
 		goto IL_0325;
 	}
 
 IL_025e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:606>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:606>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_95 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_96;
 		L_96 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_95, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_97 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_96);
 		V_0 = L_97;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:607>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:607>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_98 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_99 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_100 = L_99->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_101 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_102 = L_101->___size;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_98, L_100, L_102, 0, 1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:608>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:608>
 		goto IL_0325;
 	}
 
 IL_0293:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:611>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:611>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_103 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_104;
 		L_104 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_103, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_105 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_104, 2)));
 		V_0 = L_105;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:612>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:612>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_106 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_107 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_108 = L_107->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_109 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_110 = L_109->___size;
 		Matrix_ExportRaw16_m61FEB09AAA87DA031664C4C32C94376A7A966111(__this, L_106, L_108, L_110, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:613>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:613>
 		goto IL_0325;
 	}
 
 IL_02c5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:616>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:616>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_111 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		int32_t L_112;
 		L_112 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20(L_111, NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_113 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_112, 4)));
 		V_0 = L_113;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:617>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:617>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_114 = V_0;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_115 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_116 = L_115->___offset;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_117 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_118 = L_117->___size;
 		Matrix_ExportRawFloat_mDD84FC0DE220837DE01AE47D86C1A18F096F5D87(__this, L_114, L_116, L_118, (1.0f), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:618>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:618>
 		goto IL_0325;
 	}
 
 IL_02fc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:621>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:621>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_119 = ___0_tex;
 		NullCheck(L_119);
 		int32_t L_120;
@@ -8428,16 +8428,16 @@ IL_02fc:
 
 IL_0325:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:624>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:624>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_125 = ___0_tex;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_126 = V_0;
 		NullCheck(L_125);
 		Texture2D_LoadRawTextureData_mB8D1DEB5FF8715A871D8043D48C9054FCFF4ED1B(L_125, L_126, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:625>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:625>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_127 = ___0_tex;
 		NullCheck(L_127);
 		Texture2D_Apply_mA014182C9EE0BBF6EEE3B286854F29E50EB972DC(L_127, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:626>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:626>
 		return;
 	}
 }
@@ -8449,13 +8449,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTextureRaw_m7689B3BDBAA9731
 	memset((&V_1), 0, sizeof(V_1));
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:631>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:631>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_tex;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = Texture2D_get_format_mE39DD922F83CA1097383309278BB6F20636A7D9D(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:632>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:632>
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)4)))
 		{
@@ -8498,7 +8498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTextureRaw_m7689B3BDBAA9731
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:633>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:633>
 		Exception_t* L_8 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1C01F88E4526638C15485C49F5B74F6D18692FD8)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ExportTextureRaw_m7689B3BDBAA973101ECDAB1CD400196D81CBAEE8_RuntimeMethod_var)));
@@ -8506,7 +8506,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTextureRaw_m7689B3BDBAA9731
 
 IL_002d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:635>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:635>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = ___0_tex;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -8516,7 +8516,7 @@ IL_002d:
 		int32_t L_12;
 		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_11);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_1), L_10, L_12, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:637>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:637>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_13 = ___0_tex;
 		NullCheck(L_13);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14;
@@ -8575,22 +8575,22 @@ IL_002d:
 
 IL_0077:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:641>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:641>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_19 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_20 = V_1;
 		int32_t L_21 = ___2_channel;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_18, L_19, L_20, L_21, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:641>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:641>
 		goto IL_00d0;
 	}
 
 IL_0084:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
 		int32_t L_22 = ___2_channel;
 		___2_channel = ((int32_t)il2cpp_codegen_add(L_22, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
 		int32_t L_23 = ___2_channel;
 		if ((!(((uint32_t)L_23) == ((uint32_t)5))))
 		{
@@ -8598,59 +8598,59 @@ IL_0084:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
 		___2_channel = 0;
 	}
 
 IL_0090:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_25 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_26 = V_1;
 		int32_t L_27 = ___2_channel;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_24, L_25, L_26, L_27, 4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:642>
 		goto IL_00d0;
 	}
 
 IL_009d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:643>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:643>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_30 = V_1;
 		int32_t L_31 = ___2_channel;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_28, L_29, L_30, L_31, 3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:643>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:643>
 		goto IL_00d0;
 	}
 
 IL_00aa:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:644>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:644>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_33 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_34 = V_1;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_32, L_33, L_34, 0, 1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:644>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:644>
 		goto IL_00d0;
 	}
 
 IL_00b7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:645>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:645>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_36 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_37 = V_1;
 		Matrix_ExportRaw16_m61FEB09AAA87DA031664C4C32C94376A7A966111(__this, L_35, L_36, L_37, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:645>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:645>
 		goto IL_00d0;
 	}
 
 IL_00c2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:646>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:646>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_39 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_40 = V_1;
@@ -8659,16 +8659,16 @@ IL_00c2:
 
 IL_00d0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:649>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:649>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_41 = ___0_tex;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = V_2;
 		NullCheck(L_41);
 		Texture2D_LoadRawTextureData_mB8D1DEB5FF8715A871D8043D48C9054FCFF4ED1B(L_41, L_42, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:650>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:650>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_43 = ___0_tex;
 		NullCheck(L_43);
 		Texture2D_Apply_mA014182C9EE0BBF6EEE3B286854F29E50EB972DC(L_43, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:651>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:651>
 		return;
 	}
 }
@@ -8676,7 +8676,7 @@ IL_00d0:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_m62D1F6B3D19DF4E8FD234F791584D204F6D63031 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_colors, int32_t ___1_width, int32_t ___2_height, int32_t ___3_channel, bool ___4_markOutrange, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___5_mask, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:654>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:654>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_0 = ___0_colors;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -8689,7 +8689,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_m62D1F6B3D19DF4E8FD2
 		bool L_7 = ___4_markOutrange;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_8 = ___5_mask;
 		Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D89D0BF8ADE644A38B8964(__this, L_0, L_2, L_5, L_6, L_7, L_8, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:654>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:654>
 		return;
 	}
 }
@@ -8697,7 +8697,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_m62D1F6B3D19DF4E8FD2
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_mD52B4F826C45EC229E3C6A256C8B912F5D3C2C0E (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_colors, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_colorsSize, int32_t ___2_channel, bool ___3_markOutrange, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___4_mask, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:655>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:655>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_0 = ___0_colors;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -8706,7 +8706,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_mD52B4F826C45EC229E3
 		bool L_5 = ___3_markOutrange;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_6 = ___4_mask;
 		Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D89D0BF8ADE644A38B8964(__this, L_0, L_2, L_3, L_4, L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:655>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:655>
 		return;
 	}
 }
@@ -8725,7 +8725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D
 	int32_t V_6 = 0;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:658>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:658>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_0 = ___0_colors;
 		NullCheck(L_0);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___2_colorsSize;
@@ -8738,7 +8738,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:659>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:659>
 		Exception_t* L_5 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D89D0BF8ADE644A38B8964_RuntimeMethod_var)));
@@ -8746,7 +8746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportColors_mBF7E5BCA5AA8CC1A63D
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:661>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:661>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___1_colorsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___2_colorsSize;
@@ -8756,15 +8756,15 @@ IL_001d:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10;
 		L_10 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:662>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:662>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:662>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:662>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_1;
 		int32_t L_14 = L_13.___x;
 		V_3 = L_14;
@@ -8773,7 +8773,7 @@ IL_001d:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_15 = V_1;
 		int32_t L_16 = L_15.___z;
 		V_4 = L_16;
@@ -8782,7 +8782,7 @@ IL_004c:
 
 IL_0059:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:667>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:667>
 		int32_t L_17 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_18 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_19 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_18->___offset);
@@ -8795,7 +8795,7 @@ IL_0059:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
 		int32_t L_27 = L_26->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_17, L_20)), L_23)), L_24)), L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:668>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:668>
 		int32_t L_28 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = ___1_colorsOffset;
 		int32_t L_30 = L_29.___z;
@@ -8805,14 +8805,14 @@ IL_0059:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_34 = ___1_colorsOffset;
 		int32_t L_35 = L_34.___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_28, L_30)), L_32)), L_33)), L_35));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:670>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:670>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_36 = __this->___arr;
 		int32_t L_37 = V_5;
 		NullCheck(L_36);
 		int32_t L_38 = L_37;
 		float L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
 		V_7 = L_39;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:671>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:671>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_40 = ___5_mask;
 		if (!L_40)
 		{
@@ -8820,7 +8820,7 @@ IL_0059:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:672>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:672>
 		float L_41 = V_7;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_42 = ___5_mask;
 		NullCheck(L_42);
@@ -8834,7 +8834,7 @@ IL_0059:
 
 IL_00cb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:675>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:675>
 		float L_47 = V_7;
 		bool L_48 = ___4_markOutrange;
 		if (!((int32_t)(((((float)L_47) > ((float)(1.0f)))? 1 : 0)&(int32_t)L_48)))
@@ -8843,7 +8843,7 @@ IL_00cb:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:675>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:675>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_49 = ___0_colors;
 		int32_t L_50 = V_6;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_51;
@@ -8856,7 +8856,7 @@ IL_00cb:
 
 IL_00ff:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:676>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:676>
 		float L_52 = V_7;
 		bool L_53 = ___4_markOutrange;
 		if (!((int32_t)(((((float)L_52) < ((float)(0.0f)))? 1 : 0)&(int32_t)L_53)))
@@ -8865,7 +8865,7 @@ IL_00ff:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:676>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:676>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_54 = ___0_colors;
 		int32_t L_55 = V_6;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_56;
@@ -8905,73 +8905,73 @@ IL_0133:
 
 IL_014c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:679>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:679>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_58 = ___0_colors;
 		int32_t L_59 = V_6;
 		NullCheck(L_58);
 		float L_60 = V_7;
 		((L_58)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_59)))->___r = L_60;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:679>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:679>
 		goto IL_01cc;
 	}
 
 IL_015d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:680>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:680>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_61 = ___0_colors;
 		int32_t L_62 = V_6;
 		NullCheck(L_61);
 		float L_63 = V_7;
 		((L_61)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_62)))->___g = L_63;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:680>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:680>
 		goto IL_01cc;
 	}
 
 IL_016e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:681>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:681>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_64 = ___0_colors;
 		int32_t L_65 = V_6;
 		NullCheck(L_64);
 		float L_66 = V_7;
 		((L_64)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_65)))->___b = L_66;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:681>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:681>
 		goto IL_01cc;
 	}
 
 IL_017f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:682>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:682>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_67 = ___0_colors;
 		int32_t L_68 = V_6;
 		NullCheck(L_67);
 		float L_69 = V_7;
 		((L_67)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_68)))->___a = L_69;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:682>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:682>
 		goto IL_01cc;
 	}
 
 IL_0190:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_70 = ___0_colors;
 		int32_t L_71 = V_6;
 		NullCheck(L_70);
 		float L_72 = V_7;
 		((L_70)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_71)))->___r = L_72;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_73 = ___0_colors;
 		int32_t L_74 = V_6;
 		NullCheck(L_73);
 		float L_75 = V_7;
 		((L_73)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_74)))->___g = L_75;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_76 = ___0_colors;
 		int32_t L_77 = V_6;
 		NullCheck(L_76);
 		float L_78 = V_7;
 		((L_76)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_77)))->___b = L_78;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:683>
 		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_79 = ___0_colors;
 		int32_t L_80 = V_6;
 		NullCheck(L_79);
@@ -8981,14 +8981,14 @@ IL_0190:
 
 IL_01cc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
 		int32_t L_82 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_82, 1));
 	}
 
 IL_01d2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:665>
 		int32_t L_83 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_84 = V_2;
 		int32_t L_85 = L_84.___z;
@@ -8998,14 +8998,14 @@ IL_01d2:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
 		int32_t L_86 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_86, 1));
 	}
 
 IL_01e3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:664>
 		int32_t L_87 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_88 = V_2;
 		int32_t L_89 = L_88.___x;
@@ -9015,7 +9015,7 @@ IL_01e3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:686>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:686>
 		return;
 	}
 }
@@ -9023,7 +9023,7 @@ IL_01e3:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_mC1645FD59DF68D3D04B63849880C7C4D3E454BD7 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, int32_t ___3_start, int32_t ___4_step, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:689>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:689>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		int32_t L_1 = ___1_width;
 		int32_t L_2 = ___2_height;
@@ -9035,7 +9035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_mC1645FD59DF68D3D0
 		int32_t L_6 = ___3_start;
 		int32_t L_7 = ___4_step;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_0, L_3, L_5, L_6, L_7, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:689>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:689>
 		return;
 	}
 }
@@ -9043,7 +9043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_mC1645FD59DF68D3D0
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_m4A1EAC4337E7B03F02E10028CBED05D083B3D948 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_bytesSize, int32_t ___2_start, int32_t ___3_step, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:690>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:690>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_bytesSize;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -9051,7 +9051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_m4A1EAC4337E7B03F0
 		int32_t L_4 = ___2_start;
 		int32_t L_5 = ___3_step;
 		Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9(__this, L_0, L_1, L_3, L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:690>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:690>
 		return;
 	}
 }
@@ -9070,8 +9070,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4
 	int32_t V_6 = 0;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:710>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:711>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:710>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:711>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		NullCheck(L_0);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___2_bytesSize;
@@ -9113,7 +9113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4
 
 IL_004f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:712>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:712>
 		Exception_t* L_18 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_18, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ExportRawBytes_mFF4BAE0326F2EE3A4266DC8C87A5319CB1E372C9_RuntimeMethod_var)));
@@ -9121,7 +9121,7 @@ IL_004f:
 
 IL_005a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:714>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:714>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_19 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_20 = ___1_bytesOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_21 = ___2_bytesSize;
@@ -9131,15 +9131,15 @@ IL_005a:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_23;
 		L_23 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_19, L_22, NULL);
 		V_0 = L_23;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:715>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:715>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_24;
 		L_24 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_24;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:715>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:715>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_25;
 		L_25 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_25;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_26 = V_1;
 		int32_t L_27 = L_26.___x;
 		V_3 = L_27;
@@ -9148,7 +9148,7 @@ IL_005a:
 
 IL_0089:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = V_1;
 		int32_t L_29 = L_28.___z;
 		V_4 = L_29;
@@ -9157,7 +9157,7 @@ IL_0089:
 
 IL_0093:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:720>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:720>
 		int32_t L_30 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_31 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_32 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_31->___offset);
@@ -9170,7 +9170,7 @@ IL_0093:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_39 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_38->___offset);
 		int32_t L_40 = L_39->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_30, L_33)), L_36)), L_37)), L_40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:721>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:721>
 		int32_t L_41 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = ___1_bytesOffset;
 		int32_t L_43 = L_42.___z;
@@ -9180,32 +9180,32 @@ IL_0093:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_47 = ___1_bytesOffset;
 		int32_t L_48 = L_47.___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_41, L_43)), L_45)), L_46)), L_48));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:722>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:722>
 		int32_t L_49 = V_6;
 		int32_t L_50 = ___4_step;
 		int32_t L_51 = ___3_start;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_49, L_50)), L_51));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:724>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:724>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_52 = __this->___arr;
 		int32_t L_53 = V_5;
 		NullCheck(L_52);
 		int32_t L_54 = L_53;
 		float L_55 = (L_52)->GetAt(static_cast<il2cpp_array_size_t>(L_54));
 		V_7 = L_55;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:725>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:725>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = ___0_bytes;
 		int32_t L_57 = V_6;
 		float L_58 = V_7;
 		NullCheck(L_56);
 		(L_56)->SetAt(static_cast<il2cpp_array_size_t>(L_57), (uint8_t)il2cpp_codegen_cast_floating_point<uint8_t, int32_t, float>(((float)il2cpp_codegen_multiply(L_58, (255.0f)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
 		int32_t L_59 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_010f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:718>
 		int32_t L_60 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_61 = V_2;
 		int32_t L_62 = L_61.___z;
@@ -9215,14 +9215,14 @@ IL_010f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
 		int32_t L_63 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_0120:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:717>
 		int32_t L_64 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_65 = V_2;
 		int32_t L_66 = L_65.___x;
@@ -9232,7 +9232,7 @@ IL_0120:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:727>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:727>
 		return;
 	}
 }
@@ -9240,7 +9240,7 @@ IL_0120:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_mC618E63A504048A368737AE9B830943B4573905A (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:731>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:731>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		int32_t L_1 = ___1_width;
 		int32_t L_2 = ___2_height;
@@ -9250,7 +9250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_mC618E63A504048A36873
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_4 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = L_4->___offset;
 		Matrix_ExportRaw16_m61FEB09AAA87DA031664C4C32C94376A7A966111(__this, L_0, L_3, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:731>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:731>
 		return;
 	}
 }
@@ -9258,13 +9258,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_mC618E63A504048A36873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_m6EE75DFCF43D9C9BFC2F74F07BD150E2DCB3CD41 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_texSize, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:732>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:732>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_texSize;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3 = L_2->___offset;
 		Matrix_ExportRaw16_m61FEB09AAA87DA031664C4C32C94376A7A966111(__this, L_0, L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:732>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:732>
 		return;
 	}
 }
@@ -9283,7 +9283,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_m61FEB09AAA87DA031664
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:750>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:750>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___2_texSize;
 		int32_t L_1 = L_0.___x;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = ___2_texSize;
@@ -9296,7 +9296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_m61FEB09AAA87DA031664
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:751>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:751>
 		Exception_t* L_5 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ExportRaw16_m61FEB09AAA87DA031664C4C32C94376A7A966111_RuntimeMethod_var)));
@@ -9304,7 +9304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRaw16_m61FEB09AAA87DA031664
 
 IL_001f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:753>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:753>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___2_texSize;
@@ -9314,15 +9314,15 @@ IL_001f:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10;
 		L_10 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:754>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:754>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:754>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:754>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_1;
 		int32_t L_14 = L_13.___x;
 		V_3 = L_14;
@@ -9331,7 +9331,7 @@ IL_001f:
 
 IL_004e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_15 = V_1;
 		int32_t L_16 = L_15.___z;
 		V_4 = L_16;
@@ -9340,7 +9340,7 @@ IL_004e:
 
 IL_005b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:759>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:759>
 		int32_t L_17 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_18 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_19 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_18->___offset);
@@ -9353,7 +9353,7 @@ IL_005b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
 		int32_t L_27 = L_26->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_17, L_20)), L_23)), L_24)), L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:760>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:760>
 		int32_t L_28 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = ___1_texOffset;
 		int32_t L_30 = L_29.___z;
@@ -9363,18 +9363,18 @@ IL_005b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_34 = ___1_texOffset;
 		int32_t L_35 = L_34.___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_28, L_30)), L_32)), L_33)), L_35));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:761>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:761>
 		int32_t L_36 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_multiply(L_36, 2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:763>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:763>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_37 = __this->___arr;
 		int32_t L_38 = V_5;
 		NullCheck(L_37);
 		int32_t L_39 = L_38;
 		float L_40 = (L_37)->GetAt(static_cast<il2cpp_array_size_t>(L_39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:765>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:765>
 		V_7 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_multiply(L_40, (65536.0f))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:766>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:766>
 		int32_t L_41 = V_7;
 		if ((((int32_t)L_41) < ((int32_t)((int32_t)65536))))
 		{
@@ -9382,32 +9382,32 @@ IL_005b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:766>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:766>
 		V_7 = ((int32_t)65535);
 	}
 
 IL_00d7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:767>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:767>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = ___0_bytes;
 		int32_t L_43 = V_6;
 		int32_t L_44 = V_7;
 		NullCheck(L_42);
 		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(L_43), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_44&((int32_t)255)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:768>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:768>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = ___0_bytes;
 		int32_t L_46 = V_6;
 		int32_t L_47 = V_7;
 		NullCheck(L_45);
 		(L_45)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_46, 1))), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_47>>8))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
 		int32_t L_48 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_00f5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:757>
 		int32_t L_49 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_50 = V_2;
 		int32_t L_51 = L_50.___z;
@@ -9417,14 +9417,14 @@ IL_00f5:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
 		int32_t L_52 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_52, 1));
 	}
 
 IL_0106:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:756>
 		int32_t L_53 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_54 = V_2;
 		int32_t L_55 = L_54.___x;
@@ -9434,7 +9434,7 @@ IL_0106:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:770>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:770>
 		return;
 	}
 }
@@ -9442,7 +9442,7 @@ IL_0106:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mBF5EBC7DC8269B85BA33F6AF31550D1F78657719 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, int32_t ___1_width, int32_t ___2_height, float ___3_mult, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:774>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:774>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		int32_t L_1 = ___1_width;
 		int32_t L_2 = ___2_height;
@@ -9453,7 +9453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mBF5EBC7DC8269B85B
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = L_4->___offset;
 		float L_6 = ___3_mult;
 		Matrix_ExportRawFloat_mDD84FC0DE220837DE01AE47D86C1A18F096F5D87(__this, L_0, L_3, L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:774>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:774>
 		return;
 	}
 }
@@ -9461,14 +9461,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mBF5EBC7DC8269B85B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mB9EBDE66846FEA46F760486CCF0C6D674A706702 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA ___1_texSize, float ___2_mult, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:775>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:775>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bytes;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___1_texSize;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3 = L_2->___offset;
 		float L_4 = ___2_mult;
 		Matrix_ExportRawFloat_mDD84FC0DE220837DE01AE47D86C1A18F096F5D87(__this, L_0, L_1, L_3, L_4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:775>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:775>
 		return;
 	}
 }
@@ -9495,12 +9495,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mDD84FC0DE220837DE
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:795>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:795>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___2_texSize;
 		int32_t L_1 = L_0.___x;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = ___2_texSize;
 		int32_t L_3 = L_2.___z;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:796>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:796>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_bytes;
 		NullCheck(L_4);
 		if ((((int32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(L_1, L_3)), 4))) == ((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length)))))
@@ -9509,7 +9509,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mDD84FC0DE220837DE
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:797>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:797>
 		Exception_t* L_5 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52AB5FACD4CB06AD739E3F3A2A115C047F39DD12)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix_ExportRawFloat_mDD84FC0DE220837DE01AE47D86C1A18F096F5D87_RuntimeMethod_var)));
@@ -9517,7 +9517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportRawFloat_mDD84FC0DE220837DE
 
 IL_001f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:799>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:799>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___1_texOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___2_texSize;
@@ -9527,19 +9527,19 @@ IL_001f:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_10;
 		L_10 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_9, NULL);
 		V_0 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:800>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:800>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:800>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:800>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:802>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:802>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_13 = (FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE*)il2cpp_codegen_object_new(FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE_il2cpp_TypeInfo_var);
 		FloatToBytes__ctor_mC840B06632D0162D1374AE7B8D471EB9F3814464(L_13, NULL);
 		V_3 = L_13;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_14 = V_1;
 		int32_t L_15 = L_14.___x;
 		V_4 = L_15;
@@ -9548,7 +9548,7 @@ IL_001f:
 
 IL_0055:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_16 = V_1;
 		int32_t L_17 = L_16.___z;
 		V_5 = L_17;
@@ -9557,7 +9557,7 @@ IL_0055:
 
 IL_0062:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:807>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:807>
 		int32_t L_18 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_19 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_20 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_19->___offset);
@@ -9570,7 +9570,7 @@ IL_0062:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_27 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_26->___offset);
 		int32_t L_28 = L_27->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_18, L_21)), L_24)), L_25)), L_28));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:808>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:808>
 		int32_t L_29 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_30 = ___1_texOffset;
 		int32_t L_31 = L_30.___z;
@@ -9580,10 +9580,10 @@ IL_0062:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_35 = ___1_texOffset;
 		int32_t L_36 = L_35.___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_29, L_31)), L_33)), L_34)), L_36));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:809>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:809>
 		int32_t L_37 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_multiply(L_37, 4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:811>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:811>
 		int32_t L_38 = V_7;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = ___0_bytes;
 		NullCheck(L_39);
@@ -9602,14 +9602,14 @@ IL_0062:
 
 IL_00ca:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:811>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:811>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral9AB696A37604D665DC97134DBEE44CFE70451B1A, NULL);
 	}
 
 IL_00d4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:813>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:813>
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_41 = V_3;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_42 = __this->___arr;
 		int32_t L_43 = V_6;
@@ -9619,7 +9619,7 @@ IL_00d4:
 		float L_46 = ___3_mult;
 		NullCheck(L_41);
 		L_41->___f = ((float)il2cpp_codegen_multiply(L_45, L_46));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:814>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:814>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = ___0_bytes;
 		int32_t L_48 = V_7;
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_49 = V_3;
@@ -9627,7 +9627,7 @@ IL_00d4:
 		uint8_t L_50 = L_49->___b0;
 		NullCheck(L_47);
 		(L_47)->SetAt(static_cast<il2cpp_array_size_t>(L_48), (uint8_t)L_50);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:815>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:815>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = ___0_bytes;
 		int32_t L_52 = V_7;
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_53 = V_3;
@@ -9635,7 +9635,7 @@ IL_00d4:
 		uint8_t L_54 = L_53->___b1;
 		NullCheck(L_51);
 		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_52, 1))), (uint8_t)L_54);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:816>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:816>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = ___0_bytes;
 		int32_t L_56 = V_7;
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_57 = V_3;
@@ -9643,7 +9643,7 @@ IL_00d4:
 		uint8_t L_58 = L_57->___b2;
 		NullCheck(L_55);
 		(L_55)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_56, 2))), (uint8_t)L_58);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:817>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:817>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = ___0_bytes;
 		int32_t L_60 = V_7;
 		FloatToBytes_t0DB2704B560BCFD37C2083BB289E3932AB6768DE* L_61 = V_3;
@@ -9651,14 +9651,14 @@ IL_00d4:
 		uint8_t L_62 = L_61->___b3;
 		NullCheck(L_59);
 		(L_59)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_60, 3))), (uint8_t)L_62);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
 		int32_t L_63 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_011a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:805>
 		int32_t L_64 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_65 = V_2;
 		int32_t L_66 = L_65.___z;
@@ -9668,14 +9668,14 @@ IL_011a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
 		int32_t L_67 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_67, 1));
 	}
 
 IL_012d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:804>
 		int32_t L_68 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_69 = V_2;
 		int32_t L_70 = L_69.___x;
@@ -9685,7 +9685,7 @@ IL_012d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:819>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:819>
 		return;
 	}
 }
@@ -9693,7 +9693,7 @@ IL_012d:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeights_m39B5804F5D1ACFB03C185D56AE40DD64317DAE21 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* ___0_heights, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:852>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:852>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_0 = ___0_heights;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -9721,7 +9721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeights_m0AFD5222AB4F490472
 	int32_t V_9 = 0;
 	float V_10 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:855>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:855>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_0 = ___0_heights;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -9731,25 +9731,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeights_m0AFD5222AB4F490472
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:856>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:856>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_heightsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:858>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:858>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:859>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:859>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:859>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:859>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -9758,7 +9758,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeights_m0AFD5222AB4F490472
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -9767,7 +9767,7 @@ IL_0049:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:864>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:864>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -9780,40 +9780,40 @@ IL_0053:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:865>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:865>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:866>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:866>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:868>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:868>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_7;
 		NullCheck(L_34);
 		int32_t L_36 = L_35;
 		float L_37 = (L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
 		V_10 = L_37;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:869>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:869>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_38 = ___0_heights;
 		int32_t L_39 = V_9;
 		int32_t L_40 = V_8;
 		float L_41 = V_10;
 		NullCheck(L_38);
 		(L_38)->SetAt(L_39, L_40, L_41);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
 		int32_t L_42 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00ca:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:862>
 		int32_t L_43 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_44 = V_4;
 		int32_t L_45 = L_44.___z;
@@ -9823,14 +9823,14 @@ IL_00ca:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
 		int32_t L_46 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_46, 1));
 	}
 
 IL_00de:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:861>
 		int32_t L_47 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_48 = V_4;
 		int32_t L_49 = L_48.___x;
@@ -9840,7 +9840,7 @@ IL_00de:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:871>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:871>
 		return;
 	}
 }
@@ -9848,12 +9848,12 @@ IL_00de:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeightStrips_m3062D0A4C15DFBF092190C39A6CCC848D6B398D5 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* ___0_heights, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:874>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:874>
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_0 = ___0_heights;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Matrix_ExportHeightStrips_m83F93395697802EE1739AA2553847B82E72573BD(__this, L_0, L_2, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:874>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:874>
 		return;
 	}
 }
@@ -9863,16 +9863,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportHeightStrips_m83F9339569780
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:878>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:878>
 		V_0 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
 		V_1 = 0;
 		goto IL_0026;
 	}
 
 IL_0006:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:881>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:881>
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_0 = ___0_heights;
 		int32_t L_1 = V_1;
 		NullCheck(L_0);
@@ -9883,7 +9883,7 @@ IL_0006:
 		memset((&L_5), 0, sizeof(L_5));
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&L_5), 0, L_4, NULL);
 		Matrix_ExportHeights_m0AFD5222AB4F490472227A65ECD66A3FA7E52B15(__this, L_3, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:882>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:882>
 		int32_t L_6 = V_0;
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_7 = ___0_heights;
 		int32_t L_8 = V_1;
@@ -9894,14 +9894,14 @@ IL_0006:
 		int32_t L_11;
 		L_11 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_10, 0, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, L_11));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0026:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:879>
 		int32_t L_13 = V_1;
 		SingleU5BU2CU5DU5BU5D_tC71C13E2F218DA2CF4050D0D5E692D1EE3F6D746* L_14 = ___0_heights;
 		NullCheck(L_14);
@@ -9911,7 +9911,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:884>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:884>
 		return;
 	}
 }
@@ -9919,13 +9919,13 @@ IL_0026:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportSplats_m35682C12C8DF88542830F69FB81896E9D87EB7A8 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* ___0_splats, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:906>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:906>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_0 = ___0_splats;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ExportSplats_m8851300A1FE15675A0B00EA836485E4DC12DE7F6(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:906>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:906>
 		return;
 	}
 }
@@ -9949,7 +9949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportSplats_m8851300A1FE15675A0B
 	int32_t V_9 = 0;
 	float V_10 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:909>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:909>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_0 = ___0_splats;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -9959,25 +9959,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportSplats_m8851300A1FE15675A0B
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:910>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:910>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_splatsOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:912>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:912>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:913>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:913>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:913>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:913>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -9986,7 +9986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportSplats_m8851300A1FE15675A0B
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -9995,7 +9995,7 @@ IL_0049:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:918>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:918>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -10008,26 +10008,26 @@ IL_0053:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:919>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:919>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:920>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:920>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:922>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:922>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_7;
 		NullCheck(L_34);
 		int32_t L_36 = L_35;
 		float L_37 = (L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
 		V_10 = L_37;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:923>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:923>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_38 = ___0_splats;
 		int32_t L_39 = V_9;
 		int32_t L_40 = V_8;
@@ -10035,14 +10035,14 @@ IL_0053:
 		float L_42 = V_10;
 		NullCheck(L_38);
 		(L_38)->SetAt(L_39, L_40, L_41, L_42);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
 		int32_t L_43 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_43, 1));
 	}
 
 IL_00cb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:916>
 		int32_t L_44 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_45 = V_4;
 		int32_t L_46 = L_45.___z;
@@ -10052,14 +10052,14 @@ IL_00cb:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
 		int32_t L_47 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00df:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:915>
 		int32_t L_48 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_49 = V_4;
 		int32_t L_50 = L_49.___x;
@@ -10069,7 +10069,7 @@ IL_00df:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:925>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:925>
 		return;
 	}
 }
@@ -10077,7 +10077,7 @@ IL_00df:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportDetail_m4DE3AFB0987D7B5F48179FBED71B4F1B6020EC57 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* ___0_detail, int32_t ___1_channel, Noise_tF72374704ECBA9EC78B10AE6C08652C1A1F990BF* ___2_random, float ___3_density, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:948>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:948>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_0 = ___0_detail;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
@@ -10111,7 +10111,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportDetail_m2B46FD7FF0AB7E0DD8C
 	int32_t V_12 = 0;
 	int32_t G_B14_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:951>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:951>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_0 = ___0_detail;
 		NullCheck((RuntimeArray*)L_0);
 		int32_t L_1;
@@ -10121,25 +10121,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportDetail_m2B46FD7FF0AB7E0DD8C
 		int32_t L_3;
 		L_3 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935((RuntimeArray*)L_2, 0, NULL);
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), L_1, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:952>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:952>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = ___1_detailOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_0;
 		CoordRect__ctor_mD92761650406B770DA2F2C98B1CF1492BED5939E((&V_1), L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:954>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:954>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = V_1;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:955>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:955>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_2), NULL);
 		V_3 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:955>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:955>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_2), NULL);
 		V_4 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_3;
 		int32_t L_12 = L_11.___x;
 		V_5 = L_12;
@@ -10148,7 +10148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportDetail_m2B46FD7FF0AB7E0DD8C
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_3;
 		int32_t L_14 = L_13.___z;
 		V_6 = L_14;
@@ -10157,7 +10157,7 @@ IL_0049:
 
 IL_0056:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:960>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:960>
 		int32_t L_15 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_16 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
@@ -10170,26 +10170,26 @@ IL_0056:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
 		int32_t L_25 = L_24->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_18)), L_21)), L_22)), L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:961>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:961>
 		int32_t L_26 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_27 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_28 = L_27.___offset;
 		int32_t L_29 = L_28.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_26, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:962>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:962>
 		int32_t L_30 = V_6;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_1;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
 		int32_t L_33 = L_32.___z;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_30, L_33));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:964>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:964>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_7;
 		NullCheck(L_34);
 		int32_t L_36 = L_35;
 		float L_37 = (L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
 		V_10 = L_37;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:971>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:971>
 		int32_t L_38 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_39 = V_4;
 		int32_t L_40 = L_39.___x;
@@ -10208,7 +10208,7 @@ IL_0056:
 
 IL_00d4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:972>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:972>
 		int32_t L_45 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_46 = V_4;
 		int32_t L_47 = L_46.___z;
@@ -10230,7 +10230,7 @@ IL_00d4:
 
 IL_00fc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:973>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:973>
 		int32_t L_55 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_56 = V_4;
 		int32_t L_57 = L_56.___x;
@@ -10261,11 +10261,11 @@ IL_00fc:
 
 IL_0133:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:985>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:985>
 		float L_68 = V_10;
 		float L_69 = ___4_density;
 		V_10 = ((float)il2cpp_codegen_multiply(L_68, L_69));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:988>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:988>
 		Noise_tF72374704ECBA9EC78B10AE6C08652C1A1F990BF* L_70 = ___3_random;
 		int32_t L_71 = ___2_channel;
 		int32_t L_72 = V_5;
@@ -10274,13 +10274,13 @@ IL_0133:
 		float L_74;
 		L_74 = Noise_Random_mAC8AB7134D5CD21D6F649E4F08D091F2D6A9946F(L_70, L_71, L_72, L_73, NULL);
 		V_11 = L_74;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:991>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:991>
 		float L_75 = V_10;
 		V_12 = il2cpp_codegen_cast_double_to_int<int32_t>(L_75);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:992>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:992>
 		float L_76 = V_10;
 		int32_t L_77 = V_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:993>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:993>
 		float L_78 = V_11;
 		if ((!(((float)((float)il2cpp_codegen_subtract(L_76, ((float)L_77)))) > ((float)L_78))))
 		{
@@ -10288,14 +10288,14 @@ IL_0133:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:993>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:993>
 		int32_t L_79 = V_12;
 		V_12 = ((int32_t)il2cpp_codegen_add(L_79, 1));
 	}
 
 IL_015d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:995>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:995>
 		float L_80 = V_10;
 		if ((((float)L_80) > ((float)(0.00100000005f))))
 		{
@@ -10315,21 +10315,21 @@ IL_0169:
 IL_016a:
 	{
 		V_12 = G_B14_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:997>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:997>
 		Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F* L_81 = ___0_detail;
 		int32_t L_82 = V_9;
 		int32_t L_83 = V_8;
 		float L_84 = V_10;
 		NullCheck(L_81);
 		(L_81)->SetAt(L_82, L_83, il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_add(L_84, (0.5f)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
 		int32_t L_85 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_85, 1));
 	}
 
 IL_0185:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:958>
 		int32_t L_86 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_87 = V_4;
 		int32_t L_88 = L_87.___z;
@@ -10339,14 +10339,14 @@ IL_0185:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
 		int32_t L_89 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_89, 1));
 	}
 
 IL_0199:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:957>
 		int32_t L_90 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_91 = V_4;
 		int32_t L_92 = L_91.___x;
@@ -10356,7 +10356,7 @@ IL_0199:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:999>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:999>
 		return;
 	}
 }
@@ -10364,12 +10364,12 @@ IL_0199:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTerrainData_m1CAF73260BCCDFAD965686561F0973F394C0B72B (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_data, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1004>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1004>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_0 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		Matrix_ExportTerrainData_m38C2BFF6D4D6F1B6C0FEBF8FD2198E8746A1C493(__this, L_0, L_2, (-1), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1004>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1004>
 		return;
 	}
 }
@@ -10377,13 +10377,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTerrainData_m1CAF73260BCCDF
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTerrainData_m4E11D53F80D0275266F193E967C0D328776234FD (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_data, int32_t ___1_channel, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1005>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1005>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_0 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2 = L_1->___offset;
 		int32_t L_3 = ___1_channel;
 		Matrix_ExportTerrainData_m38C2BFF6D4D6F1B6C0FEBF8FD2198E8746A1C493(__this, L_0, L_2, L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1005>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1005>
 		return;
 	}
 }
@@ -10405,7 +10405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ExportTerrainData_m38C2BFF6D4D6F1
 	SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* V_4 = NULL;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1008>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1008>
 		int32_t L_0 = ___2_channel;
 		if ((((int32_t)L_0) == ((int32_t)(-1))))
 		{
@@ -10433,11 +10433,11 @@ IL_000c:
 IL_0012:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1010>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1010>
 		int32_t L_5 = V_0;
 		int32_t L_6 = V_0;
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_1), L_5, L_6, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1011>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1011>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7 = __this->___rect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = ___1_dataOffset;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9 = V_1;
@@ -10447,7 +10447,7 @@ IL_0012:
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_11;
 		L_11 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_7, L_10, NULL);
 		V_2 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1012>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1012>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_12 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = L_12.___size;
 		int32_t L_14 = L_13.___x;
@@ -10468,13 +10468,13 @@ IL_0012:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1012>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1012>
 		return;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1014>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1014>
 		int32_t L_18 = ___2_channel;
 		if ((!(((uint32_t)L_18) == ((uint32_t)(-1)))))
 		{
@@ -10482,7 +10482,7 @@ IL_004a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1016>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1016>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_19 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_20 = L_19.___size;
 		int32_t L_21 = L_20.___z;
@@ -10492,12 +10492,12 @@ IL_004a:
 		il2cpp_array_size_t L_26[] = { (il2cpp_array_size_t)L_21, (il2cpp_array_size_t)L_24 };
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_25 = (SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4*)GenArrayNew(SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var, L_26);
 		V_3 = L_25;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1017>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1017>
 		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_27 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_28 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = L_28.___offset;
 		Matrix_ExportHeights_m0AFD5222AB4F490472227A65ECD66A3FA7E52B15(__this, L_27, L_29, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1018>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1018>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_30 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_31 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_32 = L_31.___offset;
@@ -10517,7 +10517,7 @@ IL_004a:
 
 IL_00a3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1023>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1023>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_42 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_43 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_44 = L_43.___offset;
@@ -10539,13 +10539,13 @@ IL_00a3:
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_59;
 		L_59 = TerrainData_GetAlphamaps_m2DEF5D2068D54BDAE78661483C1FC4936B06EA01(L_42, ((int32_t)il2cpp_codegen_subtract(L_45, L_47)), ((int32_t)il2cpp_codegen_subtract(L_50, L_52)), L_55, L_58, NULL);
 		V_4 = L_59;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1024>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1024>
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_60 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_61 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_62 = L_61.___offset;
 		int32_t L_63 = ___2_channel;
 		Matrix_ExportSplats_m8851300A1FE15675A0B00EA836485E4DC12DE7F6(__this, L_60, L_62, L_63, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1025>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1025>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_64 = ___0_data;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_65 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_66 = L_65.___offset;
@@ -10560,7 +10560,7 @@ IL_00a3:
 		SingleU5BU2CU2CU5D_tE902E5192C7283A470AAADB477117789A9682488* L_75 = V_4;
 		NullCheck(L_64);
 		TerrainData_SetAlphamaps_m2FA8E29ADF4D1B2B8286ED0FE61E0CEB1663E423(L_64, ((int32_t)il2cpp_codegen_subtract(L_67, L_69)), ((int32_t)il2cpp_codegen_subtract(L_72, L_74)), L_75, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1027>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1027>
 		return;
 	}
 }
@@ -10569,27 +10569,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fill_m8D2E4785A3838247EFD5BAB6923
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
 		V_0 = 0;
 		goto IL_0011;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1054>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1054>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		float L_2 = ___0_val;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)L_2);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
 		int32_t L_3 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1053>
 		int32_t L_4 = V_0;
 		int32_t L_5 = __this->___count;
 		if ((((int32_t)L_4) < ((int32_t)L_5)))
@@ -10598,7 +10598,7 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1056>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1056>
 		return;
 	}
 }
@@ -10607,14 +10607,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fill_m39FB1C6484CCB2801A8037BC454
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
 		V_0 = 0;
 		goto IL_0018;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1068>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1068>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___0_m;
@@ -10626,14 +10626,14 @@ IL_0004:
 		float L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0018:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1067>
 		int32_t L_8 = V_0;
 		int32_t L_9 = __this->___count;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -10642,7 +10642,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1069>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1069>
 		return;
 	}
 }
@@ -10651,14 +10651,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fill_mD39AD27DB947D17FA32F4DC7255
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
 		V_0 = 0;
 		goto IL_0024;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1081>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1081>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -10671,14 +10671,14 @@ IL_0004:
 		float L_8 = ___1_opacity;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_5, ((float)il2cpp_codegen_subtract((1.0f), L_6)))), ((float)il2cpp_codegen_multiply(L_7, L_8)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0024:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1080>
 		int32_t L_10 = V_0;
 		int32_t L_11 = __this->___count;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -10687,7 +10687,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1082>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1082>
 		return;
 	}
 }
@@ -10697,17 +10697,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Mix_mCCEA1C07CAEDE73AFF240328FD06
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1093>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1093>
 		float L_0 = ___1_opacity;
 		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
 		V_1 = 0;
 		goto IL_002d;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1095>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1095>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_3 = ___0_m;
@@ -10726,14 +10726,14 @@ IL_000c:
 		float L_13 = V_0;
 		NullCheck(L_1);
 		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(L_2), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_7, L_8)), ((float)il2cpp_codegen_multiply(L_12, L_13)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_002d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1094>
 		int32_t L_15 = V_1;
 		int32_t L_16 = __this->___count;
 		if ((((int32_t)L_15) < ((int32_t)L_16)))
@@ -10742,7 +10742,7 @@ IL_002d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1096>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1096>
 		return;
 	}
 }
@@ -10751,14 +10751,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Mix_mCA76894D541CC7B4DF9897EBF6CD
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
 		V_0 = 0;
 		goto IL_0039;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1108>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1108>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -10789,14 +10789,14 @@ IL_0004:
 		float L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_5, ((float)il2cpp_codegen_subtract((1.0f), L_10)))), ((float)il2cpp_codegen_multiply(L_15, L_20)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
 		int32_t L_21 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0039:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1107>
 		int32_t L_22 = V_0;
 		int32_t L_23 = __this->___count;
 		if ((((int32_t)L_22) < ((int32_t)L_23)))
@@ -10805,7 +10805,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1109>
 		return;
 	}
 }
@@ -10815,17 +10815,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Mix_mAD29112A95F740D1CFC617BC625B
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1120>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1120>
 		float L_0 = ___2_opacity;
 		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
 		V_1 = 0;
 		goto IL_0045;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1122>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = __this->___arr;
@@ -10858,14 +10858,14 @@ IL_000c:
 		float L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
 		NullCheck(L_1);
 		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(L_2), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_6, L_7)), ((float)il2cpp_codegen_subtract((1.0f), L_12)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_17, L_18)), L_23)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1121>
 		int32_t L_25 = V_1;
 		int32_t L_26 = __this->___count;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -10874,7 +10874,7 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1123>
 		return;
 	}
 }
@@ -10884,14 +10884,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Mix_mB11D4F9041B4B2937D6A5D68B158
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
 		V_0 = 0;
 		goto IL_007d;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1138>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1138>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___1_mask;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -10900,7 +10900,7 @@ IL_0004:
 		int32_t L_3 = L_2;
 		float L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_1 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1143>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1143>
 		float L_5 = ___3_maskMax;
 		float L_6 = ___2_maskMin;
 		if ((((float)((float)il2cpp_codegen_subtract(L_5, L_6))) == ((float)(0.0f))))
@@ -10909,7 +10909,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1143>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1143>
 		float L_7 = V_1;
 		float L_8 = ___2_maskMin;
 		float L_9 = ___3_maskMax;
@@ -10920,13 +10920,13 @@ IL_0004:
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1144>
 		V_1 = (0.0f);
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
 		float L_11 = V_1;
 		if ((!(((float)L_11) < ((float)(0.0f)))))
 		{
@@ -10934,13 +10934,13 @@ IL_0029:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
 		V_1 = (0.0f);
 	}
 
 IL_0037:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
 		float L_12 = V_1;
 		if ((!(((float)L_12) > ((float)(1.0f)))))
 		{
@@ -10948,17 +10948,17 @@ IL_0037:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1146>
 		V_1 = (1.0f);
 	}
 
 IL_0045:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1148>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1148>
 		float L_13 = V_1;
 		float L_14 = ___6_opacity;
 		V_1 = ((float)il2cpp_codegen_multiply(L_13, L_14));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1149>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1149>
 		bool L_15 = ___4_maskInvert;
 		if (!L_15)
 		{
@@ -10966,14 +10966,14 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1149>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1149>
 		float L_16 = V_1;
 		V_1 = ((float)il2cpp_codegen_subtract((1.0f), L_16));
 	}
 
 IL_0056:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1151>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = __this->___arr;
 		int32_t L_18 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_19 = __this->___arr;
@@ -10992,14 +10992,14 @@ IL_0056:
 		float L_29 = V_1;
 		NullCheck(L_17);
 		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_22, ((float)il2cpp_codegen_subtract((1.0f), L_23)))), ((float)il2cpp_codegen_multiply(L_28, L_29)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
 		int32_t L_30 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_007d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1136>
 		int32_t L_31 = V_0;
 		int32_t L_32 = __this->___count;
 		if ((((int32_t)L_31) < ((int32_t)L_32)))
@@ -11008,7 +11008,7 @@ IL_007d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1153>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1153>
 		return;
 	}
 }
@@ -11018,17 +11018,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_InvMix_m023E7C92664927CA70B753C58
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1165>
 		float L_0 = ___2_opacity;
 		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
 		V_1 = 0;
 		goto IL_0045;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1167>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1167>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = __this->___arr;
@@ -11061,14 +11061,14 @@ IL_000c:
 		float L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
 		NullCheck(L_1);
 		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(L_2), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_6, L_7)), L_12)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_17, L_18)), ((float)il2cpp_codegen_subtract((1.0f), L_23)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1166>
 		int32_t L_25 = V_1;
 		int32_t L_26 = __this->___count;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -11077,7 +11077,7 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1168>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1168>
 		return;
 	}
 }
@@ -11086,14 +11086,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Add_m65DF51881820F48CB81F48E85884
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
 		V_0 = 0;
 		goto IL_0022;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1180>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11108,14 +11108,14 @@ IL_0004:
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		float L_9 = ___1_opacity;
 		*((float*)L_2) = (float)((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(L_8, L_9))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1179>
 		int32_t L_11 = V_0;
 		int32_t L_12 = __this->___count;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -11124,7 +11124,7 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1181>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1181>
 		return;
 	}
 }
@@ -11133,14 +11133,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Add_m21277089B4893B6F92156EFBB136
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
 		V_0 = 0;
 		goto IL_002b;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1193>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11162,14 +11162,14 @@ IL_0004:
 		float L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
 		float L_14 = ___2_opcaity;
 		*((float*)L_2) = (float)((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_8, L_13)), L_14))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
 		int32_t L_15 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1192>
 		int32_t L_16 = V_0;
 		int32_t L_17 = __this->___count;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -11178,7 +11178,7 @@ IL_002b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1194>
 		return;
 	}
 }
@@ -11187,14 +11187,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Add_m9BB3735C4905BC80654438F1AA9D
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
 		V_0 = 0;
 		goto IL_0019;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1206>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11202,14 +11202,14 @@ IL_0004:
 		float L_3 = *((float*)L_2);
 		float L_4 = ___0_add;
 		*((float*)L_2) = (float)((float)il2cpp_codegen_add(L_3, L_4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1205>
 		int32_t L_6 = V_0;
 		int32_t L_7 = __this->___count;
 		if ((((int32_t)L_6) < ((int32_t)L_7)))
@@ -11218,7 +11218,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1207>
 		return;
 	}
 }
@@ -11235,14 +11235,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Blend_m254E40BE64B9B5DFC5E930202E
 	int32_t G_B4_1 = 0;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* G_B4_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
 		V_0 = 0;
 		goto IL_006a;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1220>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___1_mask;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -11258,9 +11258,9 @@ IL_0004:
 		int32_t L_8 = L_7;
 		float L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
 		V_1 = ((float)il2cpp_codegen_add(L_4, L_9));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1221>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1222>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1223>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1221>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1223>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = __this->___arr;
 		int32_t L_11 = V_0;
 		float L_12 = V_1;
@@ -11334,14 +11334,14 @@ IL_0065:
 	{
 		NullCheck(G_B4_2);
 		(G_B4_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B4_1), (float)G_B4_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
 		int32_t L_44 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 	}
 
 IL_006a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1218>
 		int32_t L_45 = V_0;
 		int32_t L_46 = __this->___count;
 		if ((((int32_t)L_45) < ((int32_t)L_46)))
@@ -11350,7 +11350,7 @@ IL_006a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1225>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1225>
 		return;
 	}
 }
@@ -11366,14 +11366,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Max_m05D4E282F21F6DDDA73C8AFC81DB
 	int32_t G_B4_1 = 0;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* G_B4_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
 		V_0 = 0;
 		goto IL_0035;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1237>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___1_mask;
@@ -11431,14 +11431,14 @@ IL_0030:
 	{
 		NullCheck(G_B4_2);
 		(G_B4_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B4_1), (float)G_B4_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
 		int32_t L_22 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1236>
 		int32_t L_23 = V_0;
 		int32_t L_24 = __this->___count;
 		if ((((int32_t)L_23) < ((int32_t)L_24)))
@@ -11447,7 +11447,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1238>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1238>
 		return;
 	}
 }
@@ -11463,14 +11463,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Step_m31F45313849AF88DEE277C03E9B
 	int32_t G_B4_1 = 0;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* G_B4_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
 		V_0 = 0;
 		goto IL_0020;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1250>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -11506,14 +11506,14 @@ IL_001a:
 	{
 		NullCheck(G_B4_2);
 		(G_B4_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B4_1), (float)((float)G_B4_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0020:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1249>
 		int32_t L_8 = V_0;
 		int32_t L_9 = __this->___count;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -11522,7 +11522,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1251>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1251>
 		return;
 	}
 }
@@ -11531,14 +11531,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Subtract_m275C616E23E65D407834880
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
 		V_0 = 0;
 		goto IL_0022;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1263>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1263>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11553,14 +11553,14 @@ IL_0004:
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		float L_9 = ___1_opacity;
 		*((float*)L_2) = (float)((float)il2cpp_codegen_subtract(L_3, ((float)il2cpp_codegen_multiply(L_8, L_9))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1262>
 		int32_t L_11 = V_0;
 		int32_t L_12 = __this->___count;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -11569,7 +11569,7 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1264>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1264>
 		return;
 	}
 }
@@ -11578,14 +11578,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_InvSubtract_m15C00B07497AA3050DD5
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
 		V_0 = 0;
 		goto IL_0023;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1278>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1278>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___0_m;
@@ -11603,14 +11603,14 @@ IL_0004:
 		float L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_6, L_7)), L_11)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
 		int32_t L_12 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1277>
 		int32_t L_13 = V_0;
 		int32_t L_14 = __this->___count;
 		if ((((int32_t)L_13) < ((int32_t)L_14)))
@@ -11619,7 +11619,7 @@ IL_0023:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1279>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1279>
 		return;
 	}
 }
@@ -11629,17 +11629,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Multiply_mCB80EDFD34066660AFD9A99
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1290>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1290>
 		float L_0 = ___1_opacity;
 		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
 		V_1 = 0;
 		goto IL_002c;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1292>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1292>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
@@ -11655,14 +11655,14 @@ IL_000c:
 		float L_10 = ___1_opacity;
 		float L_11 = V_0;
 		*((float*)L_3) = (float)((float)il2cpp_codegen_multiply(L_4, ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_9, L_10)), L_11))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1291>
 		int32_t L_13 = V_1;
 		int32_t L_14 = __this->___count;
 		if ((((int32_t)L_13) < ((int32_t)L_14)))
@@ -11671,7 +11671,7 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1293>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1293>
 		return;
 	}
 }
@@ -11680,14 +11680,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Multiply_mB0172C8D82B30BAECC0CE9A
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
 		V_0 = 0;
 		goto IL_0019;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1305>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1305>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11695,14 +11695,14 @@ IL_0004:
 		float L_3 = *((float*)L_2);
 		float L_4 = ___0_m;
 		*((float*)L_2) = (float)((float)il2cpp_codegen_multiply(L_3, L_4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1304>
 		int32_t L_6 = V_0;
 		int32_t L_7 = __this->___count;
 		if ((((int32_t)L_6) < ((int32_t)L_7)))
@@ -11711,7 +11711,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1306>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1306>
 		return;
 	}
 }
@@ -11720,14 +11720,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_MultiplyInv_m838B655D647412B5F5B0
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
 		V_0 = 0;
 		goto IL_0026;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1320>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1320>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11741,14 +11741,14 @@ IL_0004:
 		int32_t L_7 = L_6;
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		*((float*)L_2) = (float)((float)il2cpp_codegen_multiply(L_3, ((float)il2cpp_codegen_subtract((1.0f), L_8))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0026:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1319>
 		int32_t L_10 = V_0;
 		int32_t L_11 = __this->___count;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -11757,7 +11757,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1321>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1321>
 		return;
 	}
 }
@@ -11767,38 +11767,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Contrast_mBFC88F530454563E0EB7978
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
 		V_0 = 0;
 		goto IL_002a;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1336>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1336>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = ((float)il2cpp_codegen_subtract(L_3, (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1337>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1337>
 		float L_4 = V_1;
 		float L_5 = ___0_m;
 		V_1 = ((float)il2cpp_codegen_multiply(L_4, L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1338>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1338>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = __this->___arr;
 		int32_t L_7 = V_0;
 		float L_8 = V_1;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (float)((float)il2cpp_codegen_add(L_8, (0.5f))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1334>
 		int32_t L_10 = V_0;
 		int32_t L_11 = __this->___count;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -11807,7 +11807,7 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1340>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1340>
 		return;
 	}
 }
@@ -11817,17 +11817,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Divide_m4A7D556D916FE3159BC7B38EE
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1351>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1351>
 		float L_0 = ___1_opacity;
 		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
 		V_1 = 0;
 		goto IL_002c;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1353>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1353>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
@@ -11843,14 +11843,14 @@ IL_000c:
 		float L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
 		float L_11 = V_0;
 		*((float*)L_3) = (float)((float)il2cpp_codegen_multiply(L_4, ((float)il2cpp_codegen_add(((float)(L_5/L_10)), L_11))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1352>
 		int32_t L_13 = V_1;
 		int32_t L_14 = __this->___count;
 		if ((((int32_t)L_13) < ((int32_t)L_14)))
@@ -11859,7 +11859,7 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1354>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1354>
 		return;
 	}
 }
@@ -11869,14 +11869,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Difference_mB7EFE89BE5DCDBFE035E2
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
 		V_0 = 0;
 		goto IL_0030;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1367>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1367>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -11891,7 +11891,7 @@ IL_0004:
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		float L_9 = ___1_opacity;
 		V_1 = ((float)il2cpp_codegen_subtract(L_3, ((float)il2cpp_codegen_multiply(L_8, L_9))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1368>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1368>
 		float L_10 = V_1;
 		if ((!(((float)L_10) < ((float)(0.0f)))))
 		{
@@ -11899,27 +11899,27 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1368>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1368>
 		float L_11 = V_1;
 		V_1 = ((-L_11));
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1369>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1369>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = __this->___arr;
 		int32_t L_13 = V_0;
 		float L_14 = V_1;
 		NullCheck(L_12);
 		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(L_13), (float)L_14);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
 		int32_t L_15 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1365>
 		int32_t L_16 = V_0;
 		int32_t L_17 = __this->___count;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -11928,7 +11928,7 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1371>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1371>
 		return;
 	}
 }
@@ -11939,21 +11939,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Overlay_m296F30306D106A7CE5BC299D
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
 		V_0 = 0;
 		goto IL_0065;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1384>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1384>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1385>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1385>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4 = ___0_m;
 		NullCheck(L_4);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = L_4->___arr;
@@ -11962,12 +11962,12 @@ IL_0004:
 		int32_t L_7 = L_6;
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1387>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1387>
 		float L_9 = V_2;
 		float L_10 = ___1_opacity;
 		float L_11 = ___1_opacity;
 		V_2 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_9, L_10)), ((float)il2cpp_codegen_subtract((0.5f), ((float)(L_11/(2.0f)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1389>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1389>
 		float L_12 = V_1;
 		if ((!(((float)L_12) > ((float)(0.5f)))))
 		{
@@ -11975,7 +11975,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1389>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1389>
 		float L_13 = V_1;
 		float L_14 = V_2;
 		V_2 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), ((float)il2cpp_codegen_subtract((1.0f), L_13)))), ((float)il2cpp_codegen_subtract((1.0f), L_14))))));
@@ -11984,7 +11984,7 @@ IL_0004:
 
 IL_004e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1390>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1390>
 		float L_15 = V_1;
 		float L_16 = V_2;
 		V_2 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_15)), L_16));
@@ -11992,20 +11992,20 @@ IL_004e:
 
 IL_0058:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1392>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1392>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = __this->___arr;
 		int32_t L_18 = V_0;
 		float L_19 = V_2;
 		NullCheck(L_17);
 		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (float)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
 		int32_t L_20 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0065:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1382>
 		int32_t L_21 = V_0;
 		int32_t L_22 = __this->___count;
 		if ((((int32_t)L_21) < ((int32_t)L_22)))
@@ -12014,7 +12014,7 @@ IL_0065:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1394>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1394>
 		return;
 	}
 }
@@ -12025,21 +12025,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_HardLight_m729A2D0C3E677757912B62
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
 		V_0 = 0;
 		goto IL_005f;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1409>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1409>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1410>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1410>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4 = ___0_m;
 		NullCheck(L_4);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = L_4->___arr;
@@ -12048,7 +12048,7 @@ IL_0004:
 		int32_t L_7 = L_6;
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1412>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1412>
 		float L_9 = V_2;
 		if ((!(((float)L_9) > ((float)(0.5f)))))
 		{
@@ -12056,7 +12056,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1412>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1412>
 		float L_10 = V_1;
 		float L_11 = V_2;
 		V_2 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), ((float)il2cpp_codegen_subtract((1.0f), L_10)))), ((float)il2cpp_codegen_subtract((1.0f), L_11))))));
@@ -12065,7 +12065,7 @@ IL_0004:
 
 IL_003c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1413>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1413>
 		float L_12 = V_1;
 		float L_13 = V_2;
 		V_2 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_12)), L_13));
@@ -12073,7 +12073,7 @@ IL_003c:
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1415>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1415>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = __this->___arr;
 		int32_t L_15 = V_0;
 		float L_16 = V_2;
@@ -12082,14 +12082,14 @@ IL_0046:
 		float L_19 = ___1_opacity;
 		NullCheck(L_14);
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(L_15), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_16, L_17)), ((float)il2cpp_codegen_multiply(L_18, ((float)il2cpp_codegen_subtract((1.0f), L_19)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
 		int32_t L_20 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_005f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1407>
 		int32_t L_21 = V_0;
 		int32_t L_22 = __this->___count;
 		if ((((int32_t)L_21) < ((int32_t)L_22)))
@@ -12098,7 +12098,7 @@ IL_005f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1417>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1417>
 		return;
 	}
 }
@@ -12109,21 +12109,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_SoftLight_m1BD9BB70F1BEE87B0343E7
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
 		V_0 = 0;
 		goto IL_004b;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1430>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1430>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1431>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1431>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4 = ___0_m;
 		NullCheck(L_4);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = L_4->___arr;
@@ -12132,14 +12132,14 @@ IL_0004:
 		int32_t L_7 = L_6;
 		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_2 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1432>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1432>
 		float L_9 = V_2;
 		float L_10 = V_1;
 		float L_11 = V_1;
 		float L_12 = V_2;
 		float L_13 = V_1;
 		V_2 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply((2.0f), L_9)))), L_10)), L_11)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_12)), L_13))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1433>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1433>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = __this->___arr;
 		int32_t L_15 = V_0;
 		float L_16 = V_2;
@@ -12148,14 +12148,14 @@ IL_0004:
 		float L_19 = ___1_opacity;
 		NullCheck(L_14);
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(L_15), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_16, L_17)), ((float)il2cpp_codegen_multiply(L_18, ((float)il2cpp_codegen_subtract((1.0f), L_19)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
 		int32_t L_20 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_004b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1428>
 		int32_t L_21 = V_0;
 		int32_t L_22 = __this->___count;
 		if ((((int32_t)L_21) < ((int32_t)L_22)))
@@ -12164,7 +12164,7 @@ IL_004b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1435>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1435>
 		return;
 	}
 }
@@ -12175,14 +12175,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Max_m647B1C286EE32BDE8082F2F5BDD0
 	float V_1 = 0.0f;
 	float G_B4_0 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
 		V_0 = 0;
 		goto IL_0049;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1448>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1448>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_m;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -12225,7 +12225,7 @@ IL_0020:
 IL_0028:
 	{
 		V_1 = G_B4_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1449>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1449>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = __this->___arr;
 		int32_t L_19 = V_0;
 		float L_20 = V_1;
@@ -12238,14 +12238,14 @@ IL_0028:
 		float L_26 = ___1_opacity;
 		NullCheck(L_18);
 		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(L_19), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_20, L_21)), ((float)il2cpp_codegen_multiply(L_25, ((float)il2cpp_codegen_subtract((1.0f), L_26)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
 		int32_t L_27 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1446>
 		int32_t L_28 = V_0;
 		int32_t L_29 = __this->___count;
 		if ((((int32_t)L_28) < ((int32_t)L_29)))
@@ -12254,7 +12254,7 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1451>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1451>
 		return;
 	}
 }
@@ -12265,14 +12265,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Min_m1821F5151EDCB72D91E816B8CD43
 	float V_1 = 0.0f;
 	float G_B4_0 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
 		V_0 = 0;
 		goto IL_0049;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1464>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1464>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_m;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -12315,7 +12315,7 @@ IL_0020:
 IL_0028:
 	{
 		V_1 = G_B4_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1465>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = __this->___arr;
 		int32_t L_19 = V_0;
 		float L_20 = V_1;
@@ -12328,14 +12328,14 @@ IL_0028:
 		float L_26 = ___1_opacity;
 		NullCheck(L_18);
 		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(L_19), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_20, L_21)), ((float)il2cpp_codegen_multiply(L_25, ((float)il2cpp_codegen_subtract((1.0f), L_26)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
 		int32_t L_27 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1462>
 		int32_t L_28 = V_0;
 		int32_t L_29 = __this->___count;
 		if ((((int32_t)L_28) < ((int32_t)L_29)))
@@ -12344,7 +12344,7 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1467>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1467>
 		return;
 	}
 }
@@ -12360,14 +12360,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Select_mC6D7D3E9CC087761AEEA4A71F
 	int32_t G_B4_1 = 0;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* G_B4_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
 		V_0 = 0;
 		goto IL_0020;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1480>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1480>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -12403,14 +12403,14 @@ IL_001a:
 	{
 		NullCheck(G_B4_2);
 		(G_B4_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B4_1), (float)((float)G_B4_0));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0020:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1479>
 		int32_t L_8 = V_0;
 		int32_t L_9 = __this->___count;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -12419,7 +12419,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1481>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1481>
 		return;
 	}
 }
@@ -12428,14 +12428,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Invert_mF4B0DFB148B1318883A4D1427
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
 		V_0 = 0;
 		goto IL_0019;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1493>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1493>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -12445,14 +12445,14 @@ IL_0004:
 		float L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)((-L_5)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
 		int32_t L_6 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1492>
 		int32_t L_7 = V_0;
 		int32_t L_8 = __this->___count;
 		if ((((int32_t)L_7) < ((int32_t)L_8)))
@@ -12461,7 +12461,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1494>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1494>
 		return;
 	}
 }
@@ -12470,14 +12470,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_InvertOne_m65ED61BEBD27304BEA5E33
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
 		V_0 = 0;
 		goto IL_001e;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1506>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1506>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -12487,14 +12487,14 @@ IL_0004:
 		float L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)((float)il2cpp_codegen_subtract((1.0f), L_5)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
 		int32_t L_6 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1505>
 		int32_t L_7 = V_0;
 		int32_t L_8 = __this->___count;
 		if ((((int32_t)L_7) < ((int32_t)L_8)))
@@ -12503,7 +12503,7 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1507>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1507>
 		return;
 	}
 }
@@ -12517,21 +12517,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_SelectRange_mAC0112E6FFD76FD2F5C8
 	float V_4 = 0.0f;
 	float G_B10_0 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
 		V_0 = 0;
 		goto IL_007a;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1523>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1523>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1526>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1526>
 		float L_4 = V_1;
 		float L_5 = ___0_minFrom;
 		if ((((float)L_4) < ((float)L_5)))
@@ -12550,14 +12550,14 @@ IL_0004:
 
 IL_0016:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1526>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1526>
 		V_2 = (0.0f);
 		goto IL_006d;
 	}
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1527>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1527>
 		float L_8 = V_1;
 		float L_9 = ___1_minTo;
 		if ((!(((float)L_8) > ((float)L_9))))
@@ -12574,26 +12574,26 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1527>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1527>
 		V_2 = (1.0f);
 		goto IL_006d;
 	}
 
 IL_002e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1530>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1530>
 		float L_12 = V_1;
 		float L_13 = ___0_minFrom;
 		float L_14 = ___1_minTo;
 		float L_15 = ___0_minFrom;
 		V_3 = ((float)(((float)il2cpp_codegen_subtract(L_12, L_13))/((float)il2cpp_codegen_subtract(L_14, L_15))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1531>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1531>
 		float L_16 = V_1;
 		float L_17 = ___2_maxFrom;
 		float L_18 = ___3_maxTo;
 		float L_19 = ___2_maxFrom;
 		V_4 = ((float)il2cpp_codegen_subtract((1.0f), ((float)(((float)il2cpp_codegen_subtract(L_16, L_17))/((float)il2cpp_codegen_subtract(L_18, L_19))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1532>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1532>
 		float L_20 = V_3;
 		float L_21 = V_4;
 		if ((((float)L_20) > ((float)L_21)))
@@ -12616,7 +12616,7 @@ IL_004e:
 IL_0050:
 	{
 		V_2 = G_B10_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
 		float L_24 = V_2;
 		if ((!(((float)L_24) < ((float)(0.0f)))))
 		{
@@ -12624,13 +12624,13 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
 		V_2 = (0.0f);
 	}
 
 IL_005f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
 		float L_25 = V_2;
 		if ((!(((float)L_25) > ((float)(1.0f)))))
 		{
@@ -12638,26 +12638,26 @@ IL_005f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1533>
 		V_2 = (1.0f);
 	}
 
 IL_006d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1536>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1536>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_26 = __this->___arr;
 		int32_t L_27 = V_0;
 		float L_28 = V_2;
 		NullCheck(L_26);
 		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(L_27), (float)L_28);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
 		int32_t L_29 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_29, 1));
 	}
 
 IL_007a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1521>
 		int32_t L_30 = V_0;
 		int32_t L_31 = __this->___count;
 		if ((((int32_t)L_30) < ((int32_t)L_31)))
@@ -12666,7 +12666,7 @@ IL_007a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1538>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1538>
 		return;
 	}
 }
@@ -12678,22 +12678,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ChangeRange_mC0D10F27E2F7E9F5DD3E
 	int32_t V_2 = 0;
 	float V_3 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1552>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1552>
 		float L_0 = ___1_fromMax;
 		float L_1 = ___0_fromMin;
 		V_0 = ((float)il2cpp_codegen_subtract(L_0, L_1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1553>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1553>
 		float L_2 = ___3_toMax;
 		float L_3 = ___2_toMin;
 		V_1 = ((float)il2cpp_codegen_subtract(L_2, L_3));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
 		V_2 = 0;
 		goto IL_002b;
 	}
 
 IL_000d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1557>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1557>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = __this->___arr;
 		int32_t L_5 = V_2;
 		NullCheck(L_4);
@@ -12702,7 +12702,7 @@ IL_000d:
 		float L_8 = ___0_fromMin;
 		float L_9 = V_0;
 		V_3 = ((float)(((float)il2cpp_codegen_subtract(L_7, L_8))/L_9));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1558>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1558>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = __this->___arr;
 		int32_t L_11 = V_2;
 		float L_12 = V_3;
@@ -12710,14 +12710,14 @@ IL_000d:
 		float L_14 = ___2_toMin;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), L_14)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
 		int32_t L_15 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1555>
 		int32_t L_16 = V_2;
 		int32_t L_17 = __this->___count;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -12726,7 +12726,7 @@ IL_002b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1560>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1560>
 		return;
 	}
 }
@@ -12736,21 +12736,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Clamp01_m98AF2271072701C296B66FD5
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
 		V_0 = 0;
 		goto IL_003d;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1573>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1573>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1574>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1574>
 		float L_4 = V_1;
 		if ((!(((float)L_4) > ((float)(1.0f)))))
 		{
@@ -12758,7 +12758,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1574>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1574>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = __this->___arr;
 		int32_t L_6 = V_0;
 		NullCheck(L_5);
@@ -12768,7 +12768,7 @@ IL_0004:
 
 IL_0024:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1575>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1575>
 		float L_7 = V_1;
 		if ((!(((float)L_7) < ((float)(0.0f)))))
 		{
@@ -12776,7 +12776,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1575>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1575>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = __this->___arr;
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
@@ -12785,14 +12785,14 @@ IL_0024:
 
 IL_0039:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_003d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1571>
 		int32_t L_11 = V_0;
 		int32_t L_12 = __this->___count;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -12801,7 +12801,7 @@ IL_003d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1577>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1577>
 		return;
 	}
 }
@@ -12812,23 +12812,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_MaxValue_m885391C912CEDE72455366
 	int32_t V_1 = 0;
 	float V_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1588>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1588>
 		V_0 = (-(std::numeric_limits<float>::max)());
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
 		V_1 = 0;
 		goto IL_001d;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1591>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1591>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_1;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_2 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1592>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1592>
 		float L_4 = V_2;
 		float L_5 = V_0;
 		if ((!(((float)L_4) > ((float)L_5))))
@@ -12837,21 +12837,21 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1592>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1592>
 		float L_6 = V_2;
 		V_0 = L_6;
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
 		int32_t L_7 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1589>
 		int32_t L_8 = V_1;
 		int32_t L_9 = __this->___count;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -12860,7 +12860,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1594>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1594>
 		float L_10 = V_0;
 		return L_10;
 	}
@@ -12872,23 +12872,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_MinValue_m7BE916BBA2EAD7430143F7
 	int32_t V_1 = 0;
 	float V_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1606>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1606>
 		V_0 = ((std::numeric_limits<float>::max)());
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
 		V_1 = 0;
 		goto IL_001d;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1609>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1609>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_1;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_2 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1610>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1610>
 		float L_4 = V_2;
 		float L_5 = V_0;
 		if ((!(((float)L_4) < ((float)L_5))))
@@ -12897,21 +12897,21 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1610>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1610>
 		float L_6 = V_2;
 		V_0 = L_6;
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
 		int32_t L_7 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1607>
 		int32_t L_8 = V_1;
 		int32_t L_9 = __this->___count;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -12920,7 +12920,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1612>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1612>
 		float L_10 = V_0;
 		return L_10;
 	}
@@ -12931,16 +12931,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Matrix_Average_mC0A9590CA880C7A16FF6FD3
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1624>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1624>
 		V_0 = (0.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
 		V_1 = 0;
 		goto IL_0021;
 	}
 
 IL_000a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1626>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1626>
 		float L_0 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
@@ -12949,14 +12949,14 @@ IL_000a:
 		float L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		int32_t L_5 = __this->___count;
 		V_0 = ((float)il2cpp_codegen_add(L_0, ((float)(L_4/((float)L_5)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
 		int32_t L_6 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_0021:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1625>
 		int32_t L_7 = V_1;
 		int32_t L_8 = __this->___count;
 		if ((((int32_t)L_7) < ((int32_t)L_8)))
@@ -12965,7 +12965,7 @@ IL_0021:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1627>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1627>
 		float L_9 = V_0;
 		return L_9;
 	}
@@ -12975,14 +12975,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Matrix_IsEmpty_m17B3A7809605F8CF62EF4D5D
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
 		V_0 = 0;
 		goto IL_0019;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1642>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -12994,20 +12994,20 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1642>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1642>
 		return (bool)0;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
 		int32_t L_4 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1641>
 		int32_t L_5 = V_0;
 		int32_t L_6 = __this->___count;
 		if ((((int32_t)L_5) < ((int32_t)L_6)))
@@ -13016,7 +13016,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1643>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1643>
 		return (bool)1;
 	}
 }
@@ -13025,14 +13025,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Matrix_IsEmpty_mA90272E25A2F42F542A4435B
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
 		V_0 = 0;
 		goto IL_0015;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1656>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1656>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -13045,20 +13045,20 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1656>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1656>
 		return (bool)0;
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1655>
 		int32_t L_6 = V_0;
 		int32_t L_7 = __this->___count;
 		if ((((int32_t)L_6) < ((int32_t)L_7)))
@@ -13067,7 +13067,7 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1657>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1657>
 		return (bool)1;
 	}
 }
@@ -13076,20 +13076,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BlackWhite_m0DC212A6BD0CA15791171
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
 		V_0 = 0;
 		goto IL_002f;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1673>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1673>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1674>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1674>
 		float L_4 = ___0_mid;
 		if ((!(((float)L_3) > ((float)L_4))))
 		{
@@ -13097,7 +13097,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1674>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1674>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = __this->___arr;
 		int32_t L_6 = V_0;
 		NullCheck(L_5);
@@ -13107,7 +13107,7 @@ IL_0004:
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1675>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1675>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = __this->___arr;
 		int32_t L_8 = V_0;
 		NullCheck(L_7);
@@ -13116,14 +13116,14 @@ IL_001e:
 
 IL_002b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1671>
 		int32_t L_10 = V_0;
 		int32_t L_11 = __this->___count;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -13132,7 +13132,7 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1677>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1677>
 		return;
 	}
 }
@@ -13149,25 +13149,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BrighnesContrast_mED37C0C034434AF
 	float G_B4_1 = 0.0f;
 	float G_B4_2 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
 		V_0 = 0;
 		goto IL_0061;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1690>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1690>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		float L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1692>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1692>
 		float L_4 = V_1;
 		float L_5 = ___1_contrast;
 		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_4, (0.5f))), L_5)), (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1693>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1693>
 		float L_6 = V_1;
 		float L_7 = ___0_brightness;
 		float L_8 = ___1_contrast;
@@ -13198,7 +13198,7 @@ IL_0030:
 IL_0035:
 	{
 		V_1 = ((float)il2cpp_codegen_add(G_B4_2, ((float)il2cpp_codegen_multiply(G_B4_1, G_B4_0))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
 		float L_10 = V_1;
 		if ((!(((float)L_10) < ((float)(0.0f)))))
 		{
@@ -13206,13 +13206,13 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
 		V_1 = (0.0f);
 	}
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
 		float L_11 = V_1;
 		if ((!(((float)L_11) > ((float)(1.0f)))))
 		{
@@ -13220,26 +13220,26 @@ IL_0046:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1696>
 		V_1 = (1.0f);
 	}
 
 IL_0054:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1697>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1697>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = __this->___arr;
 		int32_t L_13 = V_0;
 		float L_14 = V_1;
 		NullCheck(L_12);
 		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(L_13), (float)L_14);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
 		int32_t L_15 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0061:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1688>
 		int32_t L_16 = V_0;
 		int32_t L_17 = __this->___count;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -13248,7 +13248,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1699>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1699>
 		return;
 	}
 }
@@ -13265,26 +13265,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Terrace_m442BC454F155B31198F2FBF2
 	float V_7 = 0.0f;
 	int32_t V_8 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1711>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1711>
 		float L_0 = ___1_steepness;
 		float L_1;
 		L_1 = sqrtf(L_0);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
 		V_1 = 0;
 		goto IL_00f7;
 	}
 
 IL_000e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1715>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1715>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
 		int32_t L_3 = V_1;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		float L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1716>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1716>
 		float L_6 = V_2;
 		if ((((float)L_6) > ((float)(0.999899983f))))
 		{
@@ -13292,16 +13292,16 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1718>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1718>
 		V_3 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
 		V_8 = 0;
 		goto IL_0043;
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1721>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1721>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = ___0_terraces;
 		int32_t L_8 = V_3;
 		NullCheck(L_7);
@@ -13323,17 +13323,17 @@ IL_0029:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1722>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1722>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
 		int32_t L_15 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0043:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1719>
 		int32_t L_16 = V_8;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = ___0_terraces;
 		NullCheck(L_17);
@@ -13345,7 +13345,7 @@ IL_0043:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1726>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1726>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = ___0_terraces;
 		int32_t L_19 = V_3;
 		NullCheck(L_18);
@@ -13357,7 +13357,7 @@ IL_004c:
 		int32_t L_24 = L_23;
 		float L_25 = (L_22)->GetAt(static_cast<il2cpp_array_size_t>(L_24));
 		V_4 = ((float)il2cpp_codegen_subtract(L_21, L_25));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1727>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1727>
 		float L_26 = V_2;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = ___0_terraces;
 		int32_t L_28 = V_3;
@@ -13366,47 +13366,47 @@ IL_004c:
 		float L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
 		float L_31 = V_4;
 		V_5 = ((float)(((float)il2cpp_codegen_subtract(L_26, L_30))/L_31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1729>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1729>
 		float L_32 = V_5;
 		float L_33 = V_5;
 		float L_34 = V_5;
 		float L_35 = V_5;
 		float L_36 = V_5;
 		V_6 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((3.0f), L_32)), L_33)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_34)), L_35)), L_36))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1731>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1731>
 		float L_37 = V_6;
 		V_6 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_37, (0.5f))), (2.0f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1732>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1732>
 		float L_38 = V_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1732>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1732>
 		float L_39 = V_6;
 		float L_40;
 		L_40 = fabsf(L_39);
 		V_6 = L_40;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1734>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1734>
 		float L_41 = V_6;
 		float L_42 = ___1_steepness;
 		float L_43;
 		L_43 = powf(L_41, ((float)il2cpp_codegen_subtract((1.0f), L_42)));
 		V_6 = L_43;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1736>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1736>
 		if (!((((float)L_38) < ((float)(0.0f)))? 1 : 0))
 		{
 			goto IL_00b6;
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1736>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1736>
 		float L_44 = V_6;
 		V_6 = ((-L_44));
 	}
 
 IL_00b6:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1737>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1737>
 		float L_45 = V_6;
 		V_6 = ((float)il2cpp_codegen_add(((float)(L_45/(2.0f))), (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1739>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1739>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_46 = ___0_terraces;
 		int32_t L_47 = V_3;
 		NullCheck(L_46);
@@ -13420,7 +13420,7 @@ IL_00b6:
 		float L_54 = (L_51)->GetAt(static_cast<il2cpp_array_size_t>(L_53));
 		float L_55 = V_6;
 		V_7 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_49, ((float)il2cpp_codegen_subtract((1.0f), L_50)))), ((float)il2cpp_codegen_multiply(L_54, L_55))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1740>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1740>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_56 = __this->___arr;
 		int32_t L_57 = V_1;
 		float L_58 = V_7;
@@ -13433,14 +13433,14 @@ IL_00b6:
 
 IL_00f3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
 		int32_t L_62 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_62, 1));
 	}
 
 IL_00f7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1713>
 		int32_t L_63 = V_1;
 		int32_t L_64 = __this->___count;
 		if ((((int32_t)L_63) < ((int32_t)L_64)))
@@ -13449,7 +13449,7 @@ IL_00f7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1742>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1742>
 		return;
 	}
 }
@@ -13461,29 +13461,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Levels_mA9D01D6A802BBE2181315BFE6
 	int32_t V_2 = 0;
 	float V_3 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1754>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1754>
 		float L_0 = ___1_inMax;
 		float L_1 = ___0_inMin;
 		V_0 = ((float)il2cpp_codegen_subtract(L_0, L_1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1755>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1755>
 		float L_2 = ___4_outMax;
 		float L_3 = ___3_outMin;
 		V_1 = ((float)il2cpp_codegen_subtract(L_2, L_3));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
 		V_2 = 0;
 		goto IL_00a3;
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1759>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1759>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = __this->___arr;
 		int32_t L_5 = V_2;
 		NullCheck(L_4);
 		int32_t L_6 = L_5;
 		float L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_3 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
 		float L_8 = V_3;
 		float L_9 = ___0_inMin;
 		if ((!(((float)L_8) < ((float)L_9))))
@@ -13492,19 +13492,19 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = __this->___arr;
 		int32_t L_11 = V_2;
 		float L_12 = ___3_outMin;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float)L_12);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1762>
 		goto IL_009f;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
 		float L_13 = V_3;
 		float L_14 = ___1_inMax;
 		if ((!(((float)L_13) > ((float)L_14))))
@@ -13513,19 +13513,19 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = __this->___arr;
 		int32_t L_16 = V_2;
 		float L_17 = ___4_outMax;
 		NullCheck(L_15);
 		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (float)L_17);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1763>
 		goto IL_009f;
 	}
 
 IL_003a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1766>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1766>
 		float L_18 = V_0;
 		if ((((float)L_18) == ((float)(0.0f))))
 		{
@@ -13533,7 +13533,7 @@ IL_003a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1767>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1767>
 		float L_19 = V_3;
 		float L_20 = ___0_inMin;
 		float L_21 = V_0;
@@ -13543,14 +13543,14 @@ IL_003a:
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1769>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1769>
 		float L_22 = ___0_inMin;
 		V_3 = L_22;
 	}
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1772>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1772>
 		float L_23 = ___2_gamma;
 		if ((((float)L_23) > ((float)(1.00001001f))))
 		{
@@ -13567,7 +13567,7 @@ IL_004c:
 
 IL_005c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1774>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1774>
 		float L_25 = ___2_gamma;
 		if ((!(((float)L_25) < ((float)(1.0f)))))
 		{
@@ -13575,7 +13575,7 @@ IL_005c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1774>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1774>
 		float L_26 = V_3;
 		float L_27 = ___2_gamma;
 		float L_28;
@@ -13586,7 +13586,7 @@ IL_005c:
 
 IL_006e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1775>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1775>
 		float L_29 = V_3;
 		float L_30 = ___2_gamma;
 		float L_31;
@@ -13596,7 +13596,7 @@ IL_006e:
 
 IL_0082:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1779>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1779>
 		float L_32 = V_1;
 		if ((((float)L_32) == ((float)(0.0f))))
 		{
@@ -13604,7 +13604,7 @@ IL_0082:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1780>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1780>
 		float L_33 = ___3_outMin;
 		float L_34 = V_3;
 		float L_35 = V_1;
@@ -13614,14 +13614,14 @@ IL_0082:
 
 IL_0093:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1782>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1782>
 		float L_36 = ___3_outMin;
 		V_3 = L_36;
 	}
 
 IL_0096:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1784>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1784>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_37 = __this->___arr;
 		int32_t L_38 = V_2;
 		float L_39 = V_3;
@@ -13631,14 +13631,14 @@ IL_0096:
 
 IL_009f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
 		int32_t L_40 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00a3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1757>
 		int32_t L_41 = V_2;
 		int32_t L_42 = __this->___count;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -13647,7 +13647,7 @@ IL_00a3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1786>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1786>
 		return;
 	}
 }
@@ -13671,31 +13671,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_UniformCurve_mACD226DFF5857A7CD2B
 	float G_B9_0 = 0.0f;
 	float G_B8_0 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1800>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1800>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_lut;
 		NullCheck(L_0);
 		V_0 = ((float)((1.0f)/((float)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_0)->max_length)), 1)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
 		V_1 = 0;
 		goto IL_007a;
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1804>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1804>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___arr;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		float L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1806>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1806>
 		float L_5 = L_4;
 		float L_6 = V_0;
 		V_2 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)(L_5/L_6)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1807>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1807>
 		int32_t L_7 = V_2;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_7, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
 		int32_t L_8 = V_2;
 		if ((((int32_t)L_8) >= ((int32_t)0)))
 		{
@@ -13705,14 +13705,14 @@ IL_0011:
 		G_B2_0 = L_5;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
 		V_2 = 0;
 		G_B3_0 = G_B2_0;
 	}
 
 IL_0028:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
 		int32_t L_9 = V_2;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = ___0_lut;
 		NullCheck(L_10);
@@ -13724,7 +13724,7 @@ IL_0028:
 		G_B4_0 = G_B3_0;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1809>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = ___0_lut;
 		NullCheck(L_11);
 		V_2 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_11)->max_length)), 1));
@@ -13733,7 +13733,7 @@ IL_0028:
 
 IL_0034:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
 		int32_t L_12 = V_3;
 		if ((((int32_t)L_12) >= ((int32_t)0)))
 		{
@@ -13743,14 +13743,14 @@ IL_0034:
 		G_B6_0 = G_B5_0;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
 		V_3 = 0;
 		G_B7_0 = G_B6_0;
 	}
 
 IL_003a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
 		int32_t L_13 = V_3;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = ___0_lut;
 		NullCheck(L_14);
@@ -13762,7 +13762,7 @@ IL_003a:
 		G_B8_0 = G_B7_0;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1810>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = ___0_lut;
 		NullCheck(L_15);
 		V_3 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_15)->max_length)), 1));
@@ -13771,29 +13771,29 @@ IL_003a:
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1812>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1812>
 		int32_t L_16 = V_2;
 		float L_17 = V_0;
 		V_4 = ((float)il2cpp_codegen_multiply(((float)L_16), L_17));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1813>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1813>
 		float L_18 = V_4;
 		float L_19 = V_0;
 		V_5 = ((float)(((float)il2cpp_codegen_subtract(G_B9_0, L_18))/L_19));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1815>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1815>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_20 = ___0_lut;
 		int32_t L_21 = V_2;
 		NullCheck(L_20);
 		int32_t L_22 = L_21;
 		float L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
 		V_6 = L_23;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1816>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1816>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = ___0_lut;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
 		int32_t L_26 = L_25;
 		float L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
 		V_7 = L_27;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1818>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1818>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_28 = __this->___arr;
 		int32_t L_29 = V_1;
 		float L_30 = V_6;
@@ -13802,14 +13802,14 @@ IL_0046:
 		float L_33 = V_5;
 		NullCheck(L_28);
 		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(L_29), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_30, ((float)il2cpp_codegen_subtract((1.0f), L_31)))), ((float)il2cpp_codegen_multiply(L_32, L_33)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
 		int32_t L_34 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_007a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1802>
 		int32_t L_35 = V_1;
 		int32_t L_36 = __this->___count;
 		if ((((int32_t)L_35) < ((int32_t)L_36)))
@@ -13818,7 +13818,7 @@ IL_007a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1820>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1820>
 		return;
 	}
 }
@@ -13827,14 +13827,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Pow_m370AC0508806DAD259599E1A26A4
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
 		V_0 = 0;
 		goto IL_001e;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1831>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1831>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
@@ -13847,14 +13847,14 @@ IL_0004:
 		L_7 = powf(L_5, L_6);
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
 		int32_t L_8 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
 	}
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1830>
 		int32_t L_9 = V_0;
 		int32_t L_10 = __this->___count;
 		if ((((int32_t)L_9) < ((int32_t)L_10)))
@@ -13863,7 +13863,7 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1832>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1832>
 		return;
 	}
 }
@@ -13885,17 +13885,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Parallax_m7FA23B3CAC941F931FBF318
 	float G_B5_0 = 0.0f;
 	float G_B8_0 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1847>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1847>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_0 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1;
 		L_1 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1847>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1847>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3;
 		L_3 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611(L_2, NULL);
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = V_0;
 		int32_t L_5 = L_4.___x;
 		V_2 = L_5;
@@ -13904,7 +13904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Parallax_m7FA23B3CAC941F931FBF318
 
 IL_0024:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_0;
 		int32_t L_7 = L_6.___z;
 		V_3 = L_7;
@@ -13913,7 +13913,7 @@ IL_0024:
 
 IL_0030:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1851>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1851>
 		int32_t L_8 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_9 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_10 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_9->___offset);
@@ -13926,7 +13926,7 @@ IL_0030:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
 		int32_t L_18 = L_17->___x;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_8, L_11)), L_14)), L_15)), L_18));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1853>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1853>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_19 = ___2_maskX;
 		if (L_19)
 		{
@@ -13953,7 +13953,7 @@ IL_0072:
 IL_007b:
 	{
 		V_5 = G_B5_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1854>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1854>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_25 = ___3_maskZ;
 		if (L_25)
 		{
@@ -13980,7 +13980,7 @@ IL_0088:
 IL_0092:
 	{
 		V_6 = G_B8_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1856>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1856>
 		float L_31 = V_5;
 		if ((!(((float)L_31) < ((float)(9.99999975E-05f)))))
 		{
@@ -13995,7 +13995,7 @@ IL_0092:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1857>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1857>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_33 = __this->___arr;
 		int32_t L_34 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_35 = ___1_src;
@@ -14007,25 +14007,25 @@ IL_0092:
 		float L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
 		NullCheck(L_33);
 		(L_33)->SetAt(static_cast<il2cpp_array_size_t>(L_34), (float)L_39);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1857>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1857>
 		goto IL_01a7;
 	}
 
 IL_00bd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1859>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1859>
 		int32_t L_40 = V_2;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_41 = ___0_offset;
 		float L_42 = L_41.___x;
 		float L_43 = V_5;
 		V_7 = ((float)il2cpp_codegen_subtract(((float)L_40), ((float)il2cpp_codegen_multiply(L_42, L_43))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1860>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1860>
 		int32_t L_44 = V_3;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_45 = ___0_offset;
 		float L_46 = L_45.___z;
 		float L_47 = V_6;
 		V_8 = ((float)il2cpp_codegen_subtract(((float)L_44), ((float)il2cpp_codegen_multiply(L_46, L_47))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
 		float L_48 = V_7;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_49 = V_0;
 		int32_t L_50 = L_49.___x;
@@ -14035,7 +14035,7 @@ IL_00bd:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_51 = V_0;
 		int32_t L_52 = L_51.___x;
 		V_7 = ((float)L_52);
@@ -14043,7 +14043,7 @@ IL_00bd:
 
 IL_00ed:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
 		float L_53 = V_7;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_54 = V_1;
 		int32_t L_55 = L_54.___x;
@@ -14053,7 +14053,7 @@ IL_00ed:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1862>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_56 = V_1;
 		int32_t L_57 = L_56.___x;
 		V_7 = ((float)((int32_t)il2cpp_codegen_subtract(L_57, 1)));
@@ -14061,7 +14061,7 @@ IL_00ed:
 
 IL_0105:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
 		float L_58 = V_8;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_59 = V_0;
 		int32_t L_60 = L_59.___z;
@@ -14071,7 +14071,7 @@ IL_0105:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_61 = V_0;
 		int32_t L_62 = L_61.___z;
 		V_8 = ((float)L_62);
@@ -14079,7 +14079,7 @@ IL_0105:
 
 IL_0119:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
 		float L_63 = V_8;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_64 = V_1;
 		int32_t L_65 = L_64.___z;
@@ -14089,7 +14089,7 @@ IL_0119:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1863>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_66 = V_1;
 		int32_t L_67 = L_66.___z;
 		V_8 = ((float)((int32_t)il2cpp_codegen_subtract(L_67, 1)));
@@ -14097,7 +14097,7 @@ IL_0119:
 
 IL_0131:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1867>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1867>
 		int32_t L_68 = ___4_interpolation;
 		if (L_68)
 		{
@@ -14105,7 +14105,7 @@ IL_0131:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1868>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1868>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_69 = ___1_src;
 		float L_70 = V_7;
 		float L_71 = V_8;
@@ -14118,7 +14118,7 @@ IL_0131:
 
 IL_014f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1870>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1870>
 		int32_t L_73 = ___4_interpolation;
 		if ((!(((uint32_t)L_73) == ((uint32_t)1))))
 		{
@@ -14126,7 +14126,7 @@ IL_014f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1871>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1871>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_74 = ___1_src;
 		float L_75 = V_7;
 		float L_76 = V_8;
@@ -14139,7 +14139,7 @@ IL_014f:
 
 IL_0163:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1875>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1875>
 		float L_78 = V_5;
 		if ((!(((float)L_78) > ((float)(0.999000013f)))))
 		{
@@ -14154,7 +14154,7 @@ IL_0163:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1876>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1876>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_80 = ___1_src;
 		float L_81 = V_7;
 		float L_82 = V_8;
@@ -14167,7 +14167,7 @@ IL_0163:
 
 IL_018f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1878>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1878>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_84 = ___1_src;
 		float L_85 = V_7;
 		float L_86 = V_8;
@@ -14179,7 +14179,7 @@ IL_018f:
 
 IL_019c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1881>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1881>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_88 = __this->___arr;
 		int32_t L_89 = V_4;
 		float L_90 = V_9;
@@ -14189,14 +14189,14 @@ IL_019c:
 
 IL_01a7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
 		int32_t L_91 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_91, 1));
 	}
 
 IL_01ab:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1849>
 		int32_t L_92 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_93 = V_1;
 		int32_t L_94 = L_93.___z;
@@ -14206,14 +14206,14 @@ IL_01ab:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
 		int32_t L_95 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_95, 1));
 	}
 
 IL_01bb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1848>
 		int32_t L_96 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_97 = V_1;
 		int32_t L_98 = L_97.___x;
@@ -14223,7 +14223,7 @@ IL_01bb:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1883>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1883>
 		return;
 	}
 }
@@ -14240,17 +14240,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Stroke_m88C8D088C8C015C6F8E4FE11D
 	float V_5 = 0.0f;
 	float V_6 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1897>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1897>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_0 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1;
 		L_1 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1897>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1897>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3;
 		L_3 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611(L_2, NULL);
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4 = V_0;
 		int32_t L_5 = L_4.___x;
 		V_2 = L_5;
@@ -14259,7 +14259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Stroke_m88C8D088C8C015C6F8E4FE11D
 
 IL_0024:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_0;
 		int32_t L_7 = L_6.___z;
 		V_3 = L_7;
@@ -14268,7 +14268,7 @@ IL_0024:
 
 IL_0030:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1901>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1901>
 		int32_t L_8 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_9 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_10 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_9->___offset);
@@ -14281,7 +14281,7 @@ IL_0030:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_17 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_16->___offset);
 		int32_t L_18 = L_17->___x;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_8, L_11)), L_14)), L_15)), L_18));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1903>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1903>
 		int32_t L_19 = V_2;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_20 = ___0_pos;
 		float L_21 = L_20.___x;
@@ -14297,7 +14297,7 @@ IL_0030:
 		float L_31;
 		L_31 = sqrtf(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_19), L_21)), ((float)il2cpp_codegen_subtract(((float)L_22), L_24)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_25), L_27)), ((float)il2cpp_codegen_subtract(((float)L_28), L_30)))))));
 		V_5 = L_31;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
 		float L_32 = V_5;
 		float L_33 = ___1_radius;
 		if ((!(((float)L_32) > ((float)L_33))))
@@ -14306,19 +14306,19 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = __this->___arr;
 		int32_t L_35 = V_4;
 		float L_36 = ___4_bckgVal;
 		NullCheck(L_34);
 		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (float)L_36);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1904>
 		goto IL_0131;
 	}
 
 IL_00ab:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
 		float L_37 = V_5;
 		float L_38 = ___1_radius;
 		float L_39 = ___2_hardness;
@@ -14328,26 +14328,26 @@ IL_00ab:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_40 = __this->___arr;
 		int32_t L_41 = V_4;
 		float L_42 = ___5_strokeVal;
 		NullCheck(L_40);
 		(L_40)->SetAt(static_cast<il2cpp_array_size_t>(L_41), (float)L_42);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1905>
 		goto IL_0131;
 	}
 
 IL_00bf:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1907>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1907>
 		float L_43 = V_5;
 		float L_44 = ___1_radius;
 		float L_45 = ___2_hardness;
 		float L_46 = ___1_radius;
 		float L_47 = ___2_hardness;
 		V_6 = ((float)il2cpp_codegen_subtract((1.0f), ((float)(((float)il2cpp_codegen_subtract(L_43, ((float)il2cpp_codegen_multiply(L_44, L_45))))/((float)il2cpp_codegen_multiply(L_46, ((float)il2cpp_codegen_subtract((1.0f), L_47))))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
 		float L_48 = V_6;
 		if ((!(((float)L_48) > ((float)(1.0f)))))
 		{
@@ -14355,13 +14355,13 @@ IL_00bf:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
 		V_6 = (1.0f);
 	}
 
 IL_00e7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
 		float L_49 = V_6;
 		if ((!(((float)L_49) < ((float)(0.0f)))))
 		{
@@ -14369,13 +14369,13 @@ IL_00e7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1908>
 		V_6 = (0.0f);
 	}
 
 IL_00f7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1909>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1909>
 		bool L_50 = ___3_smoothTransition;
 		if (!L_50)
 		{
@@ -14383,7 +14383,7 @@ IL_00f7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1909>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1909>
 		float L_51 = V_6;
 		float L_52 = V_6;
 		float L_53 = V_6;
@@ -14394,7 +14394,7 @@ IL_00f7:
 
 IL_0117:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1911>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1911>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_56 = __this->___arr;
 		int32_t L_57 = V_4;
 		float L_58 = ___4_bckgVal;
@@ -14407,14 +14407,14 @@ IL_0117:
 
 IL_0131:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
 		int32_t L_62 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_62, 1));
 	}
 
 IL_0135:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1899>
 		int32_t L_63 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_64 = V_1;
 		int32_t L_65 = L_64.___z;
@@ -14424,14 +14424,14 @@ IL_0135:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
 		int32_t L_66 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_66, 1));
 	}
 
 IL_0145:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1898>
 		int32_t L_67 = V_2;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_68 = V_1;
 		int32_t L_69 = L_68.___x;
@@ -14441,7 +14441,7 @@ IL_0145:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1913>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1913>
 		return;
 	}
 }
@@ -14462,7 +14462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fallof_m1C358DEFDCCAC66E293531976
 	float V_8 = 0.0f;
 	float V_9 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1930>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1930>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_srcBackground;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = L_0->___rect;
@@ -14472,7 +14472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fallof_m1C358DEFDCCAC66E293531976
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_4;
 		L_4 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_1, L_3, NULL);
 		V_0 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1931>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1931>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_5 = ___2_dst;
 		NullCheck(L_5);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = L_5->___rect;
@@ -14480,15 +14480,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fallof_m1C358DEFDCCAC66E293531976
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8;
 		L_8 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_6, L_7, NULL);
 		V_0 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1932>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1932>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1932>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1932>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10;
 		L_10 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_1;
 		int32_t L_12 = L_11.___x;
 		V_3 = L_12;
@@ -14497,7 +14497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Fallof_m1C358DEFDCCAC66E293531976
 
 IL_003b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_1;
 		int32_t L_14 = L_13.___z;
 		V_4 = L_14;
@@ -14506,7 +14506,7 @@ IL_003b:
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1937>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1937>
 		int32_t L_15 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_16 = ___2_dst;
 		NullCheck(L_16);
@@ -14525,7 +14525,7 @@ IL_0048:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_27 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_26->___offset);
 		int32_t L_28 = L_27->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_15, L_19)), L_23)), L_24)), L_28));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1938>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1938>
 		int32_t L_29 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_30 = ___1_srcBrush;
 		NullCheck(L_30);
@@ -14544,7 +14544,7 @@ IL_0048:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_41 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_40->___offset);
 		int32_t L_42 = L_41->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_29, L_33)), L_37)), L_38)), L_42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1939>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1939>
 		int32_t L_43 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_44 = ___0_srcBackground;
 		NullCheck(L_44);
@@ -14563,7 +14563,7 @@ IL_0048:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_55 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_54->___offset);
 		int32_t L_56 = L_55->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_43, L_47)), L_51)), L_52)), L_56));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1941>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1941>
 		int32_t L_57 = V_3;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_58 = ___3_pos;
 		float L_59 = L_58.___x;
@@ -14579,7 +14579,7 @@ IL_0048:
 		float L_69;
 		L_69 = sqrtf(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_57), L_59)), ((float)il2cpp_codegen_subtract(((float)L_60), L_62)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_63), L_65)), ((float)il2cpp_codegen_subtract(((float)L_66), L_68)))))));
 		V_8 = L_69;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
 		float L_70 = V_8;
 		float L_71 = ___4_radius;
 		if ((!(((float)L_70) > ((float)L_71))))
@@ -14588,7 +14588,7 @@ IL_0048:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_72 = ___2_dst;
 		NullCheck(L_72);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_73 = L_72->___arr;
@@ -14602,13 +14602,13 @@ IL_0048:
 		float L_79 = (L_76)->GetAt(static_cast<il2cpp_array_size_t>(L_78));
 		NullCheck(L_73);
 		(L_73)->SetAt(static_cast<il2cpp_array_size_t>(L_74), (float)L_79);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1942>
 		goto IL_01e4;
 	}
 
 IL_0140:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
 		float L_80 = V_8;
 		float L_81 = ___4_radius;
 		float L_82 = ___5_hardness;
@@ -14618,7 +14618,7 @@ IL_0140:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_83 = ___2_dst;
 		NullCheck(L_83);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_84 = L_83->___arr;
@@ -14632,20 +14632,20 @@ IL_0140:
 		float L_90 = (L_87)->GetAt(static_cast<il2cpp_array_size_t>(L_89));
 		NullCheck(L_84);
 		(L_84)->SetAt(static_cast<il2cpp_array_size_t>(L_85), (float)L_90);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1943>
 		goto IL_01e4;
 	}
 
 IL_0160:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1945>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1945>
 		float L_91 = V_8;
 		float L_92 = ___4_radius;
 		float L_93 = ___5_hardness;
 		float L_94 = ___4_radius;
 		float L_95 = ___5_hardness;
 		V_9 = ((float)il2cpp_codegen_subtract((1.0f), ((float)(((float)il2cpp_codegen_subtract(L_91, ((float)il2cpp_codegen_multiply(L_92, L_93))))/((float)il2cpp_codegen_multiply(L_94, ((float)il2cpp_codegen_subtract((1.0f), L_95))))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
 		float L_96 = V_9;
 		if ((!(((float)L_96) > ((float)(1.0f)))))
 		{
@@ -14653,13 +14653,13 @@ IL_0160:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
 		V_9 = (1.0f);
 	}
 
 IL_018c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
 		float L_97 = V_9;
 		if ((!(((float)L_97) < ((float)(0.0f)))))
 		{
@@ -14667,13 +14667,13 @@ IL_018c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1946>
 		V_9 = (0.0f);
 	}
 
 IL_019c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1947>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1947>
 		bool L_98 = ___6_smoothTransition;
 		if (!L_98)
 		{
@@ -14681,7 +14681,7 @@ IL_019c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1947>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1947>
 		float L_99 = V_9;
 		float L_100 = V_9;
 		float L_101 = V_9;
@@ -14692,7 +14692,7 @@ IL_019c:
 
 IL_01bc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1949>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1949>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_104 = ___2_dst;
 		NullCheck(L_104);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_105 = L_104->___arr;
@@ -14719,14 +14719,14 @@ IL_01bc:
 
 IL_01e4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
 		int32_t L_119 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_119, 1));
 	}
 
 IL_01ea:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1935>
 		int32_t L_120 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_121 = V_2;
 		int32_t L_122 = L_121.___z;
@@ -14736,14 +14736,14 @@ IL_01ea:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
 		int32_t L_123 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_123, 1));
 	}
 
 IL_01fb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1934>
 		int32_t L_124 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_125 = V_2;
 		int32_t L_126 = L_125.___x;
@@ -14753,7 +14753,7 @@ IL_01fb:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1951>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1951>
 		return;
 	}
 }
@@ -14774,7 +14774,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BlendStamped_m76B69A1A7B55DE76BD4
 	float V_8 = 0.0f;
 	int32_t G_B6_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1970>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1970>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = __this->___rect;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___1_stamp;
 		NullCheck(L_1);
@@ -14782,15 +14782,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BlendStamped_m76B69A1A7B55DE76BD4
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_3;
 		L_3 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1971>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1971>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4;
 		L_4 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1971>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1971>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_1;
 		int32_t L_7 = L_6.___x;
 		V_3 = L_7;
@@ -14799,7 +14799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BlendStamped_m76B69A1A7B55DE76BD4
 
 IL_002e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_1;
 		int32_t L_9 = L_8.___z;
 		V_4 = L_9;
@@ -14808,7 +14808,7 @@ IL_002e:
 
 IL_003b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1976>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1976>
 		int32_t L_10 = V_3;
 		float L_11 = ___2_centerX;
 		int32_t L_12 = V_3;
@@ -14820,7 +14820,7 @@ IL_003b:
 		float L_18;
 		L_18 = sqrtf(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_10), L_11)), ((float)il2cpp_codegen_subtract(((float)L_12), L_13)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)L_14), L_15)), ((float)il2cpp_codegen_subtract(((float)L_16), L_17)))))));
 		V_5 = L_18;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1978>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1978>
 		int32_t L_19 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_20 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_21 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_20->___offset);
@@ -14833,7 +14833,7 @@ IL_003b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_28 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_27->___offset);
 		int32_t L_29 = L_28->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_19, L_22)), L_25)), L_26)), L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1980>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1980>
 		int32_t L_30 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_31 = ___1_stamp;
 		NullCheck(L_31);
@@ -14852,7 +14852,7 @@ IL_003b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_42 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_41->___offset);
 		int32_t L_43 = L_42->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_30, L_34)), L_38)), L_39)), L_43));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1987>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1987>
 		float L_44 = ___5_transition;
 		if ((!(((float)L_44) == ((float)(0.0f)))))
 		{
@@ -14860,7 +14860,7 @@ IL_003b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1988>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1988>
 		float L_45 = V_5;
 		float L_46 = ___4_radius;
 		if ((((float)L_45) > ((float)L_46)))
@@ -14886,12 +14886,12 @@ IL_00de:
 
 IL_00e3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1991>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1991>
 		float L_47 = V_5;
 		float L_48 = ___4_radius;
 		float L_49 = ___5_transition;
 		V_8 = ((float)il2cpp_codegen_subtract((1.0f), ((float)(((float)il2cpp_codegen_subtract(L_47, L_48))/L_49))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
 		float L_50 = V_8;
 		if ((!(((float)L_50) > ((float)(1.0f)))))
 		{
@@ -14899,13 +14899,13 @@ IL_00e3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
 		V_8 = (1.0f);
 	}
 
 IL_0103:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
 		float L_51 = V_8;
 		if ((!(((float)L_51) < ((float)(0.0f)))))
 		{
@@ -14913,13 +14913,13 @@ IL_0103:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1992>
 		V_8 = (0.0f);
 	}
 
 IL_0113:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1993>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1993>
 		bool L_52 = ___6_smoothFallof;
 		if (!L_52)
 		{
@@ -14927,7 +14927,7 @@ IL_0113:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1993>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1993>
 		float L_53 = V_8;
 		float L_54 = V_8;
 		float L_55 = V_8;
@@ -14938,7 +14938,7 @@ IL_0113:
 
 IL_0133:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1996>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1996>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_58 = __this->___arr;
 		int32_t L_59 = V_6;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_60 = ___0_src;
@@ -14959,14 +14959,14 @@ IL_0133:
 		float L_71 = V_8;
 		NullCheck(L_58);
 		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(L_59), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_64, ((float)il2cpp_codegen_subtract((1.0f), L_65)))), ((float)il2cpp_codegen_multiply(L_70, L_71)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
 		int32_t L_72 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_72, 1));
 	}
 
 IL_0161:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1974>
 		int32_t L_73 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_74 = V_2;
 		int32_t L_75 = L_74.___z;
@@ -14976,14 +14976,14 @@ IL_0161:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
 		int32_t L_76 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_76, 1));
 	}
 
 IL_0172:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1973>
 		int32_t L_77 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_78 = V_2;
 		int32_t L_79 = L_78.___x;
@@ -14993,7 +14993,7 @@ IL_0172:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1998>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:1998>
 		return;
 	}
 }
@@ -15009,23 +15009,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mC77E36EC690663E3D5A94
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2014>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2014>
 		Coord__ctor_mAB4D4084A0FEF16BD3A17D92BF8873993E53578E((&V_0), 0, 0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2015>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2015>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___1_dst;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_0->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_2;
 		L_2 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline(L_1, NULL);
 		V_1 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2015>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2015>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_3 = ___1_dst;
 		NullCheck(L_3);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_4 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_3->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611(L_4, NULL);
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_1;
 		int32_t L_7 = L_6.___x;
 		V_3 = L_7;
@@ -15034,7 +15034,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mC77E36EC690663E3D5A94
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_1;
 		int32_t L_9 = L_8.___z;
 		V_4 = L_9;
@@ -15043,19 +15043,19 @@ IL_002a:
 
 IL_0034:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2019>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2019>
 		int32_t L_10 = V_3;
 		(&V_0)->___x = L_10;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2019>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2019>
 		int32_t L_11 = V_4;
 		(&V_0)->___z = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2020>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2020>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_12 = ___0_src;
 		NullCheck(L_12);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_13 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_12->___rect);
 		int32_t L_14 = ___2_tileMode;
 		CoordRect_Tile_m9C85C2D38AEDC6DFC835FE5AAF1B0827FA2FC7EE(L_13, (&V_0), L_14, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2021>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2021>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = ___1_dst;
 		int32_t L_16 = V_3;
 		int32_t L_17 = V_4;
@@ -15066,14 +15066,14 @@ IL_0034:
 		L_20 = Matrix_get_Item_m1C7E16878DB568BBB5181FA042100CBA8D7E3C4D(L_18, L_19, NULL);
 		NullCheck(L_15);
 		Matrix_set_Item_m64437CAB459DC0572527A855677AFABC8F00F23A(L_15, L_16, L_17, L_20, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
 		int32_t L_21 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0069:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2017>
 		int32_t L_22 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_23 = V_2;
 		int32_t L_24 = L_23.___z;
@@ -15083,14 +15083,14 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
 		int32_t L_25 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_0077:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2016>
 		int32_t L_26 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_27 = V_2;
 		int32_t L_28 = L_27.___x;
@@ -15100,7 +15100,7 @@ IL_0077:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2023>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2023>
 		return;
 	}
 }
@@ -15108,7 +15108,7 @@ IL_0077:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_CopyIntersected_mB150FC7769B0AE65C241ABE597EC343852D79940 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___0_src, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___1_dst, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2027>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2027>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___1_dst;
 		Matrix_ReadMatrix_mC691DF956A0B399ECC499881EC8CFE3F4E3FA679(L_0, L_1, NULL);
@@ -15129,7 +15129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mC691DF956A0B399ECC499
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2038>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2038>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_src;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = L_0->___rect;
@@ -15139,7 +15139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mC691DF956A0B399ECC499
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_4;
 		L_4 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_1, L_3, NULL);
 		V_0 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2039>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2039>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_5 = V_0;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = L_5.___size;
 		int32_t L_7 = L_6.___x;
@@ -15160,21 +15160,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mC691DF956A0B399ECC499
 
 IL_002e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2039>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2039>
 		return;
 	}
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2040>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2040>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11;
 		L_11 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_11;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2040>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2040>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12;
 		L_12 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_1;
 		int32_t L_14 = L_13.___x;
 		V_3 = L_14;
@@ -15183,7 +15183,7 @@ IL_002f:
 
 IL_004b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_15 = V_1;
 		int32_t L_16 = L_15.___z;
 		V_4 = L_16;
@@ -15192,7 +15192,7 @@ IL_004b:
 
 IL_0058:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2045>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2045>
 		int32_t L_17 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_18 = ___0_src;
 		NullCheck(L_18);
@@ -15211,7 +15211,7 @@ IL_0058:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_29 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_28->___offset);
 		int32_t L_30 = L_29->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_17, L_21)), L_25)), L_26)), L_30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2046>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2046>
 		int32_t L_31 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_32 = ___1_dst;
 		NullCheck(L_32);
@@ -15230,7 +15230,7 @@ IL_0058:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_43 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_42->___offset);
 		int32_t L_44 = L_43->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_31, L_35)), L_39)), L_40)), L_44));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2048>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2048>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_45 = ___1_dst;
 		NullCheck(L_45);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_46 = L_45->___arr;
@@ -15244,14 +15244,14 @@ IL_0058:
 		float L_52 = (L_49)->GetAt(static_cast<il2cpp_array_size_t>(L_51));
 		NullCheck(L_46);
 		(L_46)->SetAt(static_cast<il2cpp_array_size_t>(L_47), (float)L_52);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
 		int32_t L_53 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_53, 1));
 	}
 
 IL_00e2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2043>
 		int32_t L_54 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_55 = V_2;
 		int32_t L_56 = L_55.___z;
@@ -15261,14 +15261,14 @@ IL_00e2:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
 		int32_t L_57 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_57, 1));
 	}
 
 IL_00f3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2042>
 		int32_t L_58 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_59 = V_2;
 		int32_t L_60 = L_59.___x;
@@ -15278,7 +15278,7 @@ IL_00f3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2050>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2050>
 		return;
 	}
 }
@@ -15286,7 +15286,7 @@ IL_00f3:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_CopyRect_m01D31C93F7957990BF31486C7D139AF8874021B2 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___0_src, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___1_dst, CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A ___2_rect, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2054>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2054>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___1_dst;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_2 = ___2_rect;
@@ -15308,7 +15308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mB03251A85FA74DC15F6AF
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2063>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2063>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = ___2_rect;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___1_dst;
 		NullCheck(L_1);
@@ -15316,7 +15316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mB03251A85FA74DC15F6AF
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_3;
 		L_3 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2064>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2064>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4 = ___0_src;
 		NullCheck(L_4);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_5 = L_4->___rect;
@@ -15324,15 +15324,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mB03251A85FA74DC15F6AF
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_5, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2065>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2065>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8;
 		L_8 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2065>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2065>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10 = V_1;
 		int32_t L_11 = L_10.___x;
 		V_3 = L_11;
@@ -15341,7 +15341,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrix_mB03251A85FA74DC15F6AF
 
 IL_0036:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12 = V_1;
 		int32_t L_13 = L_12.___z;
 		V_4 = L_13;
@@ -15350,7 +15350,7 @@ IL_0036:
 
 IL_0043:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2070>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2070>
 		int32_t L_14 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = ___0_src;
 		NullCheck(L_15);
@@ -15369,7 +15369,7 @@ IL_0043:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
 		int32_t L_27 = L_26->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_14, L_18)), L_22)), L_23)), L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2071>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2071>
 		int32_t L_28 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_29 = ___1_dst;
 		NullCheck(L_29);
@@ -15388,7 +15388,7 @@ IL_0043:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_40 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_39->___offset);
 		int32_t L_41 = L_40->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_28, L_32)), L_36)), L_37)), L_41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2073>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2073>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_42 = ___1_dst;
 		NullCheck(L_42);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_43 = L_42->___arr;
@@ -15402,14 +15402,14 @@ IL_0043:
 		float L_49 = (L_46)->GetAt(static_cast<il2cpp_array_size_t>(L_48));
 		NullCheck(L_43);
 		(L_43)->SetAt(static_cast<il2cpp_array_size_t>(L_44), (float)L_49);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
 		int32_t L_50 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_50, 1));
 	}
 
 IL_00cd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2068>
 		int32_t L_51 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_52 = V_2;
 		int32_t L_53 = L_52.___z;
@@ -15419,14 +15419,14 @@ IL_00cd:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
 		int32_t L_54 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_00de:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2067>
 		int32_t L_55 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_56 = V_2;
 		int32_t L_57 = L_56.___x;
@@ -15436,7 +15436,7 @@ IL_00de:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2075>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2075>
 		return;
 	}
 }
@@ -15454,7 +15454,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrixUnfilled_m828CEACEAE8B1
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2082>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2082>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = ___2_rect;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___1_dst;
 		NullCheck(L_1);
@@ -15462,7 +15462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrixUnfilled_m828CEACEAE8B1
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_3;
 		L_3 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2083>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2083>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4 = ___0_src;
 		NullCheck(L_4);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_5 = L_4->___rect;
@@ -15470,15 +15470,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrixUnfilled_m828CEACEAE8B1
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_5, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2084>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2084>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8;
 		L_8 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2084>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2084>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_9;
 		L_9 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10 = V_1;
 		int32_t L_11 = L_10.___x;
 		V_3 = L_11;
@@ -15487,7 +15487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ReadMatrixUnfilled_m828CEACEAE8B1
 
 IL_0036:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_12 = V_1;
 		int32_t L_13 = L_12.___z;
 		V_4 = L_13;
@@ -15496,7 +15496,7 @@ IL_0036:
 
 IL_0043:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2089>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2089>
 		int32_t L_14 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = ___1_dst;
 		NullCheck(L_15);
@@ -15515,7 +15515,7 @@ IL_0043:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
 		int32_t L_27 = L_26->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_14, L_18)), L_22)), L_23)), L_27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2090>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2090>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_28 = ___1_dst;
 		NullCheck(L_28);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_29 = L_28->___arr;
@@ -15529,7 +15529,7 @@ IL_0043:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2093>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2093>
 		int32_t L_33 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_34 = ___0_src;
 		NullCheck(L_34);
@@ -15548,7 +15548,7 @@ IL_0043:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_45 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_44->___offset);
 		int32_t L_46 = L_45->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_33, L_37)), L_41)), L_42)), L_46));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2094>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2094>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_47 = ___1_dst;
 		NullCheck(L_47);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_48 = L_47->___arr;
@@ -15566,14 +15566,14 @@ IL_0043:
 
 IL_00d7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
 		int32_t L_55 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_55, 1));
 	}
 
 IL_00dd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2087>
 		int32_t L_56 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_57 = V_2;
 		int32_t L_58 = L_57.___z;
@@ -15583,14 +15583,14 @@ IL_00dd:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
 		int32_t L_59 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_00ee:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2086>
 		int32_t L_60 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_61 = V_2;
 		int32_t L_62 = L_61.___x;
@@ -15600,7 +15600,7 @@ IL_00ee:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2096>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2096>
 		return;
 	}
 }
@@ -15621,7 +15621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_CopyResized_m35F517211EA29E3BB5C0
 	int32_t V_8 = 0;
 	int32_t V_9 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2112>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = ___4_dstRectPos;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___5_dstRectSize;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_2;
@@ -15633,15 +15633,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_CopyResized_m35F517211EA29E3BB5C0
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_5;
 		L_5 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_2, L_4, NULL);
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2113>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6;
 		L_6 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2113>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7;
 		L_7 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_1;
 		int32_t L_9 = L_8.___x;
 		V_3 = L_9;
@@ -15650,7 +15650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_CopyResized_m35F517211EA29E3BB5C0
 
 IL_0031:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10 = V_1;
 		int32_t L_11 = L_10.___z;
 		V_4 = L_11;
@@ -15659,34 +15659,34 @@ IL_0031:
 
 IL_003e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2118>
 		int32_t L_12 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = ___4_dstRectPos;
 		int32_t L_14 = L_13.___x;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_15 = ___5_dstRectSize;
 		int32_t L_16 = L_15.___x;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2119>
 		int32_t L_17 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_18 = ___4_dstRectPos;
 		int32_t L_19 = L_18.___z;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_20 = ___5_dstRectSize;
 		int32_t L_21 = L_20.___z;
 		V_5 = ((float)(((float)((int32_t)il2cpp_codegen_subtract(L_17, L_19)))/((float)L_21)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2121>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_22 = ___3_srcRectSize;
 		float L_23 = L_22.___x;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_24 = ___2_srcRectPos;
 		float L_25 = L_24.___x;
 		V_6 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)(((float)((int32_t)il2cpp_codegen_subtract(L_12, L_14)))/((float)L_16))), L_23)), L_25)), (0.5f))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2122>
 		float L_26 = V_5;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_27 = ___3_srcRectSize;
 		float L_28 = L_27.___z;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_29 = ___2_srcRectPos;
 		float L_30 = L_29.___z;
 		V_7 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_26, L_28)), L_30)), (0.5f))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2123>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2124>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2124>
 		int32_t L_31 = V_6;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_32 = ___0_src;
 		NullCheck(L_32);
@@ -15745,7 +15745,7 @@ IL_003e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2127>
 		int32_t L_59 = V_7;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_60 = ___0_src;
 		NullCheck(L_60);
@@ -15764,7 +15764,7 @@ IL_003e:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_71 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_70->___offset);
 		int32_t L_72 = L_71->___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_59, L_63)), L_67)), L_68)), L_72));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2128>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2128>
 		int32_t L_73 = V_4;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_74 = ___1_dst;
 		NullCheck(L_74);
@@ -15783,7 +15783,7 @@ IL_003e:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_85 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_84->___offset);
 		int32_t L_86 = L_85->___x;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_73, L_77)), L_81)), L_82)), L_86));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2130>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2130>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_87 = ___1_dst;
 		NullCheck(L_87);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_88 = L_87->___arr;
@@ -15801,14 +15801,14 @@ IL_003e:
 
 IL_019a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
 		int32_t L_95 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_95, 1));
 	}
 
 IL_01a0:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2116>
 		int32_t L_96 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_97 = V_2;
 		int32_t L_98 = L_97.___z;
@@ -15818,14 +15818,14 @@ IL_01a0:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
 		int32_t L_99 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_99, 1));
 	}
 
 IL_01b1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2115>
 		int32_t L_100 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_101 = V_2;
 		int32_t L_102 = L_101.___x;
@@ -15835,7 +15835,7 @@ IL_01b1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2132>
 		return;
 	}
 }
@@ -15850,7 +15850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Resize_m63C934B9CFEDF50FD8A0DE29C
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2144>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_src;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_0->___rect);
@@ -15862,7 +15862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Resize_m63C934B9CFEDF50FD8A0DE29C
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_6 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_5->___size);
 		int32_t L_7 = L_6->___x;
 		V_0 = ((float)(((float)L_3)/((float)L_7)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2145>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_8 = ___0_src;
 		NullCheck(L_8);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_9 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_8->___rect);
@@ -15874,21 +15874,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Resize_m63C934B9CFEDF50FD8A0DE29C
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_14 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_13->___size);
 		int32_t L_15 = L_14->___z;
 		V_1 = ((float)(((float)L_11)/((float)L_15)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
 		V_2 = 0;
 		goto IL_00c1;
 	}
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
 		V_3 = 0;
 		goto IL_00aa;
 	}
 
 IL_0050:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2150>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2150>
 		int32_t L_16 = V_3;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_17 = ___1_dst;
 		NullCheck(L_17);
@@ -15897,14 +15897,14 @@ IL_0050:
 		int32_t L_20 = L_19->___x;
 		int32_t L_21 = V_2;
 		V_4 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_16, L_20)), L_21));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2152>
 		int32_t L_22 = V_2;
 		float L_23 = V_0;
 		V_5 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)L_22), (0.5f))), L_23)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2153>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2153>
 		int32_t L_24 = V_3;
 		float L_25 = V_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2154>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2154>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_26 = ___0_src;
 		NullCheck(L_26);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_27 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_26->___rect);
@@ -15912,7 +15912,7 @@ IL_0050:
 		int32_t L_29 = L_28->___x;
 		int32_t L_30 = V_5;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)L_24), (0.5f))), L_25))), L_29)), L_30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2156>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2156>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_31 = ___1_dst;
 		NullCheck(L_31);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_32 = L_31->___arr;
@@ -15926,14 +15926,14 @@ IL_0050:
 		float L_38 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
 		NullCheck(L_32);
 		(L_32)->SetAt(static_cast<il2cpp_array_size_t>(L_33), (float)L_38);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
 		int32_t L_39 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_39, 1));
 	}
 
 IL_00aa:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2148>
 		int32_t L_40 = V_3;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_41 = ___1_dst;
 		NullCheck(L_41);
@@ -15946,14 +15946,14 @@ IL_00aa:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
 		int32_t L_45 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 	}
 
 IL_00c1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2147>
 		int32_t L_46 = V_2;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_47 = ___1_dst;
 		NullCheck(L_47);
@@ -15966,7 +15966,7 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2158>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2158>
 		return;
 	}
 }
@@ -15998,7 +15998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_BlendLayers_m529D2380D4282769CACF
 	Nullable_1_tE626E372D35F3237EEFE628EB6CFBEFDF28BB3E4 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2165>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_0 = ___0_matrices;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1;
 		L_1 = ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF(L_0, ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF_RuntimeMethod_var);
@@ -16030,7 +16030,7 @@ IL_0015:
 IL_001f:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2166>
 		bool L_6;
 		L_6 = Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_inline((&V_0), Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_RuntimeMethod_var);
 		if (L_6)
@@ -16039,29 +16039,29 @@ IL_001f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2166>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2166>
 		return;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2168>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2168>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3((&V_0), Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3_RuntimeMethod_var);
 		V_3 = L_7;
 		int32_t L_8;
 		L_8 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20((&V_3), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
 		V_4 = 0;
 		goto IL_00a5;
 	}
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2171>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2171>
 		V_5 = (1.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_9 = ___0_matrices;
 		NullCheck(L_9);
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_9)->max_length)), 1));
@@ -16070,7 +16070,7 @@ IL_003f:
 
 IL_004f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2174>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2174>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_10 = ___0_matrices;
 		int32_t L_11 = V_6;
 		NullCheck(L_10);
@@ -16082,7 +16082,7 @@ IL_004f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2176>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2176>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_14 = ___0_matrices;
 		int32_t L_15 = V_6;
 		NullCheck(L_14);
@@ -16095,7 +16095,7 @@ IL_004f:
 		int32_t L_20 = L_19;
 		float L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
 		V_7 = L_21;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2178>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2178>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_22 = ___1_opacity;
 		if (!L_22)
 		{
@@ -16103,7 +16103,7 @@ IL_004f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2178>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2178>
 		float L_23 = V_7;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = ___1_opacity;
 		int32_t L_25 = V_6;
@@ -16115,11 +16115,11 @@ IL_004f:
 
 IL_006f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2180>
 		float L_28 = V_7;
 		float L_29 = V_5;
 		V_7 = ((float)il2cpp_codegen_multiply(L_28, L_29));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2181>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2181>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_30 = ___0_matrices;
 		int32_t L_31 = V_6;
 		NullCheck(L_30);
@@ -16131,11 +16131,11 @@ IL_006f:
 		float L_36 = V_7;
 		NullCheck(L_34);
 		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (float)L_36);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2182>
 		float L_37 = V_5;
 		float L_38 = V_7;
 		V_5 = ((float)il2cpp_codegen_subtract(L_37, L_38));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2184>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2184>
 		float L_39 = V_5;
 		if ((((float)L_39) < ((float)(0.0f))))
 		{
@@ -16145,14 +16145,14 @@ IL_006f:
 
 IL_0094:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
 		int32_t L_40 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_40, 1));
 	}
 
 IL_009a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2172>
 		int32_t L_41 = V_6;
 		if ((((int32_t)L_41) >= ((int32_t)0)))
 		{
@@ -16162,14 +16162,14 @@ IL_009a:
 
 IL_009f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
 		int32_t L_42 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00a5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2169>
 		int32_t L_43 = V_4;
 		int32_t L_44 = V_1;
 		if ((((int32_t)L_43) < ((int32_t)L_44)))
@@ -16178,7 +16178,7 @@ IL_00a5:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2187>
 		return;
 	}
 }
@@ -16210,7 +16210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_NormalizeLayers_mF53D6A2B90AE45D0
 	Nullable_1_tE626E372D35F3237EEFE628EB6CFBEFDF28BB3E4 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2193>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_0 = ___0_matrices;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1;
 		L_1 = ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF(L_0, ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF_RuntimeMethod_var);
@@ -16242,7 +16242,7 @@ IL_0015:
 IL_001f:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2194>
 		bool L_6;
 		L_6 = Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_inline((&V_0), Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_RuntimeMethod_var);
 		if (L_6)
@@ -16251,36 +16251,36 @@ IL_001f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2194>
 		return;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2196>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2196>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3((&V_0), Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3_RuntimeMethod_var);
 		V_3 = L_7;
 		int32_t L_8;
 		L_8 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20((&V_3), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
 		V_4 = 0;
 		goto IL_00a3;
 	}
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2199>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2199>
 		V_5 = (0.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
 		V_6 = 0;
 		goto IL_0062;
 	}
 
 IL_004b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
 		float L_9 = V_5;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_10 = ___0_matrices;
 		int32_t L_11 = V_6;
@@ -16294,14 +16294,14 @@ IL_004b:
 		int32_t L_16 = L_15;
 		float L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
 		V_5 = ((float)il2cpp_codegen_add(L_9, L_17));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
 		int32_t L_18 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0062:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2200>
 		int32_t L_19 = V_6;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_20 = ___0_matrices;
 		NullCheck(L_20);
@@ -16311,7 +16311,7 @@ IL_0062:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
 		float L_21 = V_5;
 		if ((((float)L_21) > ((float)(1.0f))))
 		{
@@ -16328,14 +16328,14 @@ IL_0062:
 
 IL_0075:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
 		V_7 = 0;
 		goto IL_0096;
 	}
 
 IL_007a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_23 = ___0_matrices;
 		int32_t L_24 = V_7;
 		NullCheck(L_23);
@@ -16349,14 +16349,14 @@ IL_007a:
 		float L_30 = *((float*)L_29);
 		float L_31 = V_5;
 		*((float*)L_29) = (float)((float)(L_30/L_31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
 		int32_t L_32 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_0096:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2201>
 		int32_t L_33 = V_7;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_34 = ___0_matrices;
 		NullCheck(L_34);
@@ -16368,14 +16368,14 @@ IL_0096:
 
 IL_009d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
 		int32_t L_35 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
 IL_00a3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2197>
 		int32_t L_36 = V_4;
 		int32_t L_37 = V_1;
 		if ((((int32_t)L_36) < ((int32_t)L_37)))
@@ -16384,7 +16384,7 @@ IL_00a3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2203>
 		return;
 	}
 }
@@ -16416,7 +16416,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_NormalizeLayers_m689BE070A6EC5761
 	Nullable_1_tE626E372D35F3237EEFE628EB6CFBEFDF28BB3E4 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2209>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_0 = ___0_matrices;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1;
 		L_1 = ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF(L_0, ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF_RuntimeMethod_var);
@@ -16448,7 +16448,7 @@ IL_0015:
 IL_001f:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2210>
 		bool L_6;
 		L_6 = Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_inline((&V_0), Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_RuntimeMethod_var);
 		if (L_6)
@@ -16457,36 +16457,36 @@ IL_001f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2210>
 		return;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2212>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2212>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3((&V_0), Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3_RuntimeMethod_var);
 		V_3 = L_7;
 		int32_t L_8;
 		L_8 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20((&V_3), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
 		V_4 = 0;
 		goto IL_00b2;
 	}
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2215>
 		V_5 = (0.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
 		V_6 = 0;
 		goto IL_0067;
 	}
 
 IL_004b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2218>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2218>
 		float L_9 = V_5;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_10 = ___0_matrices;
 		int32_t L_11 = V_6;
@@ -16505,14 +16505,14 @@ IL_004b:
 		int32_t L_20 = L_19;
 		float L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
 		V_5 = ((float)il2cpp_codegen_add(L_9, ((float)il2cpp_codegen_multiply(L_17, L_21))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
 		int32_t L_22 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0067:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2217>
 		int32_t L_23 = V_6;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_24 = ___0_matrices;
 		NullCheck(L_24);
@@ -16522,7 +16522,7 @@ IL_0067:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2220>
 		float L_25 = V_5;
 		if ((((float)L_25) > ((float)(1.0f))))
 		{
@@ -16539,14 +16539,14 @@ IL_0067:
 
 IL_007a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
 		V_7 = 0;
 		goto IL_00a5;
 	}
 
 IL_007f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2222>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_27 = ___0_matrices;
 		int32_t L_28 = V_7;
 		NullCheck(L_27);
@@ -16574,14 +16574,14 @@ IL_007f:
 		float L_45 = V_5;
 		NullCheck(L_31);
 		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (float)((float)(((float)il2cpp_codegen_multiply(L_40, L_44))/L_45)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
 		int32_t L_46 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_46, 1));
 	}
 
 IL_00a5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2221>
 		int32_t L_47 = V_7;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_48 = ___0_matrices;
 		NullCheck(L_48);
@@ -16593,14 +16593,14 @@ IL_00a5:
 
 IL_00ac:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
 		int32_t L_49 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_00b2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2213>
 		int32_t L_50 = V_4;
 		int32_t L_51 = V_1;
 		if ((((int32_t)L_50) < ((int32_t)L_51)))
@@ -16609,7 +16609,7 @@ IL_00b2:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2224>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2224>
 		return;
 	}
 }
@@ -16642,7 +16642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_NormalizeLayers_m65560B2D1324F313
 	Nullable_1_tE626E372D35F3237EEFE628EB6CFBEFDF28BB3E4 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2230>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_0 = ___0_matrices;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1;
 		L_1 = ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF(L_0, ArrayTools_Any_TisMatrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_m26B01CBAC08B2AAEC27F5EC0B116FB9FEC125FCF_RuntimeMethod_var);
@@ -16674,7 +16674,7 @@ IL_0015:
 IL_001f:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2231>
 		bool L_6;
 		L_6 = Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_inline((&V_0), Nullable_1_get_HasValue_m7AD61AA7C3C527D0B5BAF14DA6F6FE2028DEEA0A_RuntimeMethod_var);
 		if (L_6)
@@ -16683,34 +16683,34 @@ IL_001f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2231>
 		return;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2233>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2233>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_7;
 		L_7 = Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3((&V_0), Nullable_1_get_Value_m6E0DAE96C4C8FD688ED9753AD723580A53A538E3_RuntimeMethod_var);
 		V_3 = L_7;
 		int32_t L_8;
 		L_8 = CoordRect_get_Count_mA4C2E9D56059047BF94C837C2FE3F15746715C20((&V_3), NULL);
 		V_1 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
 		V_4 = 0;
 		goto IL_00d8;
 	}
 
 IL_0042:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
 		V_6 = 0;
 		goto IL_006d;
 	}
 
 IL_0047:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2237>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_9 = ___0_matrices;
 		int32_t L_10 = V_6;
 		NullCheck(L_9);
@@ -16734,14 +16734,14 @@ IL_0047:
 		int32_t L_23 = L_22;
 		float L_24 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
 		*((float*)L_15) = (float)((float)il2cpp_codegen_multiply(L_16, L_24));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
 		int32_t L_25 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_006d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2236>
 		int32_t L_26 = V_6;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_27 = ___0_matrices;
 		NullCheck(L_27);
@@ -16751,16 +16751,16 @@ IL_006d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2239>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2239>
 		V_5 = (0.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
 		V_7 = 0;
 		goto IL_0097;
 	}
 
 IL_0080:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
 		float L_28 = V_5;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_29 = ___0_matrices;
 		int32_t L_30 = V_7;
@@ -16774,14 +16774,14 @@ IL_0080:
 		int32_t L_35 = L_34;
 		float L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
 		V_5 = ((float)il2cpp_codegen_add(L_28, L_36));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
 		int32_t L_37 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_0097:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2240>
 		int32_t L_38 = V_7;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_39 = ___0_matrices;
 		NullCheck(L_39);
@@ -16791,7 +16791,7 @@ IL_0097:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2241>
 		float L_40 = V_5;
 		if ((((float)L_40) > ((float)(1.0f))))
 		{
@@ -16808,14 +16808,14 @@ IL_0097:
 
 IL_00aa:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
 		V_8 = 0;
 		goto IL_00cb;
 	}
 
 IL_00af:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2243>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2243>
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_42 = ___0_matrices;
 		int32_t L_43 = V_8;
 		NullCheck(L_42);
@@ -16829,14 +16829,14 @@ IL_00af:
 		float L_49 = *((float*)L_48);
 		float L_50 = V_5;
 		*((float*)L_48) = (float)((float)(L_49/L_50));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
 		int32_t L_51 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_51, 1));
 	}
 
 IL_00cb:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2242>
 		int32_t L_52 = V_8;
 		MatrixU5BU5D_t8A9F0FDD48F1849A90FFBA5C01454CF87B0705F7* L_53 = ___0_matrices;
 		NullCheck(L_53);
@@ -16848,14 +16848,14 @@ IL_00cb:
 
 IL_00d2:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
 		int32_t L_54 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_00d8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2234>
 		int32_t L_55 = V_4;
 		int32_t L_56 = V_1;
 		if ((((int32_t)L_55) < ((int32_t)L_56)))
@@ -16864,7 +16864,7 @@ IL_00d8:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2245>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2245>
 		return;
 	}
 }
@@ -16873,14 +16873,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Matrix_ContainsNaN_mB9E323589041B514FB7E
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
 		V_0 = 0;
 		goto IL_0019;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2251>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2251>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -16894,20 +16894,20 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2251>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2251>
 		return (bool)1;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0019:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2250>
 		int32_t L_6 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = __this->___arr;
 		NullCheck(L_7);
@@ -16917,7 +16917,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2252>
 		return (bool)0;
 	}
 }
@@ -16935,7 +16935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_MultiplyRect_m07797BFC3D19A9BC7F8
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2266>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2266>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = __this->___rect;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___0_m;
 		NullCheck(L_1);
@@ -16943,15 +16943,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_MultiplyRect_m07797BFC3D19A9BC7F8
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_3;
 		L_3 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2267>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4;
 		L_4 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2267>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_1;
 		int32_t L_7 = L_6.___z;
 		V_3 = L_7;
@@ -16960,7 +16960,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_MultiplyRect_m07797BFC3D19A9BC7F8
 
 IL_002e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_1;
 		int32_t L_9 = L_8.___x;
 		V_4 = L_9;
@@ -16969,7 +16969,7 @@ IL_002e:
 
 IL_003b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2272>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2272>
 		int32_t L_10 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_11 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_12 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_11->___offset);
@@ -16982,7 +16982,7 @@ IL_003b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_19 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_18->___offset);
 		int32_t L_20 = L_19->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_10, L_13)), L_16)), L_17)), L_20));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2273>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2273>
 		int32_t L_21 = V_3;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_22 = ___0_m;
 		NullCheck(L_22);
@@ -17001,7 +17001,7 @@ IL_003b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_33 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_32->___offset);
 		int32_t L_34 = L_33->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_21, L_25)), L_29)), L_30)), L_34));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2275>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2275>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = __this->___arr;
 		int32_t L_36 = V_5;
 		NullCheck(L_35);
@@ -17013,14 +17013,14 @@ IL_003b:
 		int32_t L_41 = L_40;
 		float L_42 = (L_39)->GetAt(static_cast<il2cpp_array_size_t>(L_41));
 		*((float*)L_37) = (float)((float)il2cpp_codegen_multiply(L_38, L_42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
 		int32_t L_43 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_43, 1));
 	}
 
 IL_00cd:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2270>
 		int32_t L_44 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_45 = V_2;
 		int32_t L_46 = L_45.___x;
@@ -17030,14 +17030,14 @@ IL_00cd:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
 		int32_t L_47 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00de:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2269>
 		int32_t L_48 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_49 = V_2;
 		int32_t L_50 = L_49.___z;
@@ -17047,7 +17047,7 @@ IL_00de:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2277>
 		return;
 	}
 }
@@ -17064,21 +17064,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_FillRect_m601ED063859916A55E99C47
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2283>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2283>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0 = __this->___rect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = ___1_fillRect;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_2;
 		L_2 = CoordRect_Intersected_mF7E665E4A199D9C27C88ECB594930279A1AC81A6(L_0, L_1, NULL);
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2284>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2284>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3;
 		L_3 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&V_0), NULL);
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2284>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2284>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_4;
 		L_4 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&V_0), NULL);
 		V_2 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5 = V_1;
 		int32_t L_6 = L_5.___z;
 		V_3 = L_6;
@@ -17087,7 +17087,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_FillRect_m601ED063859916A55E99C47
 
 IL_0026:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = V_1;
 		int32_t L_8 = L_7.___x;
 		V_4 = L_8;
@@ -17096,7 +17096,7 @@ IL_0026:
 
 IL_0030:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2289>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2289>
 		int32_t L_9 = V_3;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_10 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_11 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_10->___offset);
@@ -17109,20 +17109,20 @@ IL_0030:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_18 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_17->___offset);
 		int32_t L_19 = L_18->___x;
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_9, L_12)), L_15)), L_16)), L_19));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2290>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2290>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_20 = __this->___arr;
 		int32_t L_21 = V_5;
 		float L_22 = ___0_val;
 		NullCheck(L_20);
 		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(L_21), (float)L_22);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
 		int32_t L_23 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_0079:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2287>
 		int32_t L_24 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_25 = V_2;
 		int32_t L_26 = L_25.___x;
@@ -17132,14 +17132,14 @@ IL_0079:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
 		int32_t L_27 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0087:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2286>
 		int32_t L_28 = V_3;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_29 = V_2;
 		int32_t L_30 = L_29.___z;
@@ -17149,7 +17149,7 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2292>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2292>
 		return;
 	}
 }
@@ -17168,25 +17168,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_FillOuterRect_m2B27DE539242C5F39D
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2298>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2298>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0;
 		L_0 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&___1_fillRect), NULL);
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2298>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2298>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1;
 		L_1 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&___1_fillRect), NULL);
 		V_1 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2299>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2299>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3;
 		L_3 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline(L_2, NULL);
 		V_2 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2299>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2299>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_4 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611(L_4, NULL);
 		V_3 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_6 = V_2;
 		int32_t L_7 = L_6.___z;
 		V_4 = L_7;
@@ -17195,7 +17195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_FillOuterRect_m2B27DE539242C5F39D
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_2;
 		int32_t L_9 = L_8.___x;
 		V_5 = L_9;
@@ -17204,8 +17204,8 @@ IL_0035:
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2304>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2305>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2304>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2305>
 		int32_t L_10 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_11 = V_0;
 		int32_t L_12 = L_11.___x;
@@ -17244,7 +17244,7 @@ IL_003f:
 
 IL_0067:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2308>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2308>
 		int32_t L_22 = V_4;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_23 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_24 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_23->___offset);
@@ -17257,7 +17257,7 @@ IL_0067:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_31 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_30->___offset);
 		int32_t L_32 = L_31->___x;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_22, L_25)), L_28)), L_29)), L_32));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2309>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2309>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_33 = __this->___arr;
 		int32_t L_34 = V_6;
 		float L_35 = ___0_val;
@@ -17267,14 +17267,14 @@ IL_0067:
 
 IL_00ab:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
 		int32_t L_36 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_00b1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2302>
 		int32_t L_37 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_38 = V_3;
 		int32_t L_39 = L_38.___x;
@@ -17284,14 +17284,14 @@ IL_00b1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
 		int32_t L_40 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00c1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2301>
 		int32_t L_41 = V_4;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_42 = V_3;
 		int32_t L_43 = L_42.___z;
@@ -17301,7 +17301,7 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2311>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2311>
 		return;
 	}
 }
@@ -17328,30 +17328,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Crop_mC1ED4B411B1F643A29D9EAE7E07
 	int32_t V_7 = 0;
 	int32_t V_8 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2317>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2317>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0;
 		L_0 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline((&___0_newRect), NULL);
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2317>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2317>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1;
 		L_1 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611((&___0_newRect), NULL);
 		V_1 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2318>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2318>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_3;
 		L_3 = CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline(L_2, NULL);
 		V_2 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2318>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2318>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_4 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_5;
 		L_5 = CoordRect_get_Max_mB4E5B605419345866198D8C4972F3438EC3B8611(L_4, NULL);
 		V_3 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2320>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2320>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_6 = ___0_newRect;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_7 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 		Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_7, L_6, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 		V_4 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_8 = V_2;
 		int32_t L_9 = L_8.___z;
 		V_5 = L_9;
@@ -17360,7 +17360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Crop_mC1ED4B411B1F643A29D9EAE7E07
 
 IL_003e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_10 = V_2;
 		int32_t L_11 = L_10.___x;
 		V_6 = L_11;
@@ -17369,8 +17369,8 @@ IL_003e:
 
 IL_004b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2325>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2326>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2325>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2326>
 		int32_t L_12 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_13 = V_0;
 		int32_t L_14 = L_13.___x;
@@ -17407,7 +17407,7 @@ IL_004b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2329>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2329>
 		int32_t L_24 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_25 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_26 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_25->___offset);
@@ -17420,7 +17420,7 @@ IL_004b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_33 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_32->___offset);
 		int32_t L_34 = L_33->___x;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_24, L_27)), L_30)), L_31)), L_34));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2330>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2330>
 		int32_t L_35 = V_5;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_36 = ___0_newRect;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_37 = L_36.___offset;
@@ -17433,7 +17433,7 @@ IL_004b:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_44 = L_43.___offset;
 		int32_t L_45 = L_44.___x;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_35, L_38)), L_41)), L_42)), L_45));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2331>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2331>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_46 = V_4;
 		NullCheck(L_46);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_47 = L_46->___arr;
@@ -17449,14 +17449,14 @@ IL_004b:
 
 IL_00f4:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
 		int32_t L_53 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_53, 1));
 	}
 
 IL_00fa:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2323>
 		int32_t L_54 = V_6;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_55 = V_3;
 		int32_t L_56 = L_55.___x;
@@ -17466,14 +17466,14 @@ IL_00fa:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
 		int32_t L_57 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_57, 1));
 	}
 
 IL_010d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2322>
 		int32_t L_58 = V_5;
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_59 = V_3;
 		int32_t L_60 = L_59.___z;
@@ -17483,23 +17483,23 @@ IL_010d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2334>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2334>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_61 = V_4;
 		NullCheck(L_61);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_62 = L_61->___arr;
 		__this->___arr = L_62;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_62);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2335>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2335>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_63 = V_4;
 		NullCheck(L_63);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_64 = L_63->___rect;
 		__this->___rect = L_64;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2336>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2336>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_65 = V_4;
 		NullCheck(L_65);
 		int32_t L_66 = L_65->___count;
 		__this->___count = L_66;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2337>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2337>
 		return;
 	}
 }
@@ -17520,25 +17520,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52C
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2347>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2347>
 		int32_t L_0 = ___0_resolution;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_0);
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
 		V_1 = 0;
 		goto IL_0044;
 	}
 
 IL_000b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2351>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2351>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___arr;
 		int32_t L_3 = V_1;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		float L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2352>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2352>
 		float L_6 = V_2;
 		if ((((float)L_6) < ((float)(0.0f))))
 		{
@@ -17554,13 +17554,13 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2354>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2354>
 		float L_9 = V_2;
 		float L_10 = ___1_max;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2355>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2355>
 		int32_t L_11 = ___0_resolution;
 		V_3 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_multiply(((float)(L_9/L_10)), ((float)L_11))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2356>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2356>
 		int32_t L_12 = V_3;
 		int32_t L_13 = ___0_resolution;
 		if ((!(((uint32_t)L_12) == ((uint32_t)L_13))))
@@ -17569,14 +17569,14 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2356>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2356>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2358>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2358>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_0;
 		int32_t L_16 = V_3;
 		NullCheck(L_15);
@@ -17587,14 +17587,14 @@ IL_0030:
 
 IL_0040:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0044:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2349>
 		int32_t L_20 = V_1;
 		int32_t L_21 = __this->___count;
 		if ((((int32_t)L_20) < ((int32_t)L_21)))
@@ -17603,7 +17603,7 @@ IL_0044:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2361>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2361>
 		bool L_22 = ___2_normalize;
 		if (!L_22)
 		{
@@ -17611,16 +17611,16 @@ IL_0044:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2363>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2363>
 		V_4 = (0.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
 		V_5 = 0;
 		goto IL_0070;
 	}
 
 IL_005c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2366>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2366>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_23 = V_0;
 		int32_t L_24 = V_5;
 		NullCheck(L_23);
@@ -17633,7 +17633,7 @@ IL_005c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2366>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2366>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_28 = V_0;
 		int32_t L_29 = V_5;
 		NullCheck(L_28);
@@ -17644,14 +17644,14 @@ IL_005c:
 
 IL_006a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
 		int32_t L_32 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_0070:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2365>
 		int32_t L_33 = V_5;
 		int32_t L_34 = ___0_resolution;
 		if ((((int32_t)L_33) < ((int32_t)L_34)))
@@ -17660,14 +17660,14 @@ IL_0070:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
 		V_6 = 0;
 		goto IL_008e;
 	}
 
 IL_007a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2369>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2369>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = V_0;
 		int32_t L_36 = V_6;
 		NullCheck(L_35);
@@ -17675,14 +17675,14 @@ IL_007a:
 		float L_38 = *((float*)L_37);
 		float L_39 = V_4;
 		*((float*)L_37) = (float)((float)(L_38/L_39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
 		int32_t L_40 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_008e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2368>
 		int32_t L_41 = V_6;
 		int32_t L_42 = ___0_resolution;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -17693,7 +17693,7 @@ IL_008e:
 
 IL_0093:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2372>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2372>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_43 = V_0;
 		return L_43;
 	}
@@ -17711,26 +17711,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2379>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2379>
 		int32_t L_0 = ___0_resolution;
 		float L_1 = ___1_max;
 		bool L_2 = ___2_normalize;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3;
 		L_3 = Matrix_Histogram_mC733564A11FF76546080FB0A7273815A565AC46E(__this, L_0, L_1, L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2380>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2380>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = V_0;
 		NullCheck(L_4);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length)));
 		V_1 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
 		V_2 = 0;
 		goto IL_0028;
 	}
 
 IL_0017:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2383>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2383>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_1;
 		int32_t L_7 = V_2;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = V_0;
@@ -17740,14 +17740,14 @@ IL_0017:
 		float L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (uint8_t)il2cpp_codegen_cast_floating_point<uint8_t, int32_t, float>(((float)il2cpp_codegen_multiply(L_11, (255.0f)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
 		int32_t L_12 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0028:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2382>
 		int32_t L_13 = V_2;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = V_0;
 		NullCheck(L_14);
@@ -17757,7 +17757,7 @@ IL_0028:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2385>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2385>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = V_1;
 		return L_15;
 	}
@@ -17778,23 +17778,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 	int32_t V_4 = 0;
 	uint8_t V_5 = 0x0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2392>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2392>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_quants;
 		NullCheck(L_0);
 		V_0 = ((int32_t)(((RuntimeArray*)L_0)->max_length));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2393>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2393>
 		int32_t L_1 = V_0;
 		int32_t L_2 = ___1_height;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_1, L_2)));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
 		V_2 = 0;
 		goto IL_0055;
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2397>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2397>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = ___0_quants;
 		int32_t L_5 = V_2;
 		NullCheck(L_4);
@@ -17802,7 +17802,7 @@ IL_0011:
 		float L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		int32_t L_8 = ___1_height;
 		V_3 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)il2cpp_codegen_multiply(L_7, ((float)L_8))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2398>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2398>
 		int32_t L_9 = V_3;
 		int32_t L_10 = ___1_height;
 		if ((!(((uint32_t)L_9) == ((uint32_t)L_10))))
@@ -17811,24 +17811,24 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2398>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2398>
 		int32_t L_11 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_11, 1));
 	}
 
 IL_0021:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
 		V_4 = 0;
 		goto IL_004c;
 	}
 
 IL_0026:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2402>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2402>
 		uint8_t L_12 = ___2_empty;
 		V_5 = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2403>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2403>
 		int32_t L_13 = V_4;
 		int32_t L_14 = V_3;
 		if ((!(((uint32_t)L_13) == ((uint32_t)L_14))))
@@ -17837,7 +17837,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2403>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2403>
 		uint8_t L_15 = ___3_top;
 		V_5 = L_15;
 		goto IL_003c;
@@ -17845,7 +17845,7 @@ IL_0026:
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2404>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2404>
 		int32_t L_16 = V_4;
 		int32_t L_17 = V_3;
 		if ((((int32_t)L_16) >= ((int32_t)L_17)))
@@ -17854,14 +17854,14 @@ IL_0033:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2404>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2404>
 		uint8_t L_18 = ___4_filled;
 		V_5 = L_18;
 	}
 
 IL_003c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2406>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2406>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = V_1;
 		int32_t L_20 = V_4;
 		int32_t L_21 = V_0;
@@ -17869,14 +17869,14 @@ IL_003c:
 		uint8_t L_23 = V_5;
 		NullCheck(L_19);
 		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_20, L_21)), L_22))), (uint8_t)L_23);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
 		int32_t L_24 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2400>
 		int32_t L_25 = V_4;
 		int32_t L_26 = ___1_height;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -17885,14 +17885,14 @@ IL_004c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
 		int32_t L_27 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0055:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2395>
 		int32_t L_28 = V_2;
 		int32_t L_29 = V_0;
 		if ((((int32_t)L_28) < ((int32_t)L_29)))
@@ -17901,7 +17901,7 @@ IL_0055:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2410>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2410>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_1;
 		return L_30;
 	}
@@ -17917,7 +17917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 	}
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2416>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2416>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_quants;
 		int32_t L_1 = ___1_height;
 		uint8_t L_2 = ___2_empty;
@@ -17926,22 +17926,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
 		L_5 = Matrix_HistogramToTextureBytes_mCEFBE65F5773713D2C1F650620F140A48ECFD699(L_0, L_1, L_2, L_3, L_4, NULL);
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2418>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2418>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = ___0_quants;
 		NullCheck(L_6);
 		int32_t L_7 = ___1_height;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_8 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)il2cpp_codegen_object_new(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 		Texture2D__ctor_mC3F84195D1DCEFC0536B3FBD40A8F8E865A4F32A(L_8, ((int32_t)(((RuntimeArray*)L_6)->max_length)), L_7, ((int32_t)63), (bool)0, (bool)1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2419>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2419>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = L_8;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_0;
 		NullCheck(L_9);
 		Texture2D_LoadRawTextureData_mB8D1DEB5FF8715A871D8043D48C9054FCFF4ED1B(L_9, L_10, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2420>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2420>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_11 = L_9;
 		NullCheck(L_11);
 		Texture2D_Apply_mCC369BCAB2D3AD3EE50EE01DA67AF227865FA2B3(L_11, (bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2422>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2422>
 		return L_11;
 	}
 }
@@ -17949,18 +17949,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Matrix_HistogramTextureBytes_mAA890B35831CAD0B59091DABE3480163BAC91970 (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* __this, int32_t ___0_width, int32_t ___1_height, uint8_t ___2_empty, uint8_t ___3_top, uint8_t ___4_filled, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2427>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2427>
 		int32_t L_0 = ___0_width;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1;
 		L_1 = Matrix_Histogram_mC733564A11FF76546080FB0A7273815A565AC46E(__this, L_0, (1.0f), (bool)1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2428>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2428>
 		int32_t L_2 = ___1_height;
 		uint8_t L_3 = ___2_empty;
 		uint8_t L_4 = ___3_top;
 		uint8_t L_5 = ___4_filled;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
 		L_6 = Matrix_HistogramToTextureBytes_mCEFBE65F5773713D2C1F650620F140A48ECFD699(L_1, L_2, L_3, L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2429>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2429>
 		return L_6;
 	}
 }
@@ -17993,7 +17993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_ToWindow_m2CB5F3D0B70FF31135BFDC3
 		NullCheck(L_1);
 		L_1->___name = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___name), (void*)L_2);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2441>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2441>
 		U3CU3Ec__DisplayClass147_0_tB88A0CFA78503C7E2173C7A891DBB54A87411BF5* L_3 = V_0;
 		bool L_4 = ___1_useCopy;
 		if (L_4)
@@ -18022,7 +18022,7 @@ IL_001b:
 		NullCheck(G_B3_1);
 		G_B3_1->___matrix = G_B3_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B3_1->___matrix), (void*)G_B3_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2443>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2443>
 		bool L_6 = ___2_mainThread;
 		if (L_6)
 		{
@@ -18030,7 +18030,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2444>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2444>
 		Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* L_7 = ((Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_StaticFields*)il2cpp_codegen_static_fields_for(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var))->___onPreview;
 		Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* L_8 = L_7;
 		if (L_8)
@@ -18059,14 +18059,14 @@ IL_002d:
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2446>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2446>
 		U3CU3Ec__DisplayClass147_0_tB88A0CFA78503C7E2173C7A891DBB54A87411BF5* L_13 = V_0;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_14 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_14, L_13, (intptr_t)((void*)U3CU3Ec__DisplayClass147_0_U3CToWindowU3Eb__0_m3EBCA006EAA74ACCB93F1948F7D76D306CE4F70A_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(CoroutineManager_t3CADECBC6D421BEBD66A26EF2CFE0C3A25979DFF_il2cpp_TypeInfo_var);
 		Task_t1912749F27E0F00F2E9090D3F4A735284A3C7BAE* L_15;
 		L_15 = CoroutineManager_Enqueue_mB25A8016405C98368EE1C4F34BA41FC0D9C15F2B(L_14, 0, (String_t*)NULL, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2447>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2447>
 		return;
 	}
 }
@@ -18090,29 +18090,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Line_m6986E4673B5AB303F693E4EE204
 	float V_14 = 0.0f;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2465>
 		float* L_0 = (float*)(&(&___0_start)->___x);
 		float* L_1 = L_0;
 		float L_2 = *((float*)L_1);
 		*((float*)L_1) = (float)((float)il2cpp_codegen_add(L_2, (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2465>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2465>
 		float* L_3 = (float*)(&(&___0_start)->___z);
 		float* L_4 = L_3;
 		float L_5 = *((float*)L_4);
 		*((float*)L_4) = (float)((float)il2cpp_codegen_add(L_5, (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2466>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2466>
 		float* L_6 = (float*)(&(&___1_end)->___x);
 		float* L_7 = L_6;
 		float L_8 = *((float*)L_7);
 		*((float*)L_7) = (float)((float)il2cpp_codegen_add(L_8, (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2466>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2466>
 		float* L_9 = (float*)(&(&___1_end)->___z);
 		float* L_10 = L_9;
 		float L_11 = *((float*)L_10);
 		*((float*)L_10) = (float)((float)il2cpp_codegen_add(L_11, (0.5f)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2468>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2469>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2470>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2468>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2469>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2470>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_12 = ___1_end;
 		float L_13 = L_12.___x;
 		int32_t L_14;
@@ -18136,21 +18136,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Line_m6986E4673B5AB303F693E4EE204
 		int32_t L_26;
 		L_26 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(L_18, L_25, NULL);
 		V_0 = L_26;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2472>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2472>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_27 = ___1_end;
 		float L_28 = L_27.___x;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_29 = ___0_start;
 		float L_30 = L_29.___x;
 		int32_t L_31 = V_0;
 		V_1 = ((float)(((float)il2cpp_codegen_subtract(L_28, L_30))/((float)L_31)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2473>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2473>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_32 = ___1_end;
 		float L_33 = L_32.___z;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_34 = ___0_start;
 		float L_35 = L_34.___z;
 		int32_t L_36 = V_0;
 		V_2 = ((float)(((float)il2cpp_codegen_subtract(L_33, L_35))/((float)L_36)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2475>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2475>
 		float L_37 = V_2;
 		float L_38;
 		L_38 = fabsf(L_37);
@@ -18158,7 +18158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Matrix_Line_m6986E4673B5AB303F693E4EE204
 		float L_40;
 		L_40 = fabsf(L_39);
 		V_3 = (bool)((((float)L_38) > ((float)L_40))? 1 : 0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2477>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2477>
 		bool L_41 = ___6_endInclusive;
 		if (L_41)
 		{
@@ -18178,14 +18178,14 @@ IL_00b6:
 IL_00b7:
 	{
 		V_4 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
 		V_5 = 0;
 		goto IL_0360;
 	}
 
 IL_00c1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2480>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2480>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_42 = ___0_start;
 		float L_43 = L_42.___x;
 		float L_44 = V_1;
@@ -18194,7 +18194,7 @@ IL_00c1:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_47 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_46->___offset);
 		int32_t L_48 = L_47->___x;
 		V_6 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_43, ((float)il2cpp_codegen_multiply(L_44, ((float)L_45))))), ((float)L_48)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2481>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2481>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_49 = ___0_start;
 		float L_50 = L_49.___z;
 		float L_51 = V_2;
@@ -18203,14 +18203,14 @@ IL_00c1:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_54 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_53->___offset);
 		int32_t L_55 = L_54->___z;
 		V_7 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_50, ((float)il2cpp_codegen_multiply(L_51, ((float)L_52))))), ((float)L_55)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2483>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2483>
 		float L_56 = V_6;
 		V_8 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)L_56));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2484>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2484>
 		float L_57 = V_7;
 		V_9 = il2cpp_codegen_cast_double_to_int<int32_t>(((float)L_57));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2486>
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2487>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2486>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2487>
 		int32_t L_58 = V_8;
 		if ((((int32_t)L_58) < ((int32_t)0)))
 		{
@@ -18245,30 +18245,30 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2490>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2490>
 		int32_t L_68 = V_9;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_69 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_70 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_69->___size);
 		int32_t L_71 = L_70->___x;
 		int32_t L_72 = V_8;
 		V_10 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_68, L_71)), L_72));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2492>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2492>
 		int32_t L_73 = V_5;
 		int32_t L_74 = V_0;
 		V_11 = ((float)(((float)il2cpp_codegen_multiply((1.0f), ((float)L_73)))/((float)L_74)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2493>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2493>
 		float L_75 = ___2_valStart;
 		float L_76 = V_11;
 		float L_77 = ___3_valEnd;
 		float L_78 = V_11;
 		V_12 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_75, ((float)il2cpp_codegen_subtract((1.0f), L_76)))), ((float)il2cpp_codegen_multiply(L_77, L_78))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2495>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2495>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_79 = __this->___arr;
 		int32_t L_80 = V_10;
 		float L_81 = V_12;
 		NullCheck(L_79);
 		(L_79)->SetAt(static_cast<il2cpp_array_size_t>(L_80), (float)L_81);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2497>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2497>
 		bool L_82 = ___4_antialised;
 		if (!L_82)
 		{
@@ -18276,7 +18276,7 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2499>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2499>
 		bool L_83 = V_3;
 		if (L_83)
 		{
@@ -18284,7 +18284,7 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2501>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2501>
 		int32_t L_84 = V_9;
 		if ((((int32_t)L_84) < ((int32_t)1)))
 		{
@@ -18302,11 +18302,11 @@ IL_00c1:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2502>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2502>
 		float L_89 = V_7;
 		int32_t L_90 = V_9;
 		V_13 = ((float)il2cpp_codegen_subtract(L_89, ((float)L_90)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2503>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2503>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_91 = __this->___arr;
 		int32_t L_92 = V_10;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_93 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -18325,7 +18325,7 @@ IL_00c1:
 		float L_105 = V_13;
 		NullCheck(L_91);
 		(L_91)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_92, L_95))), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_102, L_103)), ((float)il2cpp_codegen_multiply(L_104, ((float)il2cpp_codegen_subtract((1.0f), L_105)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2504>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2504>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_106 = __this->___arr;
 		int32_t L_107 = V_10;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_108 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -18349,7 +18349,7 @@ IL_00c1:
 
 IL_0250:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2508>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2508>
 		int32_t L_121 = V_8;
 		if ((((int32_t)L_121) < ((int32_t)1)))
 		{
@@ -18367,11 +18367,11 @@ IL_0250:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2509>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2509>
 		float L_126 = V_6;
 		int32_t L_127 = V_8;
 		V_14 = ((float)il2cpp_codegen_subtract(L_126, ((float)L_127)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2510>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2510>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_128 = __this->___arr;
 		int32_t L_129 = V_10;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_130 = __this->___arr;
@@ -18384,7 +18384,7 @@ IL_0250:
 		float L_136 = V_14;
 		NullCheck(L_128);
 		(L_128)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_129, 1))), (float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_133, L_134)), ((float)il2cpp_codegen_multiply(L_135, ((float)il2cpp_codegen_subtract((1.0f), L_136)))))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2511>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2511>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_137 = __this->___arr;
 		int32_t L_138 = V_10;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_139 = __this->___arr;
@@ -18401,7 +18401,7 @@ IL_0250:
 
 IL_02c3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2515>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2515>
 		bool L_146 = ___5_paddedOnePixel;
 		if (!L_146)
 		{
@@ -18409,7 +18409,7 @@ IL_02c3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2517>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2517>
 		bool L_147 = V_3;
 		if (L_147)
 		{
@@ -18417,7 +18417,7 @@ IL_02c3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2519>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2519>
 		int32_t L_148 = V_9;
 		if ((((int32_t)L_148) < ((int32_t)1)))
 		{
@@ -18435,7 +18435,7 @@ IL_02c3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2520>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2520>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_153 = __this->___arr;
 		int32_t L_154 = V_10;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_155 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -18444,7 +18444,7 @@ IL_02c3:
 		float L_158 = V_12;
 		NullCheck(L_153);
 		(L_153)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_154, L_157))), (float)L_158);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2521>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2521>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_159 = __this->___arr;
 		int32_t L_160 = V_10;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_161 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -18458,7 +18458,7 @@ IL_02c3:
 
 IL_0325:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2525>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2525>
 		int32_t L_165 = V_8;
 		if ((((int32_t)L_165) < ((int32_t)1)))
 		{
@@ -18476,13 +18476,13 @@ IL_0325:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2526>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2526>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_170 = __this->___arr;
 		int32_t L_171 = V_10;
 		float L_172 = V_12;
 		NullCheck(L_170);
 		(L_170)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_171, 1))), (float)L_172);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2527>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2527>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_173 = __this->___arr;
 		int32_t L_174 = V_10;
 		float L_175 = V_12;
@@ -18492,14 +18492,14 @@ IL_0325:
 
 IL_035a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
 		int32_t L_176 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_176, 1));
 	}
 
 IL_0360:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2478>
 		int32_t L_177 = V_5;
 		int32_t L_178 = V_0;
 		int32_t L_179 = V_4;
@@ -18509,7 +18509,7 @@ IL_0360:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2531>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2531>
 		return;
 	}
 }
@@ -18615,7 +18615,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass147_0_U3CToWindowU3
 	Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* G_B2_0 = NULL;
 	Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* G_B1_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2446>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/Matrix.cs:2446>
 		Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* L_0 = ((Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_StaticFields*)il2cpp_codegen_static_fields_for(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var))->___onPreview;
 		Action_2_t734CFE79A8CB49DF5F71B551212C4A156C1D1B6B* L_1 = L_0;
 		if (L_1)
@@ -18668,7 +18668,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetMatrix_mF3A77BFC69
 	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:28>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___texture;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -18711,7 +18711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetMatrix_mF3A77BFC69
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:29>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_14 = ___0_matrix;
 		NullCheck(L_14);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_15 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_14->___rect);
@@ -18730,17 +18730,17 @@ IL_0048:
 
 IL_0077:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:30>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_23 = __this->___texture;
 		int32_t L_24 = ___2_filterMode;
 		NullCheck(L_23);
 		Texture_set_filterMode_mE423E58C0C16D059EA62BA87AD70F44AEA50CCC9(L_23, L_24, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:32>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:32>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_25 = ___0_matrix;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_26 = __this->___texture;
 		NullCheck(L_25);
 		Matrix_ExportTextureRaw_m12DCF5737525182863C403AB1489044FE3CB535F(L_25, L_26, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:34>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_27 = __this->___mesh;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_28;
@@ -18751,7 +18751,7 @@ IL_0077:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:34>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_29 = (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)il2cpp_codegen_object_new(Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var);
 		Mesh__ctor_m5A9AECEDDAFFD84811ED8928012BDE97A9CEBD00(L_29, NULL);
 		__this->___mesh = L_29;
@@ -18760,11 +18760,11 @@ IL_0077:
 
 IL_00a8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:35>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:35>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_30 = __this->___mesh;
 		NullCheck(L_30);
 		Mesh_Clear_m0F95397EA143D31AD0B4D332E8C6FA25A7957BC0(L_30, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:37>
 		bool L_31 = ___1_centerCell;
 		if (!L_31)
 		{
@@ -18772,7 +18772,7 @@ IL_00a8:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:39>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_32 = ___0_matrix;
 		NullCheck(L_32);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_33 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_32->___rect);
@@ -18784,25 +18784,25 @@ IL_00a8:
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA* L_38 = (Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA*)(&L_37->___size);
 		int32_t L_39 = L_38->___z;
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), ((float)((1.0f)/((float)L_35))), ((float)((1.0f)/((float)L_39))), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:41>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:41>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_40 = __this->___mesh;
 		il2cpp_codegen_runtime_class_init_inline(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var);
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_41 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___verts;
 		NullCheck(L_40);
 		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_40, L_41, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:43>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_42 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___uvs;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_43;
 		L_43 = ArrayTools_Copy_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m39706B59EC5A81BA060CE5D35408F9BB282AA913(L_42, ArrayTools_Copy_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m39706B59EC5A81BA060CE5D35408F9BB282AA913_RuntimeMethod_var);
 		V_1 = L_43;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
 		V_2 = 0;
 		goto IL_0145;
 	}
 
 IL_010d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:45>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_44 = V_1;
 		int32_t L_45 = V_2;
 		NullCheck(L_44);
@@ -18824,14 +18824,14 @@ IL_010d:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_57;
 		L_57 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_47, L_56, NULL);
 		*(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)L_46 = L_57;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
 		int32_t L_58 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_58, 1));
 	}
 
 IL_0145:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:44>
 		int32_t L_59 = V_2;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_60 = V_1;
 		NullCheck(L_60);
@@ -18841,12 +18841,12 @@ IL_0145:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:46>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_61 = __this->___mesh;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_62 = V_1;
 		NullCheck(L_61);
 		Mesh_set_uv_m6ED9C50E0DA8166DD48AC40FD6C828B9AD2E9617(L_61, L_62, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:48>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_63 = __this->___mesh;
 		il2cpp_codegen_runtime_class_init_inline(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_64 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___tris;
@@ -18857,18 +18857,18 @@ IL_0145:
 
 IL_0169:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:52>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_65 = __this->___mesh;
 		il2cpp_codegen_runtime_class_init_inline(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var);
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_66 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___verts;
 		NullCheck(L_65);
 		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_65, L_66, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:53>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_67 = __this->___mesh;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_68 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___uvs;
 		NullCheck(L_67);
 		Mesh_set_uv_m6ED9C50E0DA8166DD48AC40FD6C828B9AD2E9617(L_67, L_68, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:54>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_69 = __this->___mesh;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_70 = ((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___tris;
 		NullCheck(L_69);
@@ -18877,7 +18877,7 @@ IL_0169:
 
 IL_0199:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:58>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_71 = __this->___material;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_72;
@@ -18888,7 +18888,7 @@ IL_0199:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:58>
 		Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* L_73;
 		L_73 = Shader_Find_m183AA54F78320212DDEC811592F98456898A41C5(_stringLiteral6A6C30C01F03DB7FFA399BDBB9BC96F7FEA74BE1, NULL);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_74 = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)il2cpp_codegen_object_new(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_il2cpp_TypeInfo_var);
@@ -18899,16 +18899,16 @@ IL_0199:
 
 IL_01bc:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:59>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_75 = __this->___material;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_76 = __this->___texture;
 		NullCheck(L_75);
 		Material_SetTexture_m06083C3F52EF02FFB1177901D9907314F280F9A5(L_75, _stringLiteral4B8146FB95E4F51B29DA41EB5F6D60F8FD0ECF21, L_76, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:60>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_77 = __this->___material;
 		NullCheck(L_77);
 		Material_SetInt_m41DF5404A9942239265888105E1DC83F2FBF901A(L_77, _stringLiteralD902A508794A9D7D5B6E615F2F962E06DF1B6DB1, 0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:61>
 		return;
 	}
 }
@@ -18922,7 +18922,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetOffsetSize_m764050
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:66>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:66>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_0 = ___0_worldOffset;
 		il2cpp_codegen_runtime_class_init_inline(Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671_il2cpp_TypeInfo_var);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
@@ -18935,7 +18935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetOffsetSize_m764050
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_5;
 		L_5 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_1, L_2, L_4, NULL);
 		__this->___tfm = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:67>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:67>
 		return;
 	}
 }
@@ -18949,12 +18949,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetMatrixWorld_mAEED1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:72>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:72>
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_0 = ___0_matrix;
 		bool L_1 = ___1_centerCell;
 		int32_t L_2 = ___2_filterMode;
 		MatrixTextureGizmo_SetMatrix_mF3A77BFC6941E97EA8F3B157A625D465DE3553FE(__this, L_0, L_1, L_2, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:73>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:73>
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_3 = ___0_matrix;
 		NullCheck(L_3);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = L_3->___worldPos;
@@ -18967,7 +18967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetMatrixWorld_mAEED1
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_8;
 		L_8 = Vector2D_op_Explicit_mBCC52E75D34A50FAA3072936F4FE2DD1C0E8A7FA(L_7, NULL);
 		MatrixTextureGizmo_SetOffsetSize_m7640505A13796ED2365887AF9D55EAF4B2E821F5(__this, L_5, L_8, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:74>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:74>
 		return;
 	}
 }
@@ -18975,7 +18975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_SetMatrixWorld_mAEED1
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_Draw_mFF3A464B7F6F072CE3EC8695D1DFA1ABB0AB0258 (MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:77>
 		MatrixTextureGizmo_Draw_m09D7B53E639E93875811F33F4E83240A5FCC2F4D(__this, (bool)0, (bool)0, (0.0f), (1.0f), (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
 		return;
 	}
@@ -19009,7 +19009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_Draw_m09D7B53E639E938
 	String_t* G_B9_1 = NULL;
 	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* G_B9_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:83>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:83>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_0 = __this->___material;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -19032,13 +19032,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_Draw_m09D7B53E639E938
 
 IL_001c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:83>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:83>
 		return;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:85>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_4 = __this->___material;
 		bool L_5 = ___0_colorize;
 		if (L_5)
@@ -19068,7 +19068,7 @@ IL_002f:
 	{
 		NullCheck(G_B6_2);
 		Material_SetFloat_m879CF81D740BAE6F23C9822400679F4D16365836(G_B6_2, G_B6_1, ((float)G_B6_0), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:86>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_6 = __this->___material;
 		bool L_7 = ___1_relief;
 		if (L_7)
@@ -19098,27 +19098,27 @@ IL_0047:
 	{
 		NullCheck(G_B9_2);
 		Material_SetFloat_m879CF81D740BAE6F23C9822400679F4D16365836(G_B9_2, G_B9_1, ((float)G_B9_0), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:87>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_8 = __this->___material;
 		float L_9 = ___2_min;
 		NullCheck(L_8);
 		Material_SetFloat_m879CF81D740BAE6F23C9822400679F4D16365836(L_8, _stringLiteralE9E9FD72B8A1463941BB7B69AEC5F7DBB8DF0F84, L_9, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:88>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:88>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_10 = __this->___material;
 		float L_11 = ___3_max;
 		NullCheck(L_10);
 		Material_SetFloat_m879CF81D740BAE6F23C9822400679F4D16365836(L_10, _stringLiteral85266B31D58901961D5A6588B945F7B1A10D38B5, L_11, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:90>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:90>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_12 = __this->___material;
 		NullCheck(L_12);
 		bool L_13;
 		L_13 = Material_SetPass_mBB03542DFF4FAEADFCED332009F9D61B6DED75FE(L_12, 0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:91>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:91>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_14 = __this->___mesh;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_15 = __this->___tfm;
 		il2cpp_codegen_runtime_class_init_inline(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
 		Graphics_DrawMeshNow_m421C1C4546C4EB772D727AAC58DEC9CCCBF81897(L_14, L_15, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:92>
 		return;
 	}
 }
@@ -19132,24 +19132,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_DrawNow_m00B0F4322551
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:97>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:97>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_0 = (MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F*)il2cpp_codegen_object_new(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var);
 		MatrixTextureGizmo__ctor_m03CD1DBE9CE15365A5CA286AF3767A642180D1EA(L_0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:98>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_1 = L_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___0_matrix;
 		NullCheck(L_1);
 		MatrixTextureGizmo_SetMatrix_mF3A77BFC6941E97EA8F3B157A625D465DE3553FE(L_1, L_2, (bool)0, 0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:99>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_3 = L_1;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_4 = ___1_worldOffset;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_5 = ___2_worldSize;
 		NullCheck(L_3);
 		MatrixTextureGizmo_SetOffsetSize_m7640505A13796ED2365887AF9D55EAF4B2E821F5(L_3, L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:100>
 		NullCheck(L_3);
 		MatrixTextureGizmo_Draw_mFF3A464B7F6F072CE3EC8695D1DFA1ABB0AB0258(L_3, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:101>
 		return;
 	}
 }
@@ -19157,7 +19157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_DrawNow_m00B0F4322551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MatrixTextureGizmo_get_Color_m58A81D4A0FFB97E6D0E99A72F069FE387B67E83E (MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:103>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:103>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		return L_0;
@@ -19167,7 +19167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo_set_Color_mD556AD659E43BCAE9049B4BE94C62B7A9F3777F4 (MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:103>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:103>
 		return;
 	}
 }
@@ -19193,7 +19193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo__cctor_mF5033221D6056
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:21>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_0 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)4);
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_1 = L_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
@@ -19221,7 +19221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo__cctor_mF5033221D6056
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(3), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_8);
 		((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___verts = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___verts), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:22>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_9 = (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)SZArrayNew(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA_il2cpp_TypeInfo_var, (uint32_t)4);
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_10 = L_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
@@ -19257,7 +19257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixTextureGizmo__cctor_mF5033221D6056
 		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(3), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_21);
 		((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___uvs = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&((MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_StaticFields*)il2cpp_codegen_static_fields_for(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var))->___uvs), (void*)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:23>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_22 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)6);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_23 = L_22;
 		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_24 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t46432C8E15C2DB7314F1CB7E980E235775B73AB9____8A20AEB9E5CAF67A7F9E22DBBC0F338978631BE80248B21094B42A76AE124AFB_FieldInfo_var) };
@@ -19294,7 +19294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetMatrix_m6F00FE2458C
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:123>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___0_matrix;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_1 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_0->___rect);
@@ -19307,21 +19307,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetMatrix_m6F00FE2458C
 		V_0 = L_6;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_7 = L_5.___Item3;
 		V_1 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
 		V_2 = 0;
 		goto IL_0073;
 	}
 
 IL_0028:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
 		V_3 = 0;
 		goto IL_005c;
 	}
 
 IL_002c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:129>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:129>
 		int32_t L_8 = V_3;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_9 = ___0_matrix;
 		NullCheck(L_9);
@@ -19330,7 +19330,7 @@ IL_002c:
 		int32_t L_12 = L_11->___x;
 		int32_t L_13 = V_2;
 		V_4 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_8, L_12)), L_13));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:130>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:130>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_14 = V_0;
 		int32_t L_15 = V_4;
 		NullCheck(L_14);
@@ -19342,14 +19342,14 @@ IL_002c:
 		int32_t L_19 = L_18;
 		float L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
 		((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_15)))->___y = L_20;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
 		int32_t L_21 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_005c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:127>
 		int32_t L_22 = V_3;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_23 = ___0_matrix;
 		NullCheck(L_23);
@@ -19362,14 +19362,14 @@ IL_005c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
 		int32_t L_27 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0073:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:126>
 		int32_t L_28 = V_2;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_29 = ___0_matrix;
 		NullCheck(L_29);
@@ -19382,7 +19382,7 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:141>
 		bool L_33 = ___1_faceted;
 		if (!L_33)
 		{
@@ -19390,13 +19390,13 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:142>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:142>
 		MatrixHeightGizmo_SplitFaceted_mF7EAEB8ED9BFE876716B451010D01FB3BB9C70A9(__this, (&V_0), (&V_1), NULL);
 	}
 
 IL_0093:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_34 = __this->___mesh;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_35;
@@ -19407,12 +19407,12 @@ IL_0093:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_36 = (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)il2cpp_codegen_object_new(Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var);
 		Mesh__ctor_m5A9AECEDDAFFD84811ED8928012BDE97A9CEBD00(L_36, NULL);
 		__this->___mesh = L_36;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mesh), (void*)L_36);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:145>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_37 = __this->___mesh;
 		NullCheck(L_37);
 		Mesh_MarkDynamic_m718089940F240AFE625D6DC9DA4E6F20229CC322(L_37, NULL);
@@ -19420,21 +19420,21 @@ IL_0093:
 
 IL_00b7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:147>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_38 = __this->___mesh;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_39 = V_0;
 		NullCheck(L_38);
 		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_38, L_39, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:149>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:149>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_40 = __this->___mesh;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_41 = V_1;
 		NullCheck(L_40);
 		Mesh_set_triangles_m124405320579A8D92711BB5A124644963A26F60B(L_40, L_41, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:150>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:150>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_42 = __this->___mesh;
 		NullCheck(L_42);
 		Mesh_RecalculateNormals_m3AA2788914611444E030CA310E03E3CFE683902B(L_42, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:153>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:153>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_43 = __this->___material;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_44;
@@ -19445,14 +19445,14 @@ IL_00b7:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:155>
 		Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* L_45;
 		L_45 = Shader_Find_m183AA54F78320212DDEC811592F98456898A41C5(_stringLiteral2620038B8A71EF21A205CC921576171A3CA9B0F4, NULL);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_46 = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)il2cpp_codegen_object_new(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_il2cpp_TypeInfo_var);
 		Material__ctor_m7FDF47105D66D19591BE505A0C42B0F90D88C9BF(L_46, L_45, NULL);
 		__this->___material = L_46;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___material), (void*)L_46);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:156>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:156>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_47 = __this->___material;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_48;
 		L_48 = Color_get_gray_m6D01087E0F20F34718EBA5B213853B4BB49F1DEF(NULL);
@@ -19462,7 +19462,7 @@ IL_00b7:
 
 IL_0112:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:158>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:158>
 		return;
 	}
 }
@@ -19470,11 +19470,11 @@ IL_0112:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetMatrixWorld_mB120A26043667803419A3A1C979CC7A8F56AE718 (MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* __this, MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* ___0_matrix, bool ___1_faceted, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:163>
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_0 = ___0_matrix;
 		bool L_1 = ___1_faceted;
 		MatrixHeightGizmo_SetMatrix_m6F00FE2458CEFF01437B08505D2CA093C8358C9D(__this, L_0, L_1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:164>
 		MatrixWorld_tB65094AAAC727E30F22406E38B1102A7D1AB8222* L_2 = ___0_matrix;
 		NullCheck(L_2);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = L_2->___worldPos;
@@ -19482,7 +19482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetMatrixWorld_mB120A2
 		NullCheck(L_4);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = L_4->___worldSize;
 		MatrixHeightGizmo_SetOffsetSize_mC0A528DD9958DD54A23C699F94E392503C99507D(__this, L_3, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:165>
 		return;
 	}
 }
@@ -19507,43 +19507,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_3_t17E50CD2CF65261E351C3CDCDC48019
 	float V_6 = 0.0f;
 	float V_7 = 0.0f;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:171>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:171>
 		int32_t L_0 = ___0_resolution;
 		V_0 = ((float)((1.0f)/((float)L_0)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:173>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:173>
 		int32_t L_1 = ___0_resolution;
 		int32_t L_2 = ___0_resolution;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_3 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_1, 1)), ((int32_t)il2cpp_codegen_add(L_2, 1)))));
 		V_1 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:174>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:174>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_4 = V_1;
 		NullCheck(L_4);
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_5 = (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)SZArrayNew(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length)));
 		V_2 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:175>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:175>
 		int32_t L_6 = ___0_resolution;
 		int32_t L_7 = ___0_resolution;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(L_6, L_7)), 2)), 3)));
 		V_3 = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:177>
 		V_4 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:178>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:178>
 		V_5 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
 		V_6 = (0.0f);
 		goto IL_00e5;
 	}
 
 IL_003e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
 		V_7 = (0.0f);
 		goto IL_00d3;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:182>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_9 = V_1;
 		int32_t L_10 = V_4;
 		float L_11 = V_7;
@@ -19553,7 +19553,7 @@ IL_004a:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_13), L_11, (0.0f), L_12, NULL);
 		NullCheck(L_9);
 		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_13);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:183>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:183>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_14 = V_2;
 		int32_t L_15 = V_4;
 		float L_16 = V_7;
@@ -19563,7 +19563,7 @@ IL_004a:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_18), L_16, L_17, NULL);
 		NullCheck(L_14);
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(L_15), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_18);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:185>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:185>
 		float L_19 = V_6;
 		if ((!(((float)L_19) > ((float)(9.99999975E-06f)))))
 		{
@@ -19578,56 +19578,56 @@ IL_004a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_21 = V_3;
 		int32_t L_22 = V_5;
 		int32_t L_23 = V_4;
 		int32_t L_24 = ___0_resolution;
 		NullCheck(L_21);
 		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (int32_t)((int32_t)il2cpp_codegen_subtract(L_23, ((int32_t)il2cpp_codegen_add(L_24, 1)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_25 = V_3;
 		int32_t L_26 = V_5;
 		int32_t L_27 = V_4;
 		int32_t L_28 = ___0_resolution;
 		NullCheck(L_25);
 		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_26, 1))), (int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_27, L_28)), 2)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:187>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_29 = V_3;
 		int32_t L_30 = V_5;
 		int32_t L_31 = V_4;
 		NullCheck(L_29);
 		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_30, 2))), (int32_t)((int32_t)il2cpp_codegen_subtract(L_31, 1)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_32 = V_3;
 		int32_t L_33 = V_5;
 		int32_t L_34 = V_4;
 		NullCheck(L_32);
 		(L_32)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_33, 3))), (int32_t)((int32_t)il2cpp_codegen_subtract(L_34, 1)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_35 = V_3;
 		int32_t L_36 = V_5;
 		int32_t L_37 = V_4;
 		NullCheck(L_35);
 		(L_35)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_36, 4))), (int32_t)L_37);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:188>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_38 = V_3;
 		int32_t L_39 = V_5;
 		int32_t L_40 = V_4;
 		int32_t L_41 = ___0_resolution;
 		NullCheck(L_38);
 		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_39, 5))), (int32_t)((int32_t)il2cpp_codegen_subtract(L_40, ((int32_t)il2cpp_codegen_add(L_41, 1)))));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:189>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:189>
 		int32_t L_42 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_42, 6));
 	}
 
 IL_00c7:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:192>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:192>
 		int32_t L_43 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_43, 1));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
 		float L_44 = V_7;
 		float L_45 = V_0;
 		V_7 = ((float)il2cpp_codegen_add(L_44, L_45));
@@ -19635,7 +19635,7 @@ IL_00c7:
 
 IL_00d3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:180>
 		float L_46 = V_7;
 		if ((((float)L_46) < ((float)(1.00001001f))))
 		{
@@ -19643,7 +19643,7 @@ IL_00d3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
 		float L_47 = V_6;
 		float L_48 = V_0;
 		V_6 = ((float)il2cpp_codegen_add(L_47, L_48));
@@ -19651,7 +19651,7 @@ IL_00d3:
 
 IL_00e5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:179>
 		float L_49 = V_6;
 		if ((((float)L_49) < ((float)(1.00001001f))))
 		{
@@ -19659,7 +19659,7 @@ IL_00e5:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:195>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_50 = V_1;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_51 = V_2;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_52 = V_3;
@@ -19680,14 +19680,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_OffsetScale_mF0A60E978
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
 		V_0 = 0;
 		goto IL_0022;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:202>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_0 = ___0_verts;
 		int32_t L_1 = V_0;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2 = ___0_verts;
@@ -19704,14 +19704,14 @@ IL_0004:
 		L_9 = Vector2D_op_Addition_m35EEB563D8FFB236AC8EF3F6F5E536074E9F7FDA(L_7, L_8, NULL);
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_9);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:201>
 		int32_t L_11 = V_0;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_12 = ___0_verts;
 		NullCheck(L_12);
@@ -19721,7 +19721,7 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:203>
 		return;
 	}
 }
@@ -19738,22 +19738,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SplitFaceted_mF7EAEB8E
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:209>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_0 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_0);
 		NullCheck(L_1);
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)(((int32_t)(((RuntimeArray*)L_1)->max_length))/6)), 4)));
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:211>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:211>
 		V_1 = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
 		V_2 = 0;
 		goto IL_00a3;
 	}
 
 IL_0017:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:214>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:214>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_3 = V_0;
 		int32_t L_4 = V_1;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C** L_5 = ___0_verts;
@@ -19769,7 +19769,7 @@ IL_0017:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
 		NullCheck(L_3);
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_13);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:215>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:215>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_14 = V_0;
 		int32_t L_15 = V_1;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C** L_16 = ___0_verts;
@@ -19785,7 +19785,7 @@ IL_0017:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
 		NullCheck(L_14);
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_15, 1))), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_24);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:216>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:216>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_25 = V_0;
 		int32_t L_26 = V_1;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C** L_27 = ___0_verts;
@@ -19801,7 +19801,7 @@ IL_0017:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = (L_28)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
 		NullCheck(L_25);
 		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_26, 2))), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_35);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:217>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_36 = V_0;
 		int32_t L_37 = V_1;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C** L_38 = ___0_verts;
@@ -19817,59 +19817,59 @@ IL_0017:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = (L_39)->GetAt(static_cast<il2cpp_array_size_t>(L_45));
 		NullCheck(L_36);
 		(L_36)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_37, 3))), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_46);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_47 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_48 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_47);
 		int32_t L_49 = V_2;
 		int32_t L_50 = V_1;
 		NullCheck(L_48);
 		(L_48)->SetAt(static_cast<il2cpp_array_size_t>(L_49), (int32_t)L_50);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_51 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_52 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_51);
 		int32_t L_53 = V_2;
 		int32_t L_54 = V_1;
 		NullCheck(L_52);
 		(L_52)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_53, 1))), (int32_t)((int32_t)il2cpp_codegen_add(L_54, 1)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:219>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_55 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_56 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_55);
 		int32_t L_57 = V_2;
 		int32_t L_58 = V_1;
 		NullCheck(L_56);
 		(L_56)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_57, 2))), (int32_t)((int32_t)il2cpp_codegen_add(L_58, 2)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_59 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_60 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_59);
 		int32_t L_61 = V_2;
 		int32_t L_62 = V_1;
 		NullCheck(L_60);
 		(L_60)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_61, 3))), (int32_t)((int32_t)il2cpp_codegen_add(L_62, 2)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_63 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_64 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_63);
 		int32_t L_65 = V_2;
 		int32_t L_66 = V_1;
 		NullCheck(L_64);
 		(L_64)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_65, 4))), (int32_t)((int32_t)il2cpp_codegen_add(L_66, 3)));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:220>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_67 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_68 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_67);
 		int32_t L_69 = V_2;
 		int32_t L_70 = V_1;
 		NullCheck(L_68);
 		(L_68)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_69, 5))), (int32_t)L_70);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:222>
 		int32_t L_71 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_71, 4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
 		int32_t L_72 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_72, 6));
 	}
 
 IL_00a3:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:212>
 		int32_t L_73 = V_2;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_74 = ___1_tris;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_75 = *((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C**)L_74);
@@ -19880,12 +19880,12 @@ IL_00a3:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:225>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:225>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C** L_76 = ___0_verts;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_77 = V_0;
 		*((RuntimeObject**)L_76) = (RuntimeObject*)L_77;
 		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_76, (void*)(RuntimeObject*)L_77);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:226>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:226>
 		return;
 	}
 }
@@ -19893,7 +19893,7 @@ IL_00a3:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetOffsetSize_mC0A528DD9958DD54A23C699F94E392503C99507D (MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldOffset, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_worldSize, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:232>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:232>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_worldOffset;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
 		L_1 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
@@ -19901,7 +19901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_SetOffsetSize_mC0A528D
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_3;
 		L_3 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_0, L_1, L_2, NULL);
 		__this->___tfm = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:233>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:233>
 		return;
 	}
 }
@@ -19917,7 +19917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_Draw_mC2476D5F20F00629
 	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* G_B2_0 = NULL;
 	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* G_B1_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:240>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:240>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_0 = ___0_material;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_1 = L_0;
 		if (L_1)
@@ -19934,16 +19934,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_Draw_mC2476D5F20F00629
 
 IL_000b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:241>
 		NullCheck(G_B2_0);
 		bool L_3;
 		L_3 = Material_SetPass_mBB03542DFF4FAEADFCED332009F9D61B6DED75FE(G_B2_0, 0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:242>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:242>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4 = __this->___mesh;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_5 = __this->___tfm;
 		il2cpp_codegen_runtime_class_init_inline(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
 		Graphics_DrawMeshNow_m421C1C4546C4EB772D727AAC58DEC9CCCBF81897(L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:243>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:243>
 		return;
 	}
 }
@@ -19957,24 +19957,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixHeightGizmo_DrawNow_m0D1044BD8ED0D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:248>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_0 = (MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06*)il2cpp_codegen_object_new(MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06_il2cpp_TypeInfo_var);
 		MatrixHeightGizmo__ctor_mAE5E5B0CDA9E78B3B6D81C49D1E179690D32F497(L_0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:249>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:249>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_1 = L_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___0_matrix;
 		NullCheck(L_1);
 		MatrixHeightGizmo_SetMatrix_m6F00FE2458CEFF01437B08505D2CA093C8358C9D(L_1, L_2, (bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:250>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_3 = L_1;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___1_worldOffset;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ___2_worldSize;
 		NullCheck(L_3);
 		MatrixHeightGizmo_SetOffsetSize_mC0A528DD9958DD54A23C699F94E392503C99507D(L_3, L_4, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:251>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:251>
 		NullCheck(L_3);
 		MatrixHeightGizmo_Draw_mC2476D5F20F006297D4D9E86CF44AFCA4BBFBC67(L_3, (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixGizmo.cs:252>
 		return;
 	}
 }
@@ -20013,7 +20013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MatrixWorld_tB65094AAAC727E30F22406E38B1102A7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:16>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = __this->___matrix;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_1 = __this->___worldPosition;
 		il2cpp_codegen_runtime_class_init_inline(Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671_il2cpp_TypeInfo_var);
@@ -20044,7 +20044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshPreview_m8AC79C0676B
 	}
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:44>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = __this->___matrix;
 		if (!L_0)
 		{
@@ -20052,10 +20052,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshPreview_m8AC79C0676B
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:46>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = __this->___matrix;
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:48>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = V_0;
 		NullCheck(L_2);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_3 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_2->___rect);
@@ -20070,7 +20070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshPreview_m8AC79C0676B
 		Texture2D__ctor_m3BA82E87442B7F69E118477069AE11101B9DF796(L_10, L_5, L_9, NULL);
 		__this->___preview = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___preview), (void*)L_10);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:49>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_11 = V_0;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_12 = __this->___preview;
 		NullCheck(L_11);
@@ -20080,7 +20080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshPreview_m8AC79C0676B
 
 IL_0048:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:51>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:51>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13;
 		L_13 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
 		il2cpp_codegen_runtime_class_init_inline(TextureExtensions_tE2ACEEEFB86ED1D6C39D9DA6DBF7569DC4D01019_il2cpp_TypeInfo_var);
@@ -20088,7 +20088,7 @@ IL_0048:
 		L_14 = TextureExtensions_ColorTexture_mBDFF389199E02D23D318FABA85ED9C96F53607B6(2, 2, L_13, (bool)0, NULL);
 		__this->___preview = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___preview), (void*)L_14);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:52>
 		return;
 	}
 }
@@ -20104,7 +20104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshGizmos_mE81C2E477C50
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:57>
 		int32_t L_0 = __this->___displayGizmo;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -20130,7 +20130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_RefreshGizmos_mE81C2E477C50
 
 IL_001c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:60>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_2 = __this->___textureGizmo;
 		if (L_2)
 		{
@@ -20138,7 +20138,7 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:60>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_3 = (MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F*)il2cpp_codegen_object_new(MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F_il2cpp_TypeInfo_var);
 		MatrixTextureGizmo__ctor_m03CD1DBE9CE15365A5CA286AF3767A642180D1EA(L_3, NULL);
 		__this->___textureGizmo = L_3;
@@ -20147,20 +20147,20 @@ IL_001c:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:61>
 		MatrixTextureGizmo_tBC9C866B3DAD6CAA5E33D79FC887A738E5F11C3F* L_4 = __this->___textureGizmo;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_5 = __this->___matrix;
 		bool L_6 = __this->___centerCell;
 		int32_t L_7 = __this->___filterMode;
 		NullCheck(L_4);
 		MatrixTextureGizmo_SetMatrix_mF3A77BFC6941E97EA8F3B157A625D465DE3553FE(L_4, L_5, L_6, L_7, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:62>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:62>
 		return;
 	}
 
 IL_004d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:65>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_8 = __this->___heightGizmo;
 		if (L_8)
 		{
@@ -20168,7 +20168,7 @@ IL_004d:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:65>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_9 = (MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06*)il2cpp_codegen_object_new(MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06_il2cpp_TypeInfo_var);
 		MatrixHeightGizmo__ctor_mAE5E5B0CDA9E78B3B6D81C49D1E179690D32F497(L_9, NULL);
 		__this->___heightGizmo = L_9;
@@ -20177,18 +20177,18 @@ IL_004d:
 
 IL_0060:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:66>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:66>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_10 = __this->___heightGizmo;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_11 = __this->___matrix;
 		NullCheck(L_10);
 		MatrixHeightGizmo_SetMatrix_m6F00FE2458CEFF01437B08505D2CA093C8358C9D(L_10, L_11, (bool)0, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:67>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:67>
 		return;
 	}
 
 IL_0073:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:70>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_12 = __this->___heightGizmo;
 		if (L_12)
 		{
@@ -20196,7 +20196,7 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:70>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_13 = (MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06*)il2cpp_codegen_object_new(MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06_il2cpp_TypeInfo_var);
 		MatrixHeightGizmo__ctor_mAE5E5B0CDA9E78B3B6D81C49D1E179690D32F497(L_13, NULL);
 		__this->___heightGizmo = L_13;
@@ -20205,12 +20205,12 @@ IL_0073:
 
 IL_0086:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:71>
 		MatrixHeightGizmo_t83304DA3A48BE382527F24CE2D47BE8AFBB86C06* L_14 = __this->___heightGizmo;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = __this->___matrix;
 		NullCheck(L_14);
 		MatrixHeightGizmo_SetMatrix_m6F00FE2458CEFF01437B08505D2CA093C8358C9D(L_14, L_15, (bool)1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:74>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:74>
 		return;
 	}
 }
@@ -20226,7 +20226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_Reload_mDFC27FDB5A41DD6576A
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:79>
 		int32_t L_0 = __this->___source;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -20252,7 +20252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject_Reload_mDFC27FDB5A41DD6576A
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:82>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:82>
 		String_t* L_2 = __this->___rawPath;
 		if (!L_2)
 		{
@@ -20260,17 +20260,17 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:83>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:83>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6** L_3 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6**)(&__this->___matrix);
 		String_t* L_4 = __this->___rawPath;
 		MatrixAsset_ImportRaw_mE3DCF6FD7FF6DF040E9453441440364561555B11(L_3, L_4, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:84>
 		goto IL_00f5;
 	}
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:87>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_5 = __this->___textureSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -20281,18 +20281,18 @@ IL_003f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:88>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:88>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6** L_7 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6**)(&__this->___matrix);
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_8 = __this->___textureSource;
 		int32_t L_9 = __this->___channelSource;
 		MatrixAsset_ImportTexture_m46DC486038A18AF2895F31C178D11139E7E43AA6(L_7, L_8, L_9, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:89>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:89>
 		goto IL_00f5;
 	}
 
 IL_006c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:92>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = __this->___matrix;
 		if (!L_10)
 		{
@@ -20326,7 +20326,7 @@ IL_006c:
 
 IL_00ae:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:93>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:93>
 		int32_t L_21 = __this->___newRes;
 		int32_t L_22 = __this->___newRes;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_23;
@@ -20341,7 +20341,7 @@ IL_00ae:
 
 IL_00cf:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:94>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_25 = __this->___matrix;
 		NullCheck(L_25);
 		Matrix_Fill_m8D2E4785A3838247EFD5BAB6923D0F026BE5F85E(L_25, (0.0f), NULL);
@@ -20349,7 +20349,7 @@ IL_00cf:
 
 IL_00df:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:95>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:95>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_26 = __this->___matrix;
 		NullCheck(L_26);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_27 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_26->___rect);
@@ -20359,11 +20359,11 @@ IL_00df:
 
 IL_00f5:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:99>
 		MatrixObject_RefreshPreview_m8AC79C0676BDB263AC598BF5E5B5AE9F33142221(__this, ((int32_t)128), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:100>
 		MatrixObject_RefreshGizmos_mE81C2E477C50C4FDD00D9EEAB3CFBAACED4BECFE(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:101>
 		return;
 	}
 }
@@ -20377,7 +20377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject__ctor_mC38693B1921BEFA5FAEC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:15>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		CoordRect__ctor_mDE0D401D93E2198B90EE9CBA186CD88DB23BA6F9((&L_0), 0, 0, 1, 1, NULL);
@@ -20385,16 +20385,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixObject__ctor_mC38693B1921BEFA5FAEC
 		Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_1, L_0, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 		__this->___matrix = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___matrix), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:19>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2D__ctor_m6937EC47C43CBE58FA74667D5F4660C53517E150((&L_2), (1000.0f), (1000.0f), NULL);
 		__this->___worldSize = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:20>
 		__this->___worldHeight = (250.0f);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:30>
 		__this->___newRes = ((int32_t)128);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixObject.cs:36>
 		__this->___centerCell = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -20462,15 +20462,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_mAE4D963C9C7DBE88B1B2F8AD52
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
 		__this->___arr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
 		__this->___length = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:20>
 		return;
 	}
 }
@@ -20478,17 +20478,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_mAE4D963C9C7DBE88B1B2F8AD52
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_mD6416197DAF27F70EFED1313163CF2994AA2ABF7 (Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_arr, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_arr;
 		__this->___arr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = ___0_arr;
 		NullCheck(L_1);
 		__this->___length = ((int32_t)(((RuntimeArray*)L_1)->max_length));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:21>
 		return;
 	}
 }
@@ -20502,17 +20502,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m69B9E627F0FAA33CBD77F337B4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
 		int32_t L_0 = ___0_length;
 		__this->___length = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
 		int32_t L_1 = ___0_length;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		__this->___arr = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_2);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:22>
 		return;
 	}
 }
@@ -20520,16 +20520,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m69B9E627F0FAA33CBD77F337B4
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m2ECF2709C3E2502CDC424D630CCA6621DE5B6495 (Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_arr, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_arr;
 		__this->___arr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
 		int32_t L_1 = ___1_length;
 		__this->___length = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:23>
 		return;
 	}
 }
@@ -20543,9 +20543,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m03A692F3714F153EEC1CED5FD9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_0 = ___0_stripe;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -20553,7 +20553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m03A692F3714F153EEC1CED5FD9
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length)));
 		__this->___arr = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___arr), (void*)L_2);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_3 = ___0_stripe;
 		NullCheck(L_3);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = L_3->___arr;
@@ -20563,12 +20563,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe__ctor_m03A692F3714F153EEC1CED5FD9
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = L_6->___arr;
 		NullCheck(L_7);
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_4, (RuntimeArray*)L_5, ((int32_t)(((RuntimeArray*)L_7)->max_length)), NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_8 = ___0_stripe;
 		NullCheck(L_8);
 		int32_t L_9 = L_8->___length;
 		__this->___length = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:24>
 		return;
 	}
 }
@@ -20582,14 +20582,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Expand_mAE244705EE28BFC0FFB0DAEB0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
 		int32_t L_0 = ___0_newCount;
 		__this->___length = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_1 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C**)(&__this->___arr);
 		int32_t L_2 = __this->___length;
 		Array_Resize_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m879C2A54DAFE78F46D1185B50ED527EE182BFB04(L_1, L_2, Array_Resize_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m879C2A54DAFE78F46D1185B50ED527EE182BFB04_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:26>
 		return;
 	}
 }
@@ -20598,27 +20598,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Fill_m424B5CCAA0E8D0CAA15DF505412
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
 		V_0 = 0;
 		goto IL_0011;
 	}
 
 IL_0004:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___arr;
 		int32_t L_1 = V_0;
 		float L_2 = ___0_val;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (float)L_2);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
 		int32_t L_3 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0011:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
 		int32_t L_4 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = __this->___arr;
 		NullCheck(L_5);
@@ -20628,7 +20628,7 @@ IL_0011:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:27>
 		return;
 	}
 }
@@ -20636,7 +20636,7 @@ IL_0011:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Copy_mCB51B7670758297DEB11175F9B5D5B2441FDD0F0 (Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* ___0_src, Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* ___1_dst, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_0 = ___0_src;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
@@ -20647,14 +20647,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Copy_mCB51B7670758297DEB11175F9B5
 		NullCheck(L_4);
 		int32_t L_5 = L_4->___length;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_1, (RuntimeArray*)L_3, L_5, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_6 = ___1_dst;
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_7 = ___0_src;
 		NullCheck(L_7);
 		int32_t L_8 = L_7->___length;
 		NullCheck(L_6);
 		L_6->___length = L_8;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:29>
 		return;
 	}
 }
@@ -20663,12 +20663,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Swap_m33E3586783B21D75E1A0B8E65FA
 {
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_0 = ___0_s1;
 		NullCheck(L_0);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0->___arr;
 		V_0 = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_2 = ___0_s1;
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_3 = ___1_s2;
 		NullCheck(L_3);
@@ -20676,13 +20676,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Swap_m33E3586783B21D75E1A0B8E65FA
 		NullCheck(L_2);
 		L_2->___arr = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___arr), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
 		Stripe_t0B2BF314F7A2356DC64EE6E2F624FA697EC40261* L_5 = ___1_s2;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = V_0;
 		NullCheck(L_5);
 		L_5->___arr = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&L_5->___arr), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixOps.cs:30>
 		return;
 	}
 }
@@ -20698,7 +20698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stripe_Swap_m33E3586783B21D75E1A0B8E65FA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 MatrixSet_get_WorldMax_mF1A5A3F6FFFDDB6C297134A70BA17EB892985AE8 (MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:15>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___worldPos;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = __this->___worldSize;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
@@ -20710,7 +20710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 MatrixSet_get_PixelSize_mBDC5D7CA6BF7AC9D1B21A13DC68DF3C447AF4687 (MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:16>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___worldSize);
 		float L_1 = L_0->___x;
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
@@ -20738,23 +20738,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m678B29494DE461F7A06E4A6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = (DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B*)il2cpp_codegen_object_new(DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B_il2cpp_TypeInfo_var);
 		DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700(L_0, DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700_RuntimeMethod_var);
 		__this->___prototypesMatrices = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prototypesMatrices), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:24>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = ___0_rect;
 		__this->___rect = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:25>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_worldPos;
 		__this->___worldPos = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:26>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___2_worldSize;
 		__this->___worldSize = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:27>
 		return;
 	}
 }
@@ -20769,17 +20769,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m9A658A315A113D80ED1290A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = (DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B*)il2cpp_codegen_object_new(DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B_il2cpp_TypeInfo_var);
 		DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700(L_0, DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700_RuntimeMethod_var);
 		__this->___prototypesMatrices = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prototypesMatrices), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:31>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = ___0_rect;
 		__this->___rect = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:32>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:32>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_2 = ___1_worldPos;
 		float L_3 = L_2.___x;
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_4 = ___1_worldPos;
@@ -20788,7 +20788,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m9A658A315A113D80ED1290A
 		memset((&L_6), 0, sizeof(L_6));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_6), L_3, (0.0f), L_5, NULL);
 		__this->___worldPos = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:33>
 		Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_7 = ___2_worldSize;
 		float L_8 = L_7.___x;
 		float L_9 = ___3_height;
@@ -20798,7 +20798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m9A658A315A113D80ED1290A
 		memset((&L_12), 0, sizeof(L_12));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), L_8, L_9, L_11, NULL);
 		__this->___worldSize = L_12;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:34>
 		return;
 	}
 }
@@ -20824,29 +20824,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m0E241DD2DE302097F93AAC8
 	KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = (DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B*)il2cpp_codegen_object_new(DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B_il2cpp_TypeInfo_var);
 		DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700(L_0, DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700_RuntimeMethod_var);
 		__this->___prototypesMatrices = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prototypesMatrices), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:36>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:38>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_1 = ___0_src;
 		NullCheck(L_1);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_2 = L_1->___rect;
 		__this->___rect = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:39>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_3 = ___0_src;
 		NullCheck(L_3);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = L_3->___worldPos;
 		__this->___worldPos = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:40>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_5 = ___0_src;
 		NullCheck(L_5);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = L_5->___worldSize;
 		__this->___worldSize = L_6;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_7 = ___0_src;
 		NullCheck(L_7);
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_8 = L_7->___prototypesMatrices;
@@ -20888,13 +20888,13 @@ IL_007c:
 
 IL_0043_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
 				RuntimeObject* L_12 = V_0;
 				NullCheck(L_12);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_13;
 				L_13 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_12);
 				V_1 = L_13;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:43>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:43>
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_14 = __this->___prototypesMatrices;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_15;
 				L_15 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
@@ -20908,7 +20908,7 @@ IL_0043_1:
 
 IL_0069_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:42>
 				RuntimeObject* L_18 = V_0;
 				NullCheck(L_18);
 				bool L_19;
@@ -20930,7 +20930,7 @@ IL_0069_1:
 
 IL_007d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:44>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:44>
 		return;
 	}
 }
@@ -20954,23 +20954,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet__ctor_m7D1F533AFEBFEBA595DE11D
 	Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:18>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = (DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B*)il2cpp_codegen_object_new(DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B_il2cpp_TypeInfo_var);
 		DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700(L_0, DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700_RuntimeMethod_var);
 		__this->___prototypesMatrices = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prototypesMatrices), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:46>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:48>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = ___0_rect;
 		__this->___rect = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:49>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_worldPos;
 		__this->___worldPos = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:50>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___2_worldSize;
 		__this->___worldSize = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
 		RuntimeObject* L_4 = ___3_prototypes;
 		NullCheck(L_4);
 		RuntimeObject* L_5;
@@ -21010,13 +21010,13 @@ IL_005d:
 
 IL_0030_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
 				RuntimeObject* L_8 = V_0;
 				NullCheck(L_8);
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_9;
 				L_9 = InterfaceFuncInvoker0< Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 >::Invoke(0, IEnumerator_1_t3828BE99E9EFF971FAFFDD090E6A2F29DF1D902D_il2cpp_TypeInfo_var, L_8);
 				V_1 = L_9;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:53>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:53>
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_10 = __this->___prototypesMatrices;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_11 = V_1;
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_12 = ___0_rect;
@@ -21028,7 +21028,7 @@ IL_0030_1:
 
 IL_004a_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:52>
 				RuntimeObject* L_14 = V_0;
 				NullCheck(L_14);
 				bool L_15;
@@ -21050,7 +21050,7 @@ IL_004a_1:
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:54>
 		return;
 	}
 }
@@ -21065,7 +21065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA7
 	}
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:60>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_prototype;
 		NullCheck(L_0);
@@ -21077,14 +21077,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA7
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:61>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_3 = V_0;
 		return L_3;
 	}
 
 IL_0012:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:63>
 		return (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)NULL;
 	}
 }
@@ -21100,7 +21100,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_set_Item_m050268694000D1427F1F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:67>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:67>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_0 = ___1_value;
 		NullCheck(L_0);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_1 = L_0->___rect;
@@ -21113,7 +21113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_set_Item_m050268694000D1427F1F
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:68>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:68>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA409A688DA5ACF2BFC1ED369FCEDF7FC331EDDBF)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MatrixSet_set_Item_m050268694000D1427F1F95D40F9457191126730C_RuntimeMethod_var)));
@@ -21121,7 +21121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_set_Item_m050268694000D1427F1F
 
 IL_001e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:70>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_5 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_6 = ___0_prototype;
 		NullCheck(L_5);
@@ -21133,7 +21133,7 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:71>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_8 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_9 = ___0_prototype;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = ___1_value;
@@ -21144,13 +21144,13 @@ IL_001e:
 
 IL_003a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:73>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:73>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_11 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_12 = ___0_prototype;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_13 = ___1_value;
 		NullCheck(L_11);
 		DictionaryOrdered_2_Add_mAC10189A85D2EEF8BF2FC9846B45142425A46A4B(L_11, L_12, L_13, DictionaryOrdered_2_Add_mAC10189A85D2EEF8BF2FC9846B45142425A46A4B_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:74>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:74>
 		return;
 	}
 }
@@ -21164,7 +21164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:79>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -21183,7 +21183,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_set_Item_m107266C78CC620F2772C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:80>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:80>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		int32_t L_1 = ___0_num;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___1_value;
@@ -21202,7 +21202,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:84>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -21221,7 +21221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_SetMatrixByNum_m60B9189A78DBD1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:85>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		int32_t L_1 = ___0_num;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_2 = ___1_value;
@@ -21240,7 +21240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC234
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:87>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -21259,7 +21259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MatrixSet_get_Count_m60830CF82B184E18
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:89>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:89>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -21277,7 +21277,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MatrixSet_get_Prototypes_m2669
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:92>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		NullCheck(L_0);
 		KeyCollection_tD2C554A02FA8C0AFCFCF9603B26532BAA1703068* L_1;
@@ -21295,7 +21295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MatrixSet_get_Matrices_m79AB49
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:93>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:93>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		NullCheck(L_0);
 		ValueCollection_t4337968F59C840DAFAD804ECEB6FBB33E3B765FC* L_1;
@@ -21313,7 +21313,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MatrixSet_TryGetValue_m2E81D91D1C1BE0BFC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:101>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_prototype;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6** L_2 = ___1_matrix;
@@ -21343,7 +21343,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MatrixSet_TryGetValue_m7567EDA5BAA087DDF
 	memset((&V_1), 0, sizeof(V_1));
 	bool V_2 = false;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = __this->___prototypesMatrices;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -21383,13 +21383,13 @@ IL_0049:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_5;
 				L_5 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:105>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:105>
 				Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12* L_6 = ___0_predicate;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7;
 				L_7 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
@@ -21404,20 +21404,20 @@ IL_000e_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:107>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:107>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6** L_11 = ___1_matrix;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_12;
 				L_12 = KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_inline((&V_1), KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_RuntimeMethod_var);
 				*((RuntimeObject**)L_11) = (RuntimeObject*)L_12;
 				Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_11, (void*)(RuntimeObject*)L_12);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:108>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:108>
 				V_2 = (bool)1;
 				goto IL_004f;
 			}
 
 IL_0036_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:104>
 				RuntimeObject* L_13 = V_0;
 				NullCheck(L_13);
 				bool L_14;
@@ -21439,17 +21439,17 @@ IL_0036_1:
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:111>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6** L_15 = ___1_matrix;
 		*((RuntimeObject**)L_15) = (RuntimeObject*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_15, (void*)(RuntimeObject*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:112>
 		return (bool)0;
 	}
 
 IL_004f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:113>
 		bool L_16 = V_2;
 		return L_16;
 	}
@@ -21470,11 +21470,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_SetOffset_m674AB77CF994FCE4214
 	Enumerator_tA949B4A9F292EC2D3404A39371AC9F1D5E6DBE4A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:117>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:117>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_0 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&__this->___rect);
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_1 = ___0_newOffset;
 		L_0->___offset = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_2 = __this->___prototypesMatrices;
 		NullCheck(L_2);
 		ValueCollection_t4337968F59C840DAFAD804ECEB6FBB33E3B765FC* L_3;
@@ -21502,10 +21502,10 @@ FINALLY_003c:
 
 IL_001f_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_5;
 				L_5 = Enumerator_get_Current_mD34F8C265500FA47E93810B24A47620B39426427_inline((&V_0), Enumerator_get_Current_mD34F8C265500FA47E93810B24A47620B39426427_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:119>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:119>
 				NullCheck(L_5);
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_6 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_5->___rect);
 				Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_7 = ___0_newOffset;
@@ -21514,7 +21514,7 @@ IL_001f_1:
 
 IL_0031_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:118>
 				bool L_8;
 				L_8 = Enumerator_MoveNext_mAA5BFD53F08A94ADCA7CD4E7A1354749DD5462D3((&V_0), Enumerator_MoveNext_mAA5BFD53F08A94ADCA7CD4E7A1354749DD5462D3_RuntimeMethod_var);
 				if (L_8)
@@ -21534,7 +21534,7 @@ IL_0031_1:
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:120>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:120>
 		return;
 	}
 }
@@ -21558,7 +21558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_Append_m5E80D2ED6FE7138BD63A03
 	Enumerator_tA949B4A9F292EC2D3404A39371AC9F1D5E6DBE4A V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:126>
 		bool L_0 = ___2_normalized;
 		if (!L_0)
 		{
@@ -21566,7 +21566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_Append_m5E80D2ED6FE7138BD63A03
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_1 = __this->___prototypesMatrices;
 		NullCheck(L_1);
 		ValueCollection_t4337968F59C840DAFAD804ECEB6FBB33E3B765FC* L_2;
@@ -21594,10 +21594,10 @@ FINALLY_002e:
 
 IL_0016_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_4;
 				L_4 = Enumerator_get_Current_mD34F8C265500FA47E93810B24A47620B39426427_inline((&V_1), Enumerator_get_Current_mD34F8C265500FA47E93810B24A47620B39426427_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:129>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:129>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_5 = ___0_matrix;
 				NullCheck(L_4);
 				Matrix_MultiplyInv_m838B655D647412B5F5B08C01B0ED42D229D9254A(L_4, L_5, NULL);
@@ -21605,7 +21605,7 @@ IL_0016_1:
 
 IL_0023_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:128>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_mAA5BFD53F08A94ADCA7CD4E7A1354749DD5462D3((&V_1), Enumerator_MoveNext_mAA5BFD53F08A94ADCA7CD4E7A1354749DD5462D3_RuntimeMethod_var);
 				if (L_6)
@@ -21625,7 +21625,7 @@ IL_0023_1:
 
 IL_003c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:132>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_7 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_8 = ___1_prototype;
 		NullCheck(L_7);
@@ -21637,7 +21637,7 @@ IL_003c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:133>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = V_0;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_11 = ___0_matrix;
 		NullCheck(L_10);
@@ -21647,18 +21647,18 @@ IL_003c:
 
 IL_0059:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:136>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:136>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_12 = ___0_matrix;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_13 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 		Matrix__ctor_m585A085B1391B941058389AC4F7671938621EE08(L_13, L_12, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 		V_0 = L_13;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:137>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:137>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_14 = __this->___prototypesMatrices;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_15 = ___1_prototype;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_16 = V_0;
 		NullCheck(L_14);
 		DictionaryOrdered_2_Add_mAC10189A85D2EEF8BF2FC9846B45142425A46A4B(L_14, L_15, L_16, DictionaryOrdered_2_Add_mAC10189A85D2EEF8BF2FC9846B45142425A46A4B_RuntimeMethod_var);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:139>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:139>
 		return;
 	}
 }
@@ -21682,7 +21682,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_SyncPrototypes_m0B5F7592436D71
 	memset((&V_1), 0, sizeof(V_1));
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
 		RuntimeObject* L_0 = ___0_prototypes;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -21722,13 +21722,13 @@ IL_004b:
 
 IL_0009_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_5;
 				L_5 = InterfaceFuncInvoker0< Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 >::Invoke(0, IEnumerator_1_t3828BE99E9EFF971FAFFDD090E6A2F29DF1D902D_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:146>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:146>
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_6 = __this->___prototypesMatrices;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7 = V_1;
 				NullCheck(L_6);
@@ -21740,12 +21740,12 @@ IL_0009_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:148>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:148>
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_9 = __this->___rect;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 				Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_10, L_9, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 				V_2 = L_10;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:149>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:149>
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_11 = __this->___prototypesMatrices;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_12 = V_1;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_13 = V_2;
@@ -21755,7 +21755,7 @@ IL_0009_1:
 
 IL_0038_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:145>
 				RuntimeObject* L_14 = V_0;
 				NullCheck(L_14);
 				bool L_15;
@@ -21777,7 +21777,7 @@ IL_0038_1:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:151>
 		return;
 	}
 }
@@ -21805,11 +21805,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_Resize_m8237A41EDCFB065C82D898
 	memset((&V_2), 0, sizeof(V_2));
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* V_3 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:159>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_0 = (DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B*)il2cpp_codegen_object_new(DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B_il2cpp_TypeInfo_var);
 		DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700(L_0, DictionaryOrdered_2__ctor_m390F0F2B7A9A500BC51D5CCBDFC3594C40BD5700_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_1 = __this->___prototypesMatrices;
 		NullCheck(L_1);
 		RuntimeObject* L_2;
@@ -21849,25 +21849,25 @@ IL_0052:
 
 IL_0014_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
 				RuntimeObject* L_5 = V_1;
 				NullCheck(L_5);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_5);
 				V_2 = L_6;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:163>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:163>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_7;
 				L_7 = KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_inline((&V_2), KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:164>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:164>
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_8 = ___0_dstRect;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_9 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 				Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_9, L_8, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 				V_3 = L_9;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:166>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:166>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = V_3;
 				bool L_11 = ___1_interpolate;
 				MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C64FB5687FD1B71BED89B3B2DD(L_7, L_10, L_11, NULL);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:168>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:168>
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_12 = V_0;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_13;
 				L_13 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_2), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
@@ -21878,7 +21878,7 @@ IL_0014_1:
 
 IL_003f_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:161>
 				RuntimeObject* L_15 = V_1;
 				NullCheck(L_15);
 				bool L_16;
@@ -21900,14 +21900,14 @@ IL_003f_1:
 
 IL_0053:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:171>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:171>
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_17 = V_0;
 		__this->___prototypesMatrices = L_17;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prototypesMatrices), (void*)L_17);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:172>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:172>
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_18 = ___0_dstRect;
 		__this->___rect = L_18;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:173>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:173>
 		return;
 	}
 }
@@ -21933,7 +21933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_Resize_m43C2FC049CFB8888AF405F
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B4_0 = NULL;
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B3_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_0 = ___0_src;
 		NullCheck(L_0);
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_1 = L_0->___prototypesMatrices;
@@ -21975,16 +21975,16 @@ IL_0062:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:180>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:180>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_7;
 				L_7 = KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_inline((&V_1), KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:183>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:183>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_8 = ___1_dst;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_9;
 				L_9 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
@@ -21999,14 +21999,14 @@ IL_000e_1:
 				G_B3_0 = L_7;
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:185>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:185>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_11 = ___1_dst;
 				NullCheck(L_11);
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_12 = L_11->___rect;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_13 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 				Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_13, L_12, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 				V_2 = L_13;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:186>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:186>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_14 = ___1_dst;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_15;
 				L_15 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
@@ -22018,7 +22018,7 @@ IL_000e_1:
 
 IL_0048_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:189>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:189>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_17 = V_2;
 				bool L_18 = ___2_interpolate;
 				MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C64FB5687FD1B71BED89B3B2DD(G_B4_0, L_17, L_18, NULL);
@@ -22026,7 +22026,7 @@ IL_0048_1:
 
 IL_004f_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:178>
 				RuntimeObject* L_19 = V_0;
 				NullCheck(L_19);
 				bool L_20;
@@ -22048,7 +22048,7 @@ IL_004f_1:
 
 IL_0063:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:191>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:191>
 		return;
 	}
 }
@@ -22056,7 +22056,7 @@ IL_0063:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C64FB5687FD1B71BED89B3B2DD (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___0_src, Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* ___1_dst, bool ___2_interpolate, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:195>
 		bool L_0 = ___2_interpolate;
 		if (!L_0)
 		{
@@ -22064,7 +22064,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C6
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:197>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:197>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_1 = ___0_src;
 		NullCheck(L_1);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_2 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_1->___rect);
@@ -22081,7 +22081,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C6
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:198>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_9 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_10 = ___1_dst;
 		MatrixOps_UpscaleFast_m2EA32D2BC140B5F1F598F634567E9CDBD1C6098B(L_9, L_10, NULL);
@@ -22090,7 +22090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_ResizeMatrix_m9EE9DEB4D92CD0C6
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:199>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:199>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_11 = ___0_src;
 		NullCheck(L_11);
 		CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* L_12 = (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A*)(&L_11->___rect);
@@ -22107,7 +22107,7 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:200>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:200>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_19 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_20 = ___1_dst;
 		MatrixOps_DownscaleFast_mEDBA3C6F6DB2B54DD5F0930CC1E1C57D57CDEB6A(L_19, L_20, NULL);
@@ -22116,7 +22116,7 @@ IL_002f:
 
 IL_005b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:202>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_21 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_22 = ___1_dst;
 		MatrixOps_Resize_mD1FD4AC4F84C43D679DD909ABD6E2A698CA0B955(L_21, L_22, (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)NULL, NULL);
@@ -22125,11 +22125,11 @@ IL_005b:
 
 IL_0064:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:205>
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_23 = ___0_src;
 		Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_24 = ___1_dst;
 		MatrixOps_ResizeNearestNeighbor_mD8D847A7565A1E0623E3947A9CBB5BED4A69035D(L_23, L_24, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:206>
 		return;
 	}
 }
@@ -22159,7 +22159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_CopyIntersected_m7354F0C5DC6EC
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B4_0 = NULL;
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B3_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_0 = ___0_src;
 		NullCheck(L_0);
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_1 = L_0->___prototypesMatrices;
@@ -22201,20 +22201,20 @@ IL_0067:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:215>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:215>
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7;
 				L_7 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
 				V_2 = L_7;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:217>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_8;
 				L_8 = KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_inline((&V_1), KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:220>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:220>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_9 = ___1_dst;
 				NullCheck(L_9);
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_10 = L_9->___prototypesMatrices;
@@ -22230,14 +22230,14 @@ IL_000e_1:
 				G_B3_0 = L_8;
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:222>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:222>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_13 = ___1_dst;
 				NullCheck(L_13);
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_14 = L_13->___rect;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 				Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_15, L_14, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 				V_3 = L_15;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:223>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:223>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_16 = ___1_dst;
 				NullCheck(L_16);
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_17 = L_16->___prototypesMatrices;
@@ -22250,14 +22250,14 @@ IL_000e_1:
 
 IL_004e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:226>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:226>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_20 = V_3;
 				Matrix_CopyIntersected_mB150FC7769B0AE65C241ABE597EC343852D79940(G_B4_0, L_20, NULL);
 			}
 
 IL_0054_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:213>
 				RuntimeObject* L_21 = V_0;
 				NullCheck(L_21);
 				bool L_22;
@@ -22279,7 +22279,7 @@ IL_0054_1:
 
 IL_0068:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:228>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:228>
 		return;
 	}
 }
@@ -22309,7 +22309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MatrixSet_CopyResized_m765CEFAFE0C9EDEC9
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B4_0 = NULL;
 	Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* G_B3_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
 		MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_0 = ___0_src;
 		NullCheck(L_0);
 		DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_1 = L_0->___prototypesMatrices;
@@ -22351,20 +22351,20 @@ IL_006d:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t2EF0A1EE464A94C8C81CF441C7781A28D79B87AD >::Invoke(0, IEnumerator_1_t6F2F71F68C5EE45F4FAA576CA491CE3797EE4679_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:238>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:238>
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7;
 				L_7 = KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_inline((&V_1), KeyValuePair_2_get_Key_m656D0E3482AE241D98B21A2606E6FC401174589E_RuntimeMethod_var);
 				V_2 = L_7;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:240>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:240>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_8;
 				L_8 = KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_inline((&V_1), KeyValuePair_2_get_Value_mBB2D8CC3D042C5DBAD7AEF0D976D67081A8E8750_RuntimeMethod_var);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:243>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:243>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_9 = ___1_dst;
 				NullCheck(L_9);
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_10 = L_9->___prototypesMatrices;
@@ -22380,14 +22380,14 @@ IL_000e_1:
 				G_B3_0 = L_8;
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:245>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:245>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_13 = ___1_dst;
 				NullCheck(L_13);
 				CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A L_14 = L_13->___rect;
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_15 = (Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6*)il2cpp_codegen_object_new(Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6_il2cpp_TypeInfo_var);
 				Matrix__ctor_mCC54E1715DC71F91B6A990B22D6120236DE4B307(L_15, L_14, (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)NULL, NULL);
 				V_3 = L_15;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:246>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:246>
 				MatrixSet_t584CA3A8ABC94F81B4D3B3397B4E9C167F716BAD* L_16 = ___1_dst;
 				NullCheck(L_16);
 				DictionaryOrdered_2_tD7D45C846BEB6529DE717144DE73B8A7CC4E214B* L_17 = L_16->___prototypesMatrices;
@@ -22400,7 +22400,7 @@ IL_000e_1:
 
 IL_004e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:249>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:249>
 				Matrix_t5135E13B538D2EFC657844E93B6FCD89E3AA78A6* L_20 = V_3;
 				Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_21 = ___2_srcRectPos;
 				Vector2D_t31102064A941BC1E287F6ACE8630596C58A30671 L_22 = ___3_srcRectSize;
@@ -22411,7 +22411,7 @@ IL_004e_1:
 
 IL_005a_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:236>
 				RuntimeObject* L_25 = V_0;
 				NullCheck(L_25);
 				bool L_26;
@@ -22433,7 +22433,7 @@ IL_005a_1:
 
 IL_006e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSet.cs:252>
 		return;
 	}
 }
@@ -22521,7 +22521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D971
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:21>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_0 = __this->___layer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -22532,14 +22532,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D971
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:21>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_2 = __this->___layer;
 		return L_2;
 	}
 
 IL_0015:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:22>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_3 = __this->___tex;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
@@ -22550,14 +22550,14 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:22>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_5 = __this->___tex;
 		return L_5;
 	}
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:23>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:23>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = __this->___prefab;
 		return L_6;
 	}
@@ -22575,19 +22575,19 @@ IL2CPP_EXTERN_C  Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* Prototype_get
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_m1FF413C73B85097602553231CC4EA149025B948F (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* ___0_layer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_0 = ___0_layer;
 		__this->___layer = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
 		__this->___instanceNum = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:26>
 		return;
 	}
 }
@@ -22602,19 +22602,19 @@ IL2CPP_EXTERN_C  void Prototype__ctor_m1FF413C73B85097602553231CC4EA149025B948F_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_m7A570F70B2AD7F1B322D338769304FDFF200F6B1 (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		__this->___tex = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
 		__this->___instanceNum = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:27>
 		return;
 	}
 }
@@ -22629,19 +22629,19 @@ IL2CPP_EXTERN_C  void Prototype__ctor_m7A570F70B2AD7F1B322D338769304FDFF200F6B1_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_m9DFABEDDD0FF0390F2FD477E2F0176F1975606EF (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_prefab;
 		__this->___prefab = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
 		__this->___instanceNum = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:28>
 		return;
 	}
 }
@@ -22656,20 +22656,20 @@ IL2CPP_EXTERN_C  void Prototype__ctor_m9DFABEDDD0FF0390F2FD477E2F0176F1975606EF_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_m04EF0183FBC3AFEA6AF28B91E4863A57CF1D8A3B (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* ___0_layer, int32_t ___1_instanceNum, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_0 = ___0_layer;
 		__this->___layer = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
 		int32_t L_1 = ___1_instanceNum;
 		__this->___instanceNum = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:29>
 		return;
 	}
 }
@@ -22684,20 +22684,20 @@ IL2CPP_EXTERN_C  void Prototype__ctor_m04EF0183FBC3AFEA6AF28B91E4863A57CF1D8A3B_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_mEAE89B4106C3358DE21E5DD90CE5E561BCA6C112 (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, int32_t ___1_instanceNum, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		__this->___tex = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
 		int32_t L_1 = ___1_instanceNum;
 		__this->___instanceNum = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:30>
 		return;
 	}
 }
@@ -22712,20 +22712,20 @@ IL2CPP_EXTERN_C  void Prototype__ctor_mEAE89B4106C3358DE21E5DD90CE5E561BCA6C112_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_m5DE4F2518EE1C2B0F854F2419AB6DA25E4786E5F (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, int32_t ___1_instanceNum, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_prefab;
 		__this->___prefab = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
 		int32_t L_1 = ___1_instanceNum;
 		__this->___instanceNum = L_1;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:31>
 		return;
 	}
 }
@@ -22755,17 +22755,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_mE795B2F2B99D5FF7C8233E7
 	int32_t V_4 = 0;
 	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* V_5 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:37>
 		RuntimeArray* L_0 = ___0_layers;
 		int32_t L_1 = ___1_num;
 		NullCheck(L_0);
 		RuntimeObject* L_2;
 		L_2 = Array_GetValue_m007D247B8A6FE5BD60FD1CD510A714A416F2BA21(L_0, L_1, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:38>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_3;
 		L_3 = Prototype_GetLayerObject_mD92B44E7C161B9965AD2E86C4FB3BC8A747E768B(L_2, NULL);
 		V_0 = L_3;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:39>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_4 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -22776,33 +22776,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Prototype__ctor_mE795B2F2B99D5FF7C8233E7
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
 		__this->___instanceNum = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:40>
 		return;
 	}
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:42>
 		__this->___instanceNum = 0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
 		V_4 = 0;
 		goto IL_0076;
 	}
 
 IL_003f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:45>
 		RuntimeArray* L_6 = ___0_layers;
 		int32_t L_7 = V_4;
 		NullCheck(L_6);
@@ -22811,7 +22811,7 @@ IL_003f:
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_9;
 		L_9 = Prototype_GetLayerObject_mD92B44E7C161B9965AD2E86C4FB3BC8A747E768B(L_8, NULL);
 		V_5 = L_9;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:46>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_10 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
@@ -22822,7 +22822,7 @@ IL_003f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:49>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_12 = V_5;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_13 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -22834,21 +22834,21 @@ IL_003f:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:50>
 		int32_t L_15 = __this->___instanceNum;
 		__this->___instanceNum = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0070:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
 		int32_t L_16 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0076:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:43>
 		int32_t L_17 = V_4;
 		int32_t L_18 = ___1_num;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -22857,7 +22857,7 @@ IL_0076:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:53>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_19 = V_0;
 		V_1 = ((TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)IsInstSealed((RuntimeObject*)L_19, TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9_il2cpp_TypeInfo_var));
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_20 = V_1;
@@ -22867,7 +22867,7 @@ IL_0076:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:53>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_21 = V_1;
 		__this->___layer = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)L_21);
@@ -22876,14 +22876,14 @@ IL_0076:
 
 IL_008e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:54>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:54>
 		__this->___layer = (TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___layer), (void*)(TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9*)NULL);
 	}
 
 IL_0095:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:56>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_22 = V_0;
 		V_2 = ((Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)IsInstSealed((RuntimeObject*)L_22, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var));
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_23 = V_2;
@@ -22893,7 +22893,7 @@ IL_0095:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:56>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_24 = V_2;
 		__this->___tex = L_24;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)L_24);
@@ -22902,14 +22902,14 @@ IL_0095:
 
 IL_00a8:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:57>
 		__this->___tex = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tex), (void*)(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL);
 	}
 
 IL_00af:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:59>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_25 = V_0;
 		V_3 = ((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)IsInstSealed((RuntimeObject*)L_25, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var));
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26 = V_3;
@@ -22919,7 +22919,7 @@ IL_00af:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:59>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_27 = V_3;
 		__this->___prefab = L_27;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)L_27);
@@ -22928,10 +22928,10 @@ IL_00af:
 
 IL_00c1:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:60>
 		__this->___prefab = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prefab), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:61>
 		return;
 	}
 }
@@ -22989,14 +22989,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D971
 
 IL_0020:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:99>
 		TerrainLayer_t52E14A94A0CF76B0B5509B7FDFDE64FF8A9FEFF9* L_6 = V_0;
 		return L_6;
 	}
 
 IL_0022:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:100>
 		DetailPrototype_t131E17755ED167435F60BA3F70869DA3876E254B* L_7 = V_1;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_8;
 		L_8 = TerrainExtensions_Object_m39384FB589E1A094CB397A1D1029F9053CC13851(L_7, NULL);
@@ -23005,14 +23005,14 @@ IL_0022:
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:101>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:101>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9 = V_2;
 		return L_9;
 	}
 
 IL_002b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:102>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Matrix/MatrixSetPrototype.cs:102>
 		return (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL;
 	}
 }
@@ -23031,7 +23031,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA CoordRect_get_Min_m48196E94EB23C24D5411E37DA8C5D305F5E72F8F_inline (CoordRect_tC50C3BD521C01B5E2CCF9994D80CC7B8701E027A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Structs.cs:402>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Structs.cs:402>
 		Coord_tD9170EDCF8AE10CB415D8B4239584806D5E5F4BA L_0 = __this->___offset;
 		return L_0;
 	}

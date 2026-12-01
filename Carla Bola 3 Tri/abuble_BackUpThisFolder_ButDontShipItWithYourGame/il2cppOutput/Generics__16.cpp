@@ -24422,19 +24422,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_Add_mD89ABF85F
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:12>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:12>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:13>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:13>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = __this->___d2;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_3);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_4: *(void**)L_4), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_5: *(void**)L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:14>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:14>
 		return;
 	}
 }
@@ -24448,19 +24448,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_Add_m2F98D3673
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:18>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:19>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = __this->___d2;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_3);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_4: *(void**)L_4), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_5: *(void**)L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:20>
 		return;
 	}
 }
@@ -24480,7 +24480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mC0EC
 	const Il2CppFullySharedGenericAny L_13 = L_5;
 	const Il2CppFullySharedGenericAny L_16 = L_5;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:24>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_0);
@@ -24492,7 +24492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mC0EC
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:24>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = __this->___d1;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
@@ -24503,7 +24503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mC0EC
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:25>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_6 = __this->___d1;
 		il2cpp_codegen_memcpy(L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_8, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
@@ -24513,7 +24513,7 @@ IL_001d:
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:27>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_9 = __this->___d2;
 		il2cpp_codegen_memcpy(L_10, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_9);
@@ -24525,7 +24525,7 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:27>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_12 = __this->___d2;
 		il2cpp_codegen_memcpy(L_13, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_14, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
@@ -24536,13 +24536,13 @@ IL_002a:
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:28>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_15 = __this->___d2;
 		il2cpp_codegen_memcpy(L_16, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_t2 : &___1_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_17, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_15);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), L_15, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_16: *(void**)L_16), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_17: *(void**)L_17));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:29>
 		return;
 	}
 }
@@ -24562,7 +24562,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mADEF
 	const Il2CppFullySharedGenericAny L_13 = L_5;
 	const Il2CppFullySharedGenericAny L_16 = L_5;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:33>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_0);
@@ -24574,7 +24574,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mADEF
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:33>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = __this->___d1;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
@@ -24585,7 +24585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_ForceAdd_mADEF
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:34>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_6 = __this->___d1;
 		il2cpp_codegen_memcpy(L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_8, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
@@ -24595,7 +24595,7 @@ IL_001d:
 
 IL_002a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:36>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_9 = __this->___d2;
 		il2cpp_codegen_memcpy(L_10, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_9);
@@ -24607,7 +24607,7 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:36>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:36>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_12 = __this->___d2;
 		il2cpp_codegen_memcpy(L_13, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_14, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
@@ -24618,13 +24618,13 @@ IL_002a:
 
 IL_0046:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:37>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:37>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_15 = __this->___d2;
 		il2cpp_codegen_memcpy(L_16, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_17, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_t1 : &___1_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_15);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), L_15, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_16: *(void**)L_16), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_17: *(void**)L_17));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:38>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:38>
 		return;
 	}
 }
@@ -24636,7 +24636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_get_Item_m6694
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:42>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:42>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_0);
@@ -24653,13 +24653,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_set_Item_m59A9
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:43>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___1_value : &___1_value), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)), il2cpp_rgctx_method(method->klass->rgctx_data, 8), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:43>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:43>
 		return;
 	}
 }
@@ -24671,7 +24671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_get_Item_mDE1B
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:48>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:48>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d2;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_0);
@@ -24688,13 +24688,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_set_Item_mAAE2
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:49>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d2;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___1_value : &___1_value), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:49>
 		return;
 	}
 }
@@ -24704,7 +24704,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryBidirectional_2_TryGetValue_mA
 	const uint32_t SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:52>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		Il2CppFullySharedGenericAny* L_2 = ___1_t2;
@@ -24720,7 +24720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryBidirectional_2_TryGetValue_mA
 	const uint32_t SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:53>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:53>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d2;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		Il2CppFullySharedGenericAny* L_2 = ___1_t1;
@@ -24736,7 +24736,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryBidirectional_2_ContainsKey_m7
 	const uint32_t SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:55>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:55>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 2)) ? ___0_t1 : &___0_t1), SizeOf_T1_t8CED679D9943A071E7145D4B25C2264DD67396AF);
 		NullCheck(L_0);
@@ -24751,7 +24751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryBidirectional_2_ContainsKey_mF
 	const uint32_t SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:56>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:56>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d2;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3)) ? ___0_t2 : &___0_t2), SizeOf_T2_tF6A0103B2DC27DC42D6C419B0EB86A0247BAFD18);
 		NullCheck(L_0);
@@ -24764,15 +24764,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryBidirectional_2_ContainsKey_mF
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_Clear_mE508AF9B246DDD05B742BA0CC46302EEDBAAA9E7_gshared (DictionaryBidirectional_2_tFC8FBE1B6FA7863FC9137E2C079C42E4C3169652* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:60>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___d1;
 		NullCheck(L_0);
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 17)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:61>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:61>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_1 = __this->___d2;
 		NullCheck(L_1);
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 18)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:62>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:62>
 		return;
 	}
 }
@@ -24780,12 +24780,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2_Clear_mE508AF9
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryBidirectional_2__ctor_mDC7405948283995339F674CACD6AEB1E33C5985F_gshared (DictionaryBidirectional_2_tFC8FBE1B6FA7863FC9137E2C079C42E4C3169652* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:7>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:7>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 1));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 19)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		__this->___d1 = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___d1), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:8>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TwoWayDict.cs:8>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_1 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 5));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 20)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 20));
 		__this->___d2 = L_1;
@@ -25231,19 +25231,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryEnumerator_Reset_mBAC7702D03B6
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mD571D41D50B924D9AA9F58E6AB41F37DC504D05F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		return;
 	}
 }
@@ -25251,30 +25251,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mD571D41D50B92
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC6075F7AFE651BFB8429EA1933DF7DDE89844B85_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		RuntimeObject* L_2 = ___0_comparer;
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_3 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mB2760A703784902BE10E873BC760166EC9693D63(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		return;
 	}
 }
@@ -25282,31 +25282,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC6075F7AFE651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m0525C0F7FE8E90B9DFE54A2F4FA8FC2722C2D4AF_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_2 = ___0_capacity;
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_3 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF225F49F6BE54C39563CECD7C693F0AE4F0530E8(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_4 = ___0_capacity;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_5, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		return;
 	}
 }
@@ -25314,32 +25314,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m0525C0F7FE8E9
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mA225CBA336112B66759D3D33CE203C1D3B982F04_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_capacity, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_2 = ___0_capacity;
 		RuntimeObject* L_3 = ___1_comparer;
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_4 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF67467217142A79C407188798209E4524D74D34F(L_4, L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_5 = ___0_capacity;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_6, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		return;
 	}
 }
@@ -25347,19 +25347,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mA225CBA336112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9B7D5E452C7200A6E3D1150290DDB27567E729C6_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* L_2 = ___0_other;
 		NullCheck(L_2);
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_3 = L_2->___dict;
@@ -25367,7 +25367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9B7D5E452C720
 		Dictionary_2__ctor_m623BF34EB93B2B3A3B7D46743B508E2E2958939E(L_4, (RuntimeObject*)L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* L_5 = ___0_other;
 		NullCheck(L_5);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = L_5->___order;
@@ -25375,7 +25375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9B7D5E452C720
 		List_1__ctor_mE097DBD72433D1AFC11733F5678602603A756424(L_7, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
 		__this->___order = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		return;
 	}
 }
@@ -25383,7 +25383,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9B7D5E452C720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA* DictionaryOrdered_2_get_Values_mCA7F0A3AB1692EFABC4E83013BA21116F8C7CF57_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA* L_1;
@@ -25395,7 +25395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t038245E04B5D2A80048D9F8021A2
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_tB45A861D090B15129521119AE48ED3813820A974* DictionaryOrdered_2_get_Keys_mBD3092F02D26255080618A4AC2644830045F97F6_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_tB45A861D090B15129521119AE48ED3813820A974* L_1;
@@ -25407,7 +25407,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_tB45A861D090B15129521119AE48ED3
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Values_m1340E79AB26B6779DA8D7BE578679F078DED111F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA* L_1;
@@ -25419,7 +25419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Keys_m5AF34E90165D3D5CECB5C60E74551014F48E2497_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_tB45A861D090B15129521119AE48ED3813820A974* L_1;
@@ -25431,7 +25431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -25443,7 +25443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mDCF939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Comparer_m629D8317785DF493A07E44894BE750BEB7F2EE69_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -25455,7 +25455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Compar
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_mA5B3485033EA155F948268A63F672E94DF8265AE_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25468,7 +25468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m10405E6838A894D18D7EAF2653756BE20CD0864C_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		RuntimeObject* L_2 = ___1_value;
@@ -25481,7 +25481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m10405E6838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_m169FF6696562ED821C91B05135B5F7F051AAA37A_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -25498,7 +25498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mD99218E3B04B1FB22FE9079108CEEF5187FD8AF2_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -25515,7 +25515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mD99218E3B0
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_get_Item_mAEF75E2094DA782C432484D2F1EAB2D7716F6516_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -25528,7 +25528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_set_Item_mDDF320B09F655446B24813DB8A5BE49238DE92C5_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		RuntimeObject* L_2 = ___1_value;
@@ -25541,7 +25541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_G
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_GetKeyByNum_m93EF7F32B47F6754E848655437F7943B177B44E7_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -25554,7 +25554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_GetKeyByNu
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_m5EB40913C53849B0B8E3A4D7DDBC34BD9D651D2F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_num, RuntimeObject* ___1_val, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		RuntimeObject* L_2 = ___1_val;
@@ -25567,7 +25567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_m5EB4091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mF0F40033120B85AB267C57A7E7C67DE6FB56BC02_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, RuntimeObject** ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		RuntimeObject** L_2 = ___1_value;
@@ -25581,18 +25581,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mF0F4003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3CEC40955CABEA35C58EED942AFCFB03C7D011EB_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		RuntimeObject* L_2 = ___1_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
 		return;
 	}
 }
@@ -25600,7 +25600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3CEC40955CABEA3
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m2FA20AE6C7F3A052BAB50043A6AF0EB08C65486F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1;
 		L_1 = KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -25608,13 +25608,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m2FA20AE6C7F3A05
 		L_2 = KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 35));
 		NullCheck(L_0);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4;
 		L_4 = KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
 		return;
 	}
 }
@@ -25623,19 +25623,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m8FB922A611342F5
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(RuntimeObject*));
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
 		return;
 	}
 }
@@ -25643,7 +25643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m8FB922A611342F5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_m1EDAE65FD44D5A0430AE3543533C4DBD7B1D1520_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25655,24 +25655,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_m1EDAE65FD44D
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_3 = __this->___dict;
 		RuntimeObject* L_4 = ___0_key;
 		RuntimeObject* L_5 = ___1_value;
 		NullCheck(L_3);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = __this->___order;
 		RuntimeObject* L_7 = ___0_key;
 		NullCheck(L_6);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_6, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
 		return (bool)1;
 	}
 }
@@ -25680,19 +25680,19 @@ IL_0010:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_mD3CAA8A42F88ED87665EF2D3BA25038F90B2E23A_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_index, RuntimeObject* ___1_key, RuntimeObject* ___2_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___1_key;
 		RuntimeObject* L_2 = ___2_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		RuntimeObject* L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m9C9559248941FED50561DB029D55DF08DEF3B094(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
 		return;
 	}
 }
@@ -25701,20 +25701,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_mDAC95421FC54
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___1_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(RuntimeObject*));
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		RuntimeObject* L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m9C9559248941FED50561DB029D55DF08DEF3B094(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
 		return;
 	}
 }
@@ -25722,7 +25722,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_mDAC95421FC54
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m3AA91AFD7C19791A18D3F0282C75C8F765402EE4_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25735,15 +25735,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m3AA91AFD
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Clear_mC896C70F89C31639B868A158FD8D1743AFB1A541_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck(L_0);
 		Dictionary_2_Clear_mCFB5EA7351D5860D2B91592B91A84CA265A41433(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		NullCheck(L_1);
 		List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_inline(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
 		return;
 	}
 }
@@ -25752,7 +25752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_mD8CD1FE409F7
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25764,20 +25764,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_mD8CD1FE409F7
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m378F61BA812B79DEE58D86FE8AA9F20E3FC7D85F(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -25785,24 +25785,24 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
 		return (bool)0;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_7 = __this->___dict;
 		RuntimeObject* L_8 = ___0_key;
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_m5C7C45E75D951A75843F3F7AADD56ECD64F6BC86(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
 		return (bool)1;
 	}
 }
@@ -25811,7 +25811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m2667F17FBA5A
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -25823,13 +25823,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m2667F17FBA5A
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4;
 		L_4 = KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -25837,7 +25837,7 @@ IL_0010:
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m378F61BA812B79DEE58D86FE8AA9F20E3FC7D85F(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -25845,25 +25845,25 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_7 = __this->___dict;
 		RuntimeObject* L_8;
 		L_8 = KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_m5C7C45E75D951A75843F3F7AADD56ECD64F6BC86(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
 		return (bool)1;
 	}
 }
@@ -25871,7 +25871,7 @@ IL_0029:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m6176E0A8A7DF6A649849C06FA3EE78A43DD27D91_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_index;
@@ -25881,12 +25881,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m6176E0A8A7
 		NullCheck(L_0);
 		bool L_4;
 		L_4 = Dictionary_2_Remove_m5C7C45E75D951A75843F3F7AADD56ECD64F6BC86(L_0, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
 		int32_t L_6 = ___0_index;
 		NullCheck(L_5);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
 		return;
 	}
 }
@@ -25895,14 +25895,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_mFB7FAD4A2CDF
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_n1;
 		NullCheck(L_0);
 		RuntimeObject* L_2;
 		L_2 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_n1;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
@@ -25912,13 +25912,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_mFB7FAD4A2CDF
 		L_7 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		NullCheck(L_3);
 		List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56(L_3, L_4, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_8 = __this->___order;
 		int32_t L_9 = ___1_n2;
 		RuntimeObject* L_10 = V_0;
 		NullCheck(L_8);
 		List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56(L_8, L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
 		return;
 	}
 }
@@ -25926,7 +25926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_mFB7FAD4A2CDF
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_m860D52FDC8CA450E932ECF4A42F15446E87FAC1E_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25939,7 +25939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_m860D52F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_mDA671D622842336D9726E5FC3812069558F90B5F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_value;
 		NullCheck(L_0);
@@ -25952,7 +25952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_mDA671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m4A9EDFD85277B11F6992E779F4272B86B0230C3E_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -25965,7 +25965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m4A9EDFD852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m59E3DEF2E02CE55C30ABBDFC0AA9C3050C214F51_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -25982,7 +25982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mEB6C57DF409A
 	RuntimeObject* V_2 = NULL;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
 		RuntimeArray* L_0 = ___0_array;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -26019,7 +26019,7 @@ IL_0024:
 IL_002a:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_10 = ___1_index;
 		V_1 = L_10;
 		goto IL_0060;
@@ -26027,7 +26027,7 @@ IL_002a:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_11 = __this->___order;
 		int32_t L_12 = V_1;
 		int32_t L_13 = ___1_index;
@@ -26035,7 +26035,7 @@ IL_002f:
 		RuntimeObject* L_14;
 		L_14 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_11, ((int32_t)il2cpp_codegen_subtract(L_12, L_13)), il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_14;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
 		RuntimeArray* L_15 = ___0_array;
 		RuntimeObject* L_16 = V_2;
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_17 = __this->___dict;
@@ -26051,14 +26051,14 @@ IL_002f:
 		int32_t L_23 = V_1;
 		NullCheck(L_15);
 		Array_SetValue_mE9507B366ED84E91E92BF32649D36916F96C67B8(L_15, L_22, L_23, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0060:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_25 = V_1;
 		int32_t L_26 = V_0;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -26067,7 +26067,7 @@ IL_0060:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
 		return;
 	}
 }
@@ -26075,7 +26075,7 @@ IL_0060:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mAC09D7CFE9EA7F836FF2351844AE2B81E9330745_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, KeyValuePair_2U5BU5D_t105762EC2DE353037ECAD13437FC19081314CE67* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
 		KeyValuePair_2U5BU5D_t105762EC2DE353037ECAD13437FC19081314CE67* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		DictionaryOrdered_2_CopyTo_mEB6C57DF409A72E5D3B6A8341E0DAC94AF8AB935(__this, (RuntimeArray*)L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 48));
@@ -26086,7 +26086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mAC09D7CFE9EA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mF319EC920A7456F38C0C7734C508D7101A47B902_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___0_array;
 		int32_t L_2 = ___1_index;
@@ -26105,7 +26105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_System_Collections_I
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -26123,7 +26123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		RuntimeObject* L_1;
@@ -26135,7 +26135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_get_IsReadOnly_m312C3BB839A093FD17A25884323EFE4990674E32_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -26188,7 +26188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IEnumerableU3CTKeyU3E_GetEnumerator_mB407D4E853566A9AF7EDEC7662BDB56E9F22094F_gshared (DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A L_1;
@@ -26203,19 +26203,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m70E405084486E
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___0_keys;
 		NullCheck(L_2);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___1_values;
@@ -26226,7 +26226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m70E405084486E
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6D33135C3EC05838E465E33E39028194B0C245B9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
@@ -26234,21 +26234,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m70E405084486E
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5 = ___0_keys;
 		NullCheck(L_5);
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_6 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF225F49F6BE54C39563CECD7C693F0AE4F0530E8(L_6, ((int32_t)(((RuntimeArray*)L_5)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		V_0 = 0;
 		goto IL_005e;
 	}
 
 IL_0041:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_7 = __this->___dict;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = ___0_keys;
 		int32_t L_9 = V_0;
@@ -26262,14 +26262,14 @@ IL_0041:
 		RuntimeObject* L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
 		NullCheck(L_7);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_7, L_11, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_17 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = ___0_keys;
 		NullCheck(L_18);
@@ -26279,19 +26279,19 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = ___0_keys;
 		NullCheck(L_19);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_20 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_20, ((int32_t)(((RuntimeArray*)L_19)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_20);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_21 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_22 = ___0_keys;
 		NullCheck(L_21);
 		List_1_AddRange_m1F76B300133150E6046C5FED00E88B5DE0A02E17(L_21, (RuntimeObject*)L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
 		return;
 	}
 }
@@ -26301,47 +26301,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mF9AA31FBE0BFF
 	int32_t V_0 = 0;
 	RuntimeObject* V_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___0_keys;
 		NullCheck(L_2);
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_3 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF225F49F6BE54C39563CECD7C693F0AE4F0530E8(L_3, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = ___0_keys;
 		NullCheck(L_4);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_5, ((int32_t)(((RuntimeArray*)L_4)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = ___0_keys;
 		NullCheck(L_6);
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_7 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF225F49F6BE54C39563CECD7C693F0AE4F0530E8(L_7, ((int32_t)(((RuntimeArray*)L_6)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		V_0 = 0;
 		goto IL_0069;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_8 = __this->___dict;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_9 = ___0_keys;
 		int32_t L_10 = V_0;
@@ -26352,14 +26352,14 @@ IL_004a:
 		RuntimeObject* L_13 = V_1;
 		NullCheck(L_8);
 		Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1(L_8, L_12, L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_14 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0069:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_15 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = ___0_keys;
 		NullCheck(L_16);
@@ -26369,19 +26369,19 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = ___0_keys;
 		NullCheck(L_17);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_18 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_18, ((int32_t)(((RuntimeArray*)L_17)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_18);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_19 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = ___0_keys;
 		NullCheck(L_19);
 		List_1_AddRange_m1F76B300133150E6046C5FED00E88B5DE0A02E17(L_19, (RuntimeObject*)L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
 		return;
 	}
 }
@@ -26393,7 +26393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_TakeMatchingValuesFr
 	RuntimeObject* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A L_1;
@@ -26418,11 +26418,11 @@ FINALLY_003e:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				RuntimeObject* L_2;
 				L_2 = Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_inline((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 63));
 				V_1 = L_2;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
 				DictionaryOrdered_2_t93D56EEFCF82810A238CEC80D1D9E9C1532DF099* L_3 = ___0_src;
 				NullCheck(L_3);
 				Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_4 = L_3->___dict;
@@ -26436,7 +26436,7 @@ IL_000e_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
 				Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_7 = __this->___dict;
 				RuntimeObject* L_8 = V_1;
 				RuntimeObject* L_9 = V_2;
@@ -26446,7 +26446,7 @@ IL_000e_1:
 
 IL_0033_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 65));
 				if (L_10)
@@ -26466,7 +26466,7 @@ IL_0033_1:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
 		return;
 	}
 }
@@ -26479,41 +26479,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tD515382358FE84197EC9049CC310C35
 	int32_t V_3 = 0;
 	RuntimeObject* V_4 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
 		int32_t L_1;
 		L_1 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 68), (uint32_t)L_1);
 		V_1 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
 		int32_t L_3;
 		L_3 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 69), (uint32_t)L_3);
 		V_2 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		V_3 = 0;
 		goto IL_0052;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
 		int32_t L_6 = V_3;
 		NullCheck(L_5);
 		RuntimeObject* L_7;
 		L_7 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_4 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = V_1;
 		int32_t L_9 = V_3;
 		RuntimeObject* L_10 = V_4;
 		NullCheck(L_8);
 		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (RuntimeObject*)L_10);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = V_2;
 		int32_t L_12 = V_3;
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_13 = __this->___dict;
@@ -26523,14 +26523,14 @@ IL_0023:
 		L_15 = Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_11);
 		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (RuntimeObject*)L_15);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -26539,7 +26539,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = V_2;
 		ValueTuple_2_tD515382358FE84197EC9049CC310C3517B5FA066 L_21;
@@ -26555,11 +26555,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mFB33A4546
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_1 = ___0_keys;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_1);
 		NullCheck(L_2);
@@ -26570,7 +26570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mFB33A4546
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_4 = ___0_keys;
 		int32_t L_5;
 		L_5 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -26581,7 +26581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mFB33A4546
 
 IL_001b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_7 = ___1_vals;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_7);
 		NullCheck(L_8);
@@ -26592,7 +26592,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_10 = ___1_vals;
 		int32_t L_11;
 		L_11 = DictionaryOrdered_2_get_Count_mDCF939E4A0E7631D480A3419042DDE642B05606A(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -26603,28 +26603,28 @@ IL_001b:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_13 = __this->___order;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		RuntimeObject* L_15;
 		L_15 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_15;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_16 = ___0_keys;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_16);
 		int32_t L_18 = V_1;
 		RuntimeObject* L_19 = V_2;
 		NullCheck(L_17);
 		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (RuntimeObject*)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_20 = ___1_vals;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_21 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_20);
 		int32_t L_22 = V_1;
@@ -26635,14 +26635,14 @@ IL_0033:
 		L_25 = Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6(L_23, L_24, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_21);
 		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (RuntimeObject*)L_25);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_26 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0061:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_27 = V_1;
 		int32_t L_28 = V_0;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -26651,7 +26651,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
 		return;
 	}
 }
@@ -26660,7 +26660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mF7DA828
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_keys;
 		NullCheck(L_0);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_values;
@@ -26671,7 +26671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mF7DA828
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral65021EF4563F14D4BA8419FCA0C879B4FB56FA7B)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, method);
@@ -26679,16 +26679,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mF7DA828
 
 IL_0013:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
 		DictionaryOrdered_2_Clear_mC896C70F89C31639B868A158FD8D1743AFB1A541(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		V_0 = 0;
 		goto IL_0035;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___0_keys;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
@@ -26700,14 +26700,14 @@ IL_001d:
 		int32_t L_9 = L_8;
 		RuntimeObject* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
 		DictionaryOrdered_2_Add_m3CEC40955CABEA35C58EED942AFCFB03C7D011EB(__this, L_6, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_12 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_13 = ___0_keys;
 		NullCheck(L_13);
@@ -26717,7 +26717,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
 		return;
 	}
 }
@@ -26730,11 +26730,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_ReCreateDictionary_m
 	KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_0 = (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_1 = __this->___dict;
 		NullCheck(L_1);
 		Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9 L_2;
@@ -26759,11 +26759,11 @@ FINALLY_003b:
 
 IL_0014_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 L_3;
 				L_3 = Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_inline((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 78));
 				V_2 = L_3;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
 				Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_4 = V_0;
 				RuntimeObject* L_5;
 				L_5 = KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -26775,7 +26775,7 @@ IL_0014_1:
 
 IL_0030_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				bool L_7;
 				L_7 = Enumerator_MoveNext_mCD4950A75FFADD54AF354D48C6C0DB0B5A22A5F4((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 80));
 				if (L_7)
@@ -26795,11 +26795,11 @@ IL_0030_1:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
 		Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* L_8 = V_0;
 		__this->___dict = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_8);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
 		return;
 	}
 }
@@ -26815,19 +26815,19 @@ IL_0049:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m410C1B72F200342DDB4057363DA4568649476C22_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		return;
 	}
 }
@@ -26835,30 +26835,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m410C1B72F2003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m06A18E1404FC70524492B86F073491335B2673AB_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		RuntimeObject* L_2 = ___0_comparer;
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_3 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m9456FF25D09BCD367BB846F484A20EAD5FF3AB3D(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		return;
 	}
 }
@@ -26866,31 +26866,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m06A18E1404FC7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mDEA8F7861B5EABE80998C02BE26E8E0F4D2F1E6D_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_2 = ___0_capacity;
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_3 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m3B2E5978229B9982FBBAC2D7A499A93AAA4B6C2E(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_4 = ___0_capacity;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_5, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		return;
 	}
 }
@@ -26898,32 +26898,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mDEA8F7861B5EA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m3F8712AA808BB238BC02F608C18D4B0ED7B5F92B_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_capacity, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_2 = ___0_capacity;
 		RuntimeObject* L_3 = ___1_comparer;
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_4 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m4EE0B868327BED6690E2DC5AF0ACA16CCFF8C5AD(L_4, L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_5 = ___0_capacity;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_6, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		return;
 	}
 }
@@ -26931,19 +26931,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m3F8712AA808BB
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE36FC98470439087FD75EAA2E75E945B86E9D27C_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* L_2 = ___0_other;
 		NullCheck(L_2);
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_3 = L_2->___dict;
@@ -26951,7 +26951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE36FC98470439
 		Dictionary_2__ctor_mEA350E58129E4EC646B2F04A8B565EB3C8A1E4C7(L_4, (RuntimeObject*)L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* L_5 = ___0_other;
 		NullCheck(L_5);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = L_5->___order;
@@ -26959,7 +26959,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE36FC98470439
 		List_1__ctor_mE097DBD72433D1AFC11733F5678602603A756424(L_7, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
 		__this->___order = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		return;
 	}
 }
@@ -26967,7 +26967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE36FC98470439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t629EFD86959E975F1B0A2071A37BD21093ECF4F3* DictionaryOrdered_2_get_Values_m64FB788CBF5AAB32172E428EB8039129031A178F_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t629EFD86959E975F1B0A2071A37BD21093ECF4F3* L_1;
@@ -26979,7 +26979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t629EFD86959E975F1B0A2071A37B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_t59D6691C6D5F5CF3F543EC57E15890376831F8EC* DictionaryOrdered_2_get_Keys_m282E6476CAA4E5C6129FD8687D077F146C2DD419_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_t59D6691C6D5F5CF3F543EC57E15890376831F8EC* L_1;
@@ -26991,7 +26991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_t59D6691C6D5F5CF3F543EC57E15890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Values_mC0E77716D63DCD3081B178B4C40202FE47741B2D_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t629EFD86959E975F1B0A2071A37BD21093ECF4F3* L_1;
@@ -27003,7 +27003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Keys_m4938FDD901D707504040DB4E8309B607EB658BEF_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_t59D6691C6D5F5CF3F543EC57E15890376831F8EC* L_1;
@@ -27015,7 +27015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -27027,7 +27027,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mA92EC7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Comparer_m4BC0FBFC144AF7288D77E9614D3335B2724CF320_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -27039,7 +27039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Compar
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 DictionaryOrdered_2_get_Item_m395EB946CBA8B69BC9EC9539CEDF1685010F3848_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27052,7 +27052,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjType_tCD3CC630695AA25DE972160F81F788EB093A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m5D2486C42619325D5B812F04C9D1AA44CD438561_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_2 = ___1_value;
@@ -27065,7 +27065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m5D2486C426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 DictionaryOrdered_2_get_Item_mDB9550F7E99EA1E9780DB770AAD1D58E65D551B9_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -27082,7 +27082,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjType_tCD3CC630695AA25DE972160F81F788EB093A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m4168F5925F4EE028CF515F8FB6D30AA5628736D4_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -27099,7 +27099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m4168F5925F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_get_Item_m69E795A70EE1FE298D020F9A44FBB4C967B90077_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -27112,7 +27112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_set_Item_m4D1CE07EDFAAF1B3F7D3A269992B04D90F133E7C_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		RuntimeObject* L_2 = ___1_value;
@@ -27125,7 +27125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_G
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_GetKeyByNum_mCD937700115058BB36E2AB4D95093316CB0DA0DE_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -27138,7 +27138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_GetKeyByNu
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_mA52C1CDFDBDB7834DF4580B9850802269CD297E0_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_num, RuntimeObject* ___1_val, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		RuntimeObject* L_2 = ___1_val;
@@ -27151,7 +27151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_mA52C1CD
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mA43FC34EFAA938C9721B9B5A761654D390F8BC02_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44* L_2 = ___1_value;
@@ -27165,18 +27165,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mA43FC34
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3712EC692E0B36E6E83C7994999F195803358FE0_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_2 = ___1_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
 		return;
 	}
 }
@@ -27184,7 +27184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3712EC692E0B36E
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mA199197E2AA2868BD301CC95EFC7DF4A2C459FA6_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1;
 		L_1 = KeyValuePair_2_get_Key_m0C2DDDE60D49ED013137746A09CF2AA9ED5C6FFA_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -27192,13 +27192,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mA199197E2AA2868
 		L_2 = KeyValuePair_2_get_Value_m3C843F16E9792AF1B248A4557B287583A6E82B49_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 35));
 		NullCheck(L_0);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4;
 		L_4 = KeyValuePair_2_get_Key_m0C2DDDE60D49ED013137746A09CF2AA9ED5C6FFA_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
 		return;
 	}
 }
@@ -27208,19 +27208,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3BACB006873C5F8
 	ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44));
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
 		return;
 	}
 }
@@ -27228,7 +27228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m3BACB006873C5F8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mC17674648692BDA7528DC41E6D5424AB7C3ACFCF_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27240,24 +27240,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mC17674648692
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_3 = __this->___dict;
 		RuntimeObject* L_4 = ___0_key;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_5 = ___1_value;
 		NullCheck(L_3);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_6 = __this->___order;
 		RuntimeObject* L_7 = ___0_key;
 		NullCheck(L_6);
 		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_6, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
 		return (bool)1;
 	}
 }
@@ -27265,19 +27265,19 @@ IL_0010:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m13913591FBE626A04B2FB5609D9754FDAED74F67_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_index, RuntimeObject* ___1_key, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___2_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___1_key;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_2 = ___2_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		RuntimeObject* L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m9C9559248941FED50561DB029D55DF08DEF3B094(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
 		return;
 	}
 }
@@ -27287,20 +27287,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m5711D1FCAD4E
 	ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___1_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44));
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		RuntimeObject* L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m9C9559248941FED50561DB029D55DF08DEF3B094(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
 		return;
 	}
 }
@@ -27308,7 +27308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m5711D1FCAD4E
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m7FC23C11BF277F9DB3A679B5769F5FAF4CE01029_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27321,15 +27321,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m7FC23C11
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Clear_mD5666414B0FFDB9D3B2B1A1D0DFB9F68CAE67718_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck(L_0);
 		Dictionary_2_Clear_mFAF5E108187B5E1A45D2835A54363FEC449D06E0(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		NullCheck(L_1);
 		List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_inline(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
 		return;
 	}
 }
@@ -27338,7 +27338,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_mCCFDBD219E5B
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27350,20 +27350,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_mCCFDBD219E5B
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4 = ___0_key;
 		NullCheck(L_3);
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m378F61BA812B79DEE58D86FE8AA9F20E3FC7D85F(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -27371,24 +27371,24 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
 		return (bool)0;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_7 = __this->___dict;
 		RuntimeObject* L_8 = ___0_key;
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_m8264BB0C43E987EB84A4844BD606F4AA6DD46F18(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
 		return (bool)1;
 	}
 }
@@ -27397,7 +27397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m042A665A6840
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -27409,13 +27409,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m042A665A6840
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		RuntimeObject* L_4;
 		L_4 = KeyValuePair_2_get_Key_m0C2DDDE60D49ED013137746A09CF2AA9ED5C6FFA_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -27423,7 +27423,7 @@ IL_0010:
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m378F61BA812B79DEE58D86FE8AA9F20E3FC7D85F(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -27431,25 +27431,25 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_7 = __this->___dict;
 		RuntimeObject* L_8;
 		L_8 = KeyValuePair_2_get_Key_m0C2DDDE60D49ED013137746A09CF2AA9ED5C6FFA_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_m8264BB0C43E987EB84A4844BD606F4AA6DD46F18(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
 		return (bool)1;
 	}
 }
@@ -27457,7 +27457,7 @@ IL_0029:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m6DC8160BEFCCFCF5B4CA4645B0655D26D054DE26_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = __this->___order;
 		int32_t L_2 = ___0_index;
@@ -27467,12 +27467,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m6DC8160BEF
 		NullCheck(L_0);
 		bool L_4;
 		L_4 = Dictionary_2_Remove_m8264BB0C43E987EB84A4844BD606F4AA6DD46F18(L_0, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
 		int32_t L_6 = ___0_index;
 		NullCheck(L_5);
 		List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
 		return;
 	}
 }
@@ -27481,14 +27481,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m69FF4EDBB47F
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		int32_t L_1 = ___0_n1;
 		NullCheck(L_0);
 		RuntimeObject* L_2;
 		L_2 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_3 = __this->___order;
 		int32_t L_4 = ___0_n1;
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
@@ -27498,13 +27498,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m69FF4EDBB47F
 		L_7 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		NullCheck(L_3);
 		List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56(L_3, L_4, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_8 = __this->___order;
 		int32_t L_9 = ___1_n2;
 		RuntimeObject* L_10 = V_0;
 		NullCheck(L_8);
 		List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56(L_8, L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
 		return;
 	}
 }
@@ -27512,7 +27512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m69FF4EDBB47F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_mC68B7E321ADF46471CB4E4F7CDEFEA56FE8F5B40_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27525,7 +27525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_mC68B7E3
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_m776989CCCD2882409D8B63F150F5CFF159A501A0_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_1 = ___0_value;
 		NullCheck(L_0);
@@ -27538,7 +27538,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_m77698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m3CE15C9DA1AFE2F36873527B8CFAB59D406D94F8_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -27551,7 +27551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m3CE15C9DA1
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m71B60D854263BA40F41127E334F793C1CC369ABB_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -27568,7 +27568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mAD85C9E46225
 	RuntimeObject* V_2 = NULL;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
 		RuntimeArray* L_0 = ___0_array;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -27605,7 +27605,7 @@ IL_0024:
 IL_002a:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_10 = ___1_index;
 		V_1 = L_10;
 		goto IL_0060;
@@ -27613,7 +27613,7 @@ IL_002a:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_11 = __this->___order;
 		int32_t L_12 = V_1;
 		int32_t L_13 = ___1_index;
@@ -27621,7 +27621,7 @@ IL_002f:
 		RuntimeObject* L_14;
 		L_14 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_11, ((int32_t)il2cpp_codegen_subtract(L_12, L_13)), il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_14;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
 		RuntimeArray* L_15 = ___0_array;
 		RuntimeObject* L_16 = V_2;
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_17 = __this->___dict;
@@ -27637,14 +27637,14 @@ IL_002f:
 		int32_t L_23 = V_1;
 		NullCheck(L_15);
 		Array_SetValue_mE9507B366ED84E91E92BF32649D36916F96C67B8(L_15, L_22, L_23, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0060:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_25 = V_1;
 		int32_t L_26 = V_0;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -27653,7 +27653,7 @@ IL_0060:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
 		return;
 	}
 }
@@ -27661,7 +27661,7 @@ IL_0060:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mAC3BBD040AD1D4205050D23B461CA22A0BBA952E_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, KeyValuePair_2U5BU5D_t922A595F6CB6C183562AF1338A38FD3FF867C0DA* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
 		KeyValuePair_2U5BU5D_t922A595F6CB6C183562AF1338A38FD3FF867C0DA* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		DictionaryOrdered_2_CopyTo_mAD85C9E46225D0A97776FE5ABF4925ADD79ACBD7(__this, (RuntimeArray*)L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 48));
@@ -27672,7 +27672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mAC3BBD040AD1
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_m67AFC91078A36BEEAFF7090B7B76213D4E5667BE_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___0_array;
 		int32_t L_2 = ___1_index;
@@ -27691,7 +27691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_System_Collections_I
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -27709,7 +27709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		RuntimeObject* L_1;
@@ -27721,7 +27721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_get_IsReadOnly_m36E4CD0F47F35AE0F90C4806F7D6E08908CFCF52_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -27774,7 +27774,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IEnumerableU3CTKeyU3E_GetEnumerator_m37AC795C9E9A71A2AAEB76A6B0798334B7E4FDE0_gshared (DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A L_1;
@@ -27789,19 +27789,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m928EFB0CAC2E4
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___0_keys;
 		NullCheck(L_2);
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_3 = ___1_values;
@@ -27812,7 +27812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m928EFB0CAC2E4
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6D33135C3EC05838E465E33E39028194B0C245B9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
@@ -27820,21 +27820,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m928EFB0CAC2E4
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5 = ___0_keys;
 		NullCheck(L_5);
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_6 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m3B2E5978229B9982FBBAC2D7A499A93AAA4B6C2E(L_6, ((int32_t)(((RuntimeArray*)L_5)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		V_0 = 0;
 		goto IL_005e;
 	}
 
 IL_0041:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_7 = __this->___dict;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = ___0_keys;
 		int32_t L_9 = V_0;
@@ -27848,14 +27848,14 @@ IL_0041:
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
 		NullCheck(L_7);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_7, L_11, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_17 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = ___0_keys;
 		NullCheck(L_18);
@@ -27865,19 +27865,19 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = ___0_keys;
 		NullCheck(L_19);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_20 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_20, ((int32_t)(((RuntimeArray*)L_19)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_20);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_21 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_22 = ___0_keys;
 		NullCheck(L_21);
 		List_1_AddRange_m1F76B300133150E6046C5FED00E88B5DE0A02E17(L_21, (RuntimeObject*)L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
 		return;
 	}
 }
@@ -27888,47 +27888,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m1FD3FE54DAB38
 	ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_1 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___0_keys;
 		NullCheck(L_2);
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_3 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m3B2E5978229B9982FBBAC2D7A499A93AAA4B6C2E(L_3, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = ___0_keys;
 		NullCheck(L_4);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_5, ((int32_t)(((RuntimeArray*)L_4)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = ___0_keys;
 		NullCheck(L_6);
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_7 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m3B2E5978229B9982FBBAC2D7A499A93AAA4B6C2E(L_7, ((int32_t)(((RuntimeArray*)L_6)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		V_0 = 0;
 		goto IL_0069;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_8 = __this->___dict;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_9 = ___0_keys;
 		int32_t L_10 = V_0;
@@ -27939,14 +27939,14 @@ IL_004a:
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_13 = V_1;
 		NullCheck(L_8);
 		Dictionary_2_Add_mE9FC22CB292B80E8912B88E42F1E3E5CBF3C70BA(L_8, L_12, L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_14 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0069:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_15 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = ___0_keys;
 		NullCheck(L_16);
@@ -27956,19 +27956,19 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = ___0_keys;
 		NullCheck(L_17);
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_18 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428(L_18, ((int32_t)(((RuntimeArray*)L_17)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_18);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_19 = __this->___order;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = ___0_keys;
 		NullCheck(L_19);
 		List_1_AddRange_m1F76B300133150E6046C5FED00E88B5DE0A02E17(L_19, (RuntimeObject*)L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
 		return;
 	}
 }
@@ -27981,7 +27981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_TakeMatchingValuesFr
 	ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A L_1;
@@ -28006,11 +28006,11 @@ FINALLY_003e:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				RuntimeObject* L_2;
 				L_2 = Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_inline((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 63));
 				V_1 = L_2;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
 				DictionaryOrdered_2_t23593A7B7F69B68A8BFE914D56A421B84DF48742* L_3 = ___0_src;
 				NullCheck(L_3);
 				Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_4 = L_3->___dict;
@@ -28024,7 +28024,7 @@ IL_000e_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
 				Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_7 = __this->___dict;
 				RuntimeObject* L_8 = V_1;
 				ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_9 = V_2;
@@ -28034,7 +28034,7 @@ IL_000e_1:
 
 IL_0033_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 65));
 				if (L_10)
@@ -28054,7 +28054,7 @@ IL_0033_1:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
 		return;
 	}
 }
@@ -28067,41 +28067,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tB90E78B78BFBA7728095029D751A30F
 	int32_t V_3 = 0;
 	RuntimeObject* V_4 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
 		int32_t L_1;
 		L_1 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 68), (uint32_t)L_1);
 		V_1 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
 		int32_t L_3;
 		L_3 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_4 = (ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C*)(ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 69), (uint32_t)L_3);
 		V_2 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		V_3 = 0;
 		goto IL_0052;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_5 = __this->___order;
 		int32_t L_6 = V_3;
 		NullCheck(L_5);
 		RuntimeObject* L_7;
 		L_7 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_4 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = V_1;
 		int32_t L_9 = V_3;
 		RuntimeObject* L_10 = V_4;
 		NullCheck(L_8);
 		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (RuntimeObject*)L_10);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_11 = V_2;
 		int32_t L_12 = V_3;
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_13 = __this->___dict;
@@ -28111,14 +28111,14 @@ IL_0023:
 		L_15 = Dictionary_2_get_Item_mBA72E2085E6791D070C430768B912101A0367B25(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_11);
 		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44)L_15);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -28127,7 +28127,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = V_1;
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_20 = V_2;
 		ValueTuple_2_tB90E78B78BFBA7728095029D751A30FF42629A97 L_21;
@@ -28143,11 +28143,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mAD382A4E1
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_1 = ___0_keys;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_1);
 		NullCheck(L_2);
@@ -28158,7 +28158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mAD382A4E1
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_4 = ___0_keys;
 		int32_t L_5;
 		L_5 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -28169,7 +28169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mAD382A4E1
 
 IL_001b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C** L_7 = ___1_vals;
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_8 = *((ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C**)L_7);
 		NullCheck(L_8);
@@ -28180,7 +28180,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C** L_10 = ___1_vals;
 		int32_t L_11;
 		L_11 = DictionaryOrdered_2_get_Count_mA92EC7CD1B0119FD0ACB62CFA2C5EDE6BB886D98(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -28191,28 +28191,28 @@ IL_001b:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_13 = __this->___order;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		RuntimeObject* L_15;
 		L_15 = List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_15;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_16 = ___0_keys;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_16);
 		int32_t L_18 = V_1;
 		RuntimeObject* L_19 = V_2;
 		NullCheck(L_17);
 		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (RuntimeObject*)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C** L_20 = ___1_vals;
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_21 = *((ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C**)L_20);
 		int32_t L_22 = V_1;
@@ -28223,14 +28223,14 @@ IL_0033:
 		L_25 = Dictionary_2_get_Item_mBA72E2085E6791D070C430768B912101A0367B25(L_23, L_24, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_21);
 		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44)L_25);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_26 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0061:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_27 = V_1;
 		int32_t L_28 = V_0;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -28239,7 +28239,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
 		return;
 	}
 }
@@ -28248,7 +28248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_m725157A
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_keys;
 		NullCheck(L_0);
 		ObjTypeU5BU5D_t9D793576364570FC6BF2F12DE5E696270BF4822C* L_1 = ___1_values;
@@ -28259,7 +28259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_m725157A
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral65021EF4563F14D4BA8419FCA0C879B4FB56FA7B)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, method);
@@ -28267,16 +28267,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_m725157A
 
 IL_0013:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
 		DictionaryOrdered_2_Clear_mD5666414B0FFDB9D3B2B1A1D0DFB9F68CAE67718(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		V_0 = 0;
 		goto IL_0035;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___0_keys;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
@@ -28288,14 +28288,14 @@ IL_001d:
 		int32_t L_9 = L_8;
 		ObjType_tCD3CC630695AA25DE972160F81F788EB093A3E44 L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
 		DictionaryOrdered_2_Add_m3712EC692E0B36E6E83C7994999F195803358FE0(__this, L_6, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_12 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_13 = ___0_keys;
 		NullCheck(L_13);
@@ -28305,7 +28305,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
 		return;
 	}
 }
@@ -28318,11 +28318,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_ReCreateDictionary_m
 	KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_0 = (Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m8F3227398FE5CED2E6FAFDA77370ED8F5E111D9B(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_1 = __this->___dict;
 		NullCheck(L_1);
 		Enumerator_tDC09FF82AE0AD37F6D9834390EFD0FFF260769C6 L_2;
@@ -28347,11 +28347,11 @@ FINALLY_003b:
 
 IL_0014_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				KeyValuePair_2_t7703DCDBB5D75EC13540264633BE7252D25C355B L_3;
 				L_3 = Enumerator_get_Current_mE054C780D22131D7C85FCD0A10B1748096394798_inline((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 78));
 				V_2 = L_3;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
 				Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_4 = V_0;
 				RuntimeObject* L_5;
 				L_5 = KeyValuePair_2_get_Key_m0C2DDDE60D49ED013137746A09CF2AA9ED5C6FFA_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -28363,7 +28363,7 @@ IL_0014_1:
 
 IL_0030_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				bool L_7;
 				L_7 = Enumerator_MoveNext_m41E925E1E653223FC8325A4EB0D55DF951C885C7((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 80));
 				if (L_7)
@@ -28383,11 +28383,11 @@ IL_0030_1:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
 		Dictionary_2_tA847D318FF3DA3E0F3E23572057ADA66A1AD0555* L_8 = V_0;
 		__this->___dict = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_8);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
 		return;
 	}
 }
@@ -28403,19 +28403,19 @@ IL_0049:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mA9EF2420395F5B79369F6909308A88265C069615_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		return;
 	}
 }
@@ -28423,30 +28423,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mA9EF2420395F5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC95ADD816B41ABFBBEA4976A096A6B929C31C4FB_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		RuntimeObject* L_2 = ___0_comparer;
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)))(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_4 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		return;
 	}
 }
@@ -28454,31 +28454,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC95ADD816B41A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m8301FFF45A88BEF39ACC8413C68E2A7D85445805_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_2 = ___0_capacity;
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_4 = ___0_capacity;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(L_5, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		return;
 	}
 }
@@ -28486,32 +28486,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m8301FFF45A88B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9EB3A6045CEE7FD06040DCDDE1A3B6747AF93768_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, int32_t ___0_capacity, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_2 = ___0_capacity;
 		RuntimeObject* L_3 = ___1_comparer;
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_4 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, int32_t, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(L_4, L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_5 = ___0_capacity;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_6 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(L_6, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		return;
 	}
 }
@@ -28519,19 +28519,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m9EB3A6045CEE7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m40D8CD958062CDF13206A0561900AB5D85B61A17_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* L_2 = ___0_other;
 		NullCheck(L_2);
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = L_2->___dict;
@@ -28539,7 +28539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m40D8CD958062C
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)))(L_4, (RuntimeObject*)L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* L_5 = ___0_other;
 		NullCheck(L_5);
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_6 = L_5->___order;
@@ -28547,7 +28547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m40D8CD958062C
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 12)))(L_7, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
 		__this->___order = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		return;
 	}
 }
@@ -28555,7 +28555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m40D8CD958062C
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_tC492596681BD51AB34FC76FA76C15C9B3FFB7B40* DictionaryOrdered_2_get_Values_m7817691F012BCF9E7EB9477F8794296A8FF33BE7_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_tC492596681BD51AB34FC76FA76C15C9B3FFB7B40* L_1;
@@ -28567,7 +28567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_tC492596681BD51AB34FC76FA76C1
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_tB792ACBAE0B99278B0B7B0F7440B4788E98F0D55* DictionaryOrdered_2_get_Keys_mB44912D5C901F3EE37F0B1E181F1D9EEC2C59E86_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_tB792ACBAE0B99278B0B7B0F7440B4788E98F0D55* L_1;
@@ -28579,7 +28579,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_tB792ACBAE0B99278B0B7B0F7440B47
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Values_mD895368E90C7C717F4C9F7BD17504C32472B5372_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_tC492596681BD51AB34FC76FA76C15C9B3FFB7B40* L_1;
@@ -28591,7 +28591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Keys_m861C347B1617A0C674A6B96B5AE3144BEF3CD22B_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_tB792ACBAE0B99278B0B7B0F7440B4788E98F0D55* L_1;
@@ -28603,7 +28603,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_m7806216BBEC861B1BE2BC600C7BC1EA474824DF8_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -28615,7 +28615,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_m780621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Comparer_m9E87BD02D624337974DD40B7E85E7504D6E26A81_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -28631,7 +28631,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_get_Item_m34E3312649
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -28648,7 +28648,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mA6DF088773
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? ___1_value : &___1_value), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
@@ -28665,7 +28665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_get_Item_mE5BFD8945E
 	const Il2CppFullySharedGenericAny L_3 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -28685,7 +28685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mB0CE27634A
 	const Il2CppFullySharedGenericAny L_3 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -28703,7 +28703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_G
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -28718,7 +28718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_G
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_value : &___1_value), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
@@ -28733,7 +28733,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_GetKeyByNum_m7A117A1
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -28748,7 +28748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_m9FED57F
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_val : &___1_val), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
@@ -28763,7 +28763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_m738EAAE
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		Il2CppFullySharedGenericAny* L_2 = ___1_value;
@@ -28782,18 +28782,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mC02A24E56C51262
 	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? ___1_value : &___1_value), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_3);
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 31)), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
 		return;
 	}
 }
@@ -28806,18 +28806,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mF649A66A8688D54
 	const uint32_t SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24));
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 33)), il2cpp_rgctx_method(method->klass->rgctx_data, 33), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)___0_kvp, (Il2CppFullySharedGenericAny*)L_1);
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 35)), il2cpp_rgctx_method(method->klass->rgctx_data, 35), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)___0_kvp, (Il2CppFullySharedGenericAny*)L_2);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 33)), il2cpp_rgctx_method(method->klass->rgctx_data, 33), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)___0_kvp, (Il2CppFullySharedGenericAny*)L_4);
 		NullCheck(L_3);
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 31)), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
 		return;
 	}
 }
@@ -28832,19 +28832,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mE54F3E7520470E8
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	memset(V_0, 0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_initobj((Il2CppFullySharedGenericAny*)V_0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		il2cpp_codegen_memcpy(L_2, V_0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_3);
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 31)), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
 		return;
 	}
 }
@@ -28858,7 +28858,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mD89B052B6F41
 	const Il2CppFullySharedGenericAny L_7 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -28870,24 +28870,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mD89B052B6F41
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = __this->___dict;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? ___1_value : &___1_value), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_3);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_5: *(void**)L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_6 = __this->___order;
 		il2cpp_codegen_memcpy(L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_6);
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 31)), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_6, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_7: *(void**)L_7));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
 		return (bool)1;
 	}
 }
@@ -28900,19 +28900,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m5CECFF7E963E
 	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_key : &___1_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? ___2_value : &___2_value), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_key : &___1_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_3);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 37)), il2cpp_rgctx_method(method->klass->rgctx_data, 37), L_3, L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_5: *(void**)L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
 		return;
 	}
 }
@@ -28927,20 +28927,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m83CECBEAC2E8
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	memset(V_0, 0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_key : &___1_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		il2cpp_codegen_initobj((Il2CppFullySharedGenericAny*)V_0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		il2cpp_codegen_memcpy(L_2, V_0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_0);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_1: *(void**)L_1), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_2: *(void**)L_2));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		il2cpp_codegen_memcpy(L_5, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___1_key : &___1_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_3);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 37)), il2cpp_rgctx_method(method->klass->rgctx_data, 37), L_3, L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_5: *(void**)L_5));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
 		return;
 	}
 }
@@ -28950,7 +28950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_mD0A61E03
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -28963,15 +28963,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_mD0A61E03
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Clear_m117CBD18116C78EB0514329F5B65089FA7891365_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck(L_0);
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 39)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = __this->___order;
 		NullCheck(L_1);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 40)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
 		return;
 	}
 }
@@ -28984,7 +28984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m1E456E068331
 	const Il2CppFullySharedGenericAny L_8 = L_1;
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -28996,20 +28996,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m1E456E068331
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		il2cpp_codegen_memcpy(L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_3);
 		int32_t L_5;
 		L_5 = InvokerFuncInvoker1< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 38)), il2cpp_rgctx_method(method->klass->rgctx_data, 38), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -29017,24 +29017,24 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
 		return (bool)0;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_7 = __this->___dict;
 		il2cpp_codegen_memcpy(L_8, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = InvokerFuncInvoker1< bool, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 41)), il2cpp_rgctx_method(method->klass->rgctx_data, 41), L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_8: *(void**)L_8));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 42)))(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
 		return (bool)1;
 	}
 }
@@ -29048,7 +29048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m097398C82739
 	const KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669 L_1 = alloca(SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, ___0_kvp, SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 		NullCheck((RuntimeObject*)L_0);
@@ -29060,20 +29060,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m097398C82739
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 33)), il2cpp_rgctx_method(method->klass->rgctx_data, 33), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)___0_kvp, (Il2CppFullySharedGenericAny*)L_4);
 		NullCheck(L_3);
 		int32_t L_5;
 		L_5 = InvokerFuncInvoker1< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 38)), il2cpp_rgctx_method(method->klass->rgctx_data, 38), L_3, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_4: *(void**)L_4));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -29081,24 +29081,24 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_7 = __this->___dict;
 		InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 33)), il2cpp_rgctx_method(method->klass->rgctx_data, 33), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)___0_kvp, (Il2CppFullySharedGenericAny*)L_8);
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = InvokerFuncInvoker1< bool, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 41)), il2cpp_rgctx_method(method->klass->rgctx_data, 41), L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_8: *(void**)L_8));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 42)))(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
 		return (bool)1;
 	}
 }
@@ -29108,7 +29108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m5545838CBA
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_3 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = __this->___order;
 		int32_t L_2 = ___0_index;
@@ -29117,12 +29117,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m5545838CBA
 		NullCheck(L_0);
 		bool L_4;
 		L_4 = InvokerFuncInvoker1< bool, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 41)), il2cpp_rgctx_method(method->klass->rgctx_data, 41), L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_3: *(void**)L_3));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = __this->___order;
 		int32_t L_6 = ___0_index;
 		NullCheck(L_5);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 42)))(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
 		return;
 	}
 }
@@ -29136,13 +29136,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_mB2F3C2F23C9A
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	memset(V_0, 0, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		int32_t L_1 = ___0_n1;
 		NullCheck(L_0);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 26)), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_0, L_1, (Il2CppFullySharedGenericAny*)L_2);
 		il2cpp_codegen_memcpy(V_0, L_2, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = __this->___order;
 		int32_t L_4 = ___0_n1;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = __this->___order;
@@ -29151,13 +29151,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_mB2F3C2F23C9A
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 26)), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_5, L_6, (Il2CppFullySharedGenericAny*)L_7);
 		NullCheck(L_3);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 27)), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_3, L_4, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_7: *(void**)L_7));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_8 = __this->___order;
 		int32_t L_9 = ___1_n2;
 		il2cpp_codegen_memcpy(L_10, V_0, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_8);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 27)), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_8, L_9, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_10: *(void**)L_10));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
 		return;
 	}
 }
@@ -29167,7 +29167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_m11F93E2
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -29182,7 +29182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_m283AC
 	const uint32_t SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? ___0_value : &___0_value), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_0);
@@ -29197,7 +29197,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m94F8CC1095
 	const uint32_t SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22));
 	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? ___0_key : &___0_key), SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_0);
@@ -29212,7 +29212,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_m44F05529E4
 	const uint32_t SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 32));
 	const KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669 L_1 = alloca(SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		il2cpp_codegen_memcpy(L_1, ___0_kvp, SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 		NullCheck((RuntimeObject*)L_0);
@@ -29240,7 +29240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mD5AD5ADEC2F0
 	memset(V_2, 0, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
 		RuntimeArray* L_0 = ___0_array;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -29277,7 +29277,7 @@ IL_0024:
 IL_002a:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_10 = ___1_index;
 		V_1 = L_10;
 		goto IL_0060;
@@ -29285,14 +29285,14 @@ IL_002a:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_11 = __this->___order;
 		int32_t L_12 = V_1;
 		int32_t L_13 = ___1_index;
 		NullCheck(L_11);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 26)), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_11, ((int32_t)il2cpp_codegen_subtract(L_12, L_13)), (Il2CppFullySharedGenericAny*)L_14);
 		il2cpp_codegen_memcpy(V_2, L_14, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
 		RuntimeArray* L_15 = ___0_array;
 		il2cpp_codegen_memcpy(L_16, V_2, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_17 = __this->___dict;
@@ -29305,14 +29305,14 @@ IL_002f:
 		int32_t L_24 = V_1;
 		NullCheck(L_15);
 		Array_SetValue_mE9507B366ED84E91E92BF32649D36916F96C67B8(L_15, L_23, L_24, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_25 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_0060:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_26 = V_1;
 		int32_t L_27 = V_0;
 		if ((((int32_t)L_26) < ((int32_t)L_27)))
@@ -29321,7 +29321,7 @@ IL_0060:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
 		return;
 	}
 }
@@ -29329,7 +29329,7 @@ IL_0060:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mF2C514DDDCA766E9A9F1E10E01DB369B79A47FA9_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, KeyValuePair_2U5BU5D_t885F2E060B0261B18E97D336746D53BA61338F57* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
 		KeyValuePair_2U5BU5D_t885F2E060B0261B18E97D336746D53BA61338F57* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		((  void (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, RuntimeArray*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 48)))(__this, (RuntimeArray*)L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 48));
@@ -29340,7 +29340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mF2C514DDDCA7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_m6493EBC7D5355B3FFF54AAC9415960E2CE8CEAB5_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		int32_t L_2 = ___1_index;
@@ -29359,7 +29359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_System_Collections_I
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -29377,7 +29377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		RuntimeObject* L_1;
@@ -29389,7 +29389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_get_IsReadOnly_m57B4436CD42857D4B23B2FE2B06FD47B0E4C7773_gshared (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -29442,7 +29442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 	const uint32_t SizeOf_Enumerator_t990FDADBC8792B17AD13FAA350B81E1D0B55E32B = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 59));
 	const Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF L_1 = alloca(SizeOf_Enumerator_t990FDADBC8792B17AD13FAA350B81E1D0B55E32B);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		NullCheck(L_0);
 		InvokerActionInvoker1< Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 58)), il2cpp_rgctx_method(method->klass->rgctx_data, 58), L_0, (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)L_1);
@@ -29459,19 +29459,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC9918149966EA
 	const Il2CppFullySharedGenericAny L_15 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___0_keys;
 		NullCheck(L_2);
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___1_values;
@@ -29482,7 +29482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC9918149966EA
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6D33135C3EC05838E465E33E39028194B0C245B9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
@@ -29490,21 +29490,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC9918149966EA
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_keys;
 		NullCheck(L_5);
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_6 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(L_6, ((int32_t)(((RuntimeArray*)L_5)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		V_0 = 0;
 		goto IL_005e;
 	}
 
 IL_0041:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_7 = __this->___dict;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = ___0_keys;
 		int32_t L_9 = V_0;
@@ -29518,14 +29518,14 @@ IL_0041:
 		il2cpp_codegen_memcpy(L_15, (L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_7);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_11: *(void**)L_11), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_15: *(void**)L_15));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_17 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_18 = ___0_keys;
 		NullCheck(L_18);
@@ -29535,19 +29535,19 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_19 = ___0_keys;
 		NullCheck(L_19);
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_20 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(L_20, ((int32_t)(((RuntimeArray*)L_19)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_20);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_21 = __this->___order;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_22 = ___0_keys;
 		NullCheck(L_21);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 62)))(L_21, (RuntimeObject*)L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
 		return;
 	}
 }
@@ -29562,47 +29562,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m799354BD38AB8
 	Il2CppFullySharedGenericAny V_1 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	memset(V_1, 0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_1 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___0_keys;
 		NullCheck(L_2);
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_3 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(L_3, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = ___0_keys;
 		NullCheck(L_4);
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(L_5, ((int32_t)(((RuntimeArray*)L_4)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = ___0_keys;
 		NullCheck(L_6);
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_7 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(L_7, ((int32_t)(((RuntimeArray*)L_6)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		V_0 = 0;
 		goto IL_0069;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_8 = __this->___dict;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = ___0_keys;
 		int32_t L_10 = V_0;
@@ -29613,14 +29613,14 @@ IL_004a:
 		il2cpp_codegen_memcpy(L_13, V_1, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		NullCheck(L_8);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 30)), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_8, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_12: *(void**)L_12), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_13: *(void**)L_13));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_14 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0069:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_15 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_16 = ___0_keys;
 		NullCheck(L_16);
@@ -29630,19 +29630,19 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_17 = ___0_keys;
 		NullCheck(L_17);
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_18 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(L_18, ((int32_t)(((RuntimeArray*)L_17)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_18);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_19 = __this->___order;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_20 = ___0_keys;
 		NullCheck(L_19);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 62)))(L_19, (RuntimeObject*)L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
 		return;
 	}
 }
@@ -29665,7 +29665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_TakeMatchingValuesFr
 	Il2CppFullySharedGenericAny V_2 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	memset(V_2, 0, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = __this->___order;
 		NullCheck(L_0);
 		InvokerActionInvoker1< Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 58)), il2cpp_rgctx_method(method->klass->rgctx_data, 58), L_0, (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)L_1);
@@ -29689,10 +29689,10 @@ FINALLY_003e:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 63)), il2cpp_rgctx_method(method->klass->rgctx_data, 63), (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)V_0, (Il2CppFullySharedGenericAny*)L_3);
 				il2cpp_codegen_memcpy(V_1, L_3, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
 				DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16* L_4 = ___0_src;
 				NullCheck(L_4);
 				Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_5 = L_4->___dict;
@@ -29706,7 +29706,7 @@ IL_000e_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
 				Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_8 = __this->___dict;
 				il2cpp_codegen_memcpy(L_9, V_1, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 				il2cpp_codegen_memcpy(L_10, V_2, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
@@ -29716,7 +29716,7 @@ IL_000e_1:
 
 IL_0033_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				bool L_11;
 				L_11 = ((  bool (*) (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 65)))((Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)V_0, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
 				if (L_11)
@@ -29736,7 +29736,7 @@ IL_0033_1:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
 		return;
 	}
 }
@@ -29756,41 +29756,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tB667F458E411EBBF52B5BE4831D287C
 	Il2CppFullySharedGenericAny V_4 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	memset(V_4, 0, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
 		int32_t L_0;
 		L_0 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
 		int32_t L_1;
 		L_1 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 68), (uint32_t)L_1);
 		V_1 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
 		int32_t L_3;
 		L_3 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 69), (uint32_t)L_3);
 		V_2 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		V_3 = 0;
 		goto IL_0052;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = __this->___order;
 		int32_t L_6 = V_3;
 		NullCheck(L_5);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 26)), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_5, L_6, (Il2CppFullySharedGenericAny*)L_7);
 		il2cpp_codegen_memcpy(V_4, L_7, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = V_1;
 		int32_t L_9 = V_3;
 		il2cpp_codegen_memcpy(L_10, V_4, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		NullCheck(L_8);
 		il2cpp_codegen_memcpy((L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)), L_10, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->klass->rgctx_data, 22), (void**)(L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)), (void*)L_10);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_11 = V_2;
 		int32_t L_12 = V_3;
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_13 = __this->___dict;
@@ -29800,14 +29800,14 @@ IL_0023:
 		NullCheck(L_11);
 		il2cpp_codegen_memcpy((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_12)), L_15, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->klass->rgctx_data, 24), (void**)(L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_12)), (void*)L_15);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -29816,7 +29816,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_19 = V_1;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_20 = V_2;
 		ValueTuple_2_tB667F458E411EBBF52B5BE4831D287CA1218E4E9 L_21;
@@ -29839,11 +29839,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_m37D1CE6CE
 	Il2CppFullySharedGenericAny V_2 = alloca(SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	memset(V_2, 0, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
 		int32_t L_0;
 		L_0 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_1 = ___0_keys;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = *((__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**)L_1);
 		NullCheck(L_2);
@@ -29854,7 +29854,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_m37D1CE6CE
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_4 = ___0_keys;
 		int32_t L_5;
 		L_5 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -29865,7 +29865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_m37D1CE6CE
 
 IL_001b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_7 = ___1_vals;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = *((__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**)L_7);
 		NullCheck(L_8);
@@ -29876,7 +29876,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_10 = ___1_vals;
 		int32_t L_11;
 		L_11 = ((  int32_t (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 67)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -29887,20 +29887,20 @@ IL_001b:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_13 = __this->___order;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 26)), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_13, L_14, (Il2CppFullySharedGenericAny*)L_15);
 		il2cpp_codegen_memcpy(V_2, L_15, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_16 = ___0_keys;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_17 = *((__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**)L_16);
 		int32_t L_18 = V_1;
@@ -29908,7 +29908,7 @@ IL_0033:
 		NullCheck(L_17);
 		il2cpp_codegen_memcpy((L_17)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_18)), L_19, SizeOf_TKey_t89A77EE11856CF71B53BA97C935721D874C49DFA);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->klass->rgctx_data, 22), (void**)(L_17)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_18)), (void*)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_20 = ___1_vals;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_21 = *((__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**)L_20);
 		int32_t L_22 = V_1;
@@ -29919,14 +29919,14 @@ IL_0033:
 		NullCheck(L_21);
 		il2cpp_codegen_memcpy((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22)), L_25, SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->klass->rgctx_data, 24), (void**)(L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22)), (void*)L_25);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_26 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0061:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_27 = V_1;
 		int32_t L_28 = V_0;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -29935,7 +29935,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
 		return;
 	}
 }
@@ -29948,7 +29948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mC1789FC
 	const Il2CppFullySharedGenericAny L_10 = alloca(SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_keys;
 		NullCheck(L_0);
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___1_values;
@@ -29959,7 +29959,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mC1789FC
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral65021EF4563F14D4BA8419FCA0C879B4FB56FA7B)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, method);
@@ -29967,16 +29967,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mC1789FC
 
 IL_0013:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
 		((  void (*) (DictionaryOrdered_2_t7C84B902574135328CDB94DBC28F4AAB631D8C16*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 74)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		V_0 = 0;
 		goto IL_0035;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_keys;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
@@ -29988,14 +29988,14 @@ IL_001d:
 		int32_t L_9 = L_8;
 		il2cpp_codegen_memcpy(L_10, (L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)), SizeOf_TValue_t316759D1F631EC0E8772EC507AB53522AB0218EE);
 		InvokerActionInvoker2< Il2CppFullySharedGenericAny, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 75)), il2cpp_rgctx_method(method->klass->rgctx_data, 75), __this, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 22)) ? L_6: *(void**)L_6), (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 24)) ? L_10: *(void**)L_10));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_12 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_13 = ___0_keys;
 		NullCheck(L_13);
@@ -30005,7 +30005,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
 		return;
 	}
 }
@@ -30027,11 +30027,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_ReCreateDictionary_m
 	KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669 V_2 = alloca(SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 	memset(V_2, 0, SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_0 = (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		((  void (*) (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 1)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_1 = __this->___dict;
 		NullCheck(L_1);
 		InvokerActionInvoker1< Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 76)), il2cpp_rgctx_method(method->klass->rgctx_data, 76), L_1, (Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1*)L_2);
@@ -30055,10 +30055,10 @@ FINALLY_003b:
 
 IL_0014_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				InvokerActionInvoker1< KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 78)), il2cpp_rgctx_method(method->klass->rgctx_data, 78), (Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1*)V_1, (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)L_4);
 				il2cpp_codegen_memcpy(V_2, L_4, SizeOf_KeyValuePair_2_tB49769EE1C4D5330483F607CF31A0713CD325C12);
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
 				Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_5 = V_0;
 				InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 33)), il2cpp_rgctx_method(method->klass->rgctx_data, 33), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)V_2, (Il2CppFullySharedGenericAny*)L_6);
 				InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 35)), il2cpp_rgctx_method(method->klass->rgctx_data, 35), (KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669*)V_2, (Il2CppFullySharedGenericAny*)L_7);
@@ -30068,7 +30068,7 @@ IL_0014_1:
 
 IL_0030_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				bool L_8;
 				L_8 = ((  bool (*) (Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 80)))((Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1*)V_1, il2cpp_rgctx_method(method->klass->rgctx_data, 80));
 				if (L_8)
@@ -30088,11 +30088,11 @@ IL_0030_1:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
 		Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* L_9 = V_0;
 		__this->___dict = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_9);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
 		return;
 	}
 }
@@ -30108,19 +30108,19 @@ IL_0049:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE90FCD25CEBEE417773C00EBFE54104826317693_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:18>
 		return;
 	}
 }
@@ -30128,30 +30128,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mE90FCD25CEBEE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m7AA73B181015E0AB9952FCD257380EDBEEAB3CA1_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		RuntimeObject* L_2 = ___0_comparer;
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_3 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_mF5DC6AB71D01C8697D4D250A2E32D1C01DD3D4D6(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_4 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:19>
 		return;
 	}
 }
@@ -30159,31 +30159,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m7AA73B181015E
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m0A9DD43AD13A5BA1FBABAF852950CFDD91514994_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_2 = ___0_capacity;
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_3 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m08EB6C3A1418AF8E88339531D92490039A1DCB0A(L_3, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		int32_t L_4 = ___0_capacity;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_5 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mCB305F8FAE1D82DE2B312D275962D85D6E0A873C(L_5, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:20>
 		return;
 	}
 }
@@ -30191,32 +30191,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m0A9DD43AD13A5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m53D54FF7E25606FF7E4ED062B4F462CD2ED0BF61_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_capacity, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_2 = ___0_capacity;
 		RuntimeObject* L_3 = ___1_comparer;
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_4 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m74878AC461C5EDFFC983095ED8FD80B76301F036(L_4, L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		int32_t L_5 = ___0_capacity;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_6 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mCB305F8FAE1D82DE2B312D275962D85D6E0A873C(L_6, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:21>
 		return;
 	}
 }
@@ -30224,19 +30224,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m53D54FF7E2560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m24FC9B8EB5B111117C30EFFA9C140B64FD75C707_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* L_2 = ___0_other;
 		NullCheck(L_2);
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_3 = L_2->___dict;
@@ -30244,7 +30244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m24FC9B8EB5B11
 		Dictionary_2__ctor_m78064AB520E7FD4F8FCBAC21C9388A5F6333BC45(L_4, (RuntimeObject*)L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		__this->___dict = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_4);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* L_5 = ___0_other;
 		NullCheck(L_5);
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_6 = L_5->___order;
@@ -30252,7 +30252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m24FC9B8EB5B11
 		List_1__ctor_mA12A5C84EBFAB9B6A5003B8A31BBADC1B43A58E3(L_7, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
 		__this->___order = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:22>
 		return;
 	}
 }
@@ -30260,7 +30260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m24FC9B8EB5B11
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t9A7530BE783E89D9FDC25E92F42F33C8261E3198* DictionaryOrdered_2_get_Values_m449E9C7DBD49081EFC869BF4075C00391BD29B1F_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:24>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t9A7530BE783E89D9FDC25E92F42F33C8261E3198* L_1;
@@ -30272,7 +30272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t9A7530BE783E89D9FDC25E92F42F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_t71A52A34E5B17074B9CC8558D34E92EE67018B08* DictionaryOrdered_2_get_Keys_mC75AF1A1B095C8D4AB8ED5C128CC42F3DE6B0E40_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:25>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_t71A52A34E5B17074B9CC8558D34E92EE67018B08* L_1;
@@ -30284,7 +30284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyCollection_t71A52A34E5B17074B9CC8558D34E92
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Values_m2949763DCA7A23E996C81383E4850ECB16991F78_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:26>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		ValueCollection_t9A7530BE783E89D9FDC25E92F42F33C8261E3198* L_1;
@@ -30296,7 +30296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IDictionaryU3CTKeyU2CTValueU3E_get_Keys_m37D9FB5C054A137C96C5156D6FDFA710239B2AF3_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:27>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		KeyCollection_t71A52A34E5B17074B9CC8558D34E92EE67018B08* L_1;
@@ -30308,7 +30308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:28>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -30320,7 +30320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_get_Count_mA32D11
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Comparer_m343997CD20746CB58972A2F56782F39DC815E029_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:29>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -30332,7 +30332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Compar
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_mE126359DA9533BBA14568C5620FBF3E8A2B92CBB_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:33>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30345,7 +30345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mD3C906CD3430F6149DF3EDE92F9E13B43EB6A3E3_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:34>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		RuntimeObject* L_2 = ___1_value;
@@ -30358,7 +30358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_mD3C906CD34
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_mD8C3D8EA8B8647370F55DCC62432C0752513BE9E_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:39>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -30375,7 +30375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_get_Item_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m24E7FFF6F3C73AF03D67AC7F60DDD371EC9D66E5_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:40>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = __this->___order;
 		int32_t L_2 = ___0_num;
@@ -30392,7 +30392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_set_Item_m24E7FFF6F3
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_get_Item_mF98A67A6C944A841E3560D79754BFC4058B19E4A_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:45>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -30405,7 +30405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_Generic_IListU3CTKeyU3E_set_Item_m862DAE7F9DA9AFED503A9C6B943A36D3D5E3E7FD_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:46>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_2 = ___1_value;
@@ -30418,7 +30418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_System_Collections_G
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 DictionaryOrdered_2_GetKeyByNum_m864DF7A555CAC1A0AEA6881093A6F46B64AE5791_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:49>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		NullCheck(L_0);
@@ -30431,7 +30431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_m4B1AE857313CF503C62E3831CDE38B0EAC9CE1BE_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_num, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___1_val, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:50>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		int32_t L_1 = ___0_num;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_2 = ___1_val;
@@ -30444,7 +30444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_SetKeyByNum_m4B1AE85
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mEB50FEFA380F21669DF63EC968BE5DA05F37B324_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, RuntimeObject** ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:52>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		RuntimeObject** L_2 = ___1_value;
@@ -30458,18 +30458,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryGetValue_mEB50FEF
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m690406751986ED9EE46E61428C91D2748809A5FB_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:57>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		RuntimeObject* L_2 = ___1_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:58>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_m18EB0EC724D3024FE7914D5704FF104B612B97B7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:59>
 		return;
 	}
 }
@@ -30477,7 +30477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_m690406751986ED9
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mE7781BA9973082D8F29677317D254806B4DC9033_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:63>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1;
 		L_1 = KeyValuePair_2_get_Key_m7B825EE26C3048C8F0A33D5DDD3C011369F9733A_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -30485,13 +30485,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mE7781BA9973082D
 		L_2 = KeyValuePair_2_get_Value_m8142AE6FB0E2CFD06A65907B94FECA0923374DCE_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 35));
 		NullCheck(L_0);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:64>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4;
 		L_4 = KeyValuePair_2_get_Key_m7B825EE26C3048C8F0A33D5DDD3C011369F9733A_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_3);
 		List_1_Add_m18EB0EC724D3024FE7914D5704FF104B612B97B7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:65>
 		return;
 	}
 }
@@ -30500,19 +30500,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mAD6D04181F3D0C0
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:69>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(RuntimeObject*));
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:70>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4 = ___0_key;
 		NullCheck(L_3);
 		List_1_Add_m18EB0EC724D3024FE7914D5704FF104B612B97B7_inline(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:71>
 		return;
 	}
 }
@@ -30520,7 +30520,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Add_mAD6D04181F3D0C0
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mB1486D84FB6894ED910C03C780C8F5BD6FF1A411_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30532,24 +30532,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_TryAdd_mB1486D84FB68
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:75>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:77>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_3 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4 = ___0_key;
 		RuntimeObject* L_5 = ___1_value;
 		NullCheck(L_3);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:78>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_6 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7 = ___0_key;
 		NullCheck(L_6);
 		List_1_Add_m18EB0EC724D3024FE7914D5704FF104B612B97B7_inline(L_6, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 31));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:79>
 		return (bool)1;
 	}
 }
@@ -30557,19 +30557,19 @@ IL_0010:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_mA6B3AC3A4AB35C1B0209C09E1E5EAD700804CD95_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_index, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___1_key, RuntimeObject* ___2_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:84>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___1_key;
 		RuntimeObject* L_2 = ___2_value;
 		NullCheck(L_0);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:85>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m13F47AB852A1FEBF748000AB5BCD4767C5673DFF(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:86>
 		return;
 	}
 }
@@ -30578,20 +30578,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m480BE2B5D396
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:90>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___1_key;
 		il2cpp_codegen_initobj((&V_0), sizeof(RuntimeObject*));
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_0);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_0, L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:91>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		int32_t L_4 = ___0_index;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_5 = ___1_key;
 		NullCheck(L_3);
 		List_1_Insert_m13F47AB852A1FEBF748000AB5BCD4767C5673DFF(L_3, L_4, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 37));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:92>
 		return;
 	}
 }
@@ -30599,7 +30599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Insert_m480BE2B5D396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m19B185F73B8510EA0523810E2291BEDC93E7397D_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:94>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30612,15 +30612,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryOrdered_2_IndexOf_m19B185F7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Clear_mE230904B47FA18B33E00FF2854EC405C38971421_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:98>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck(L_0);
 		Dictionary_2_Clear_m9AA8E3E7F88F862C51F9633C3DD47D1869C9A5C7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:99>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = __this->___order;
 		NullCheck(L_1);
 		List_1_Clear_m8B73C3EA589F259E0EF4A3E50082EBC9643D05F5_inline(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 40));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:100>
 		return;
 	}
 }
@@ -30629,7 +30629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m6A76C942E896
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:104>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30641,20 +30641,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m6A76C942E896
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:105>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:107>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4 = ___0_key;
 		NullCheck(L_3);
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m127E539452B1FF244549737B8A167F5340FD30E8(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:108>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -30662,24 +30662,24 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:109>
 		return (bool)0;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:111>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_7 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_8 = ___0_key;
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_mFFB70651C8FD1252EABC7F14646B4D3C6964D924(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:112>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m37D45ED7ED12019E66CD72A07CB84328E6682081(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:113>
 		return (bool)1;
 	}
 }
@@ -30688,7 +30688,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m4C00D4E2B680
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:118>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -30700,13 +30700,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Remove_m4C00D4E2B680
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:119>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:121>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_4;
 		L_4 = KeyValuePair_2_get_Key_m7B825EE26C3048C8F0A33D5DDD3C011369F9733A_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -30714,7 +30714,7 @@ IL_0010:
 		int32_t L_5;
 		L_5 = List_1_IndexOf_m127E539452B1FF244549737B8A167F5340FD30E8(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 38));
 		V_0 = L_5;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:122>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -30722,25 +30722,25 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:123>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:125>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_7 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_8;
 		L_8 = KeyValuePair_2_get_Key_m7B825EE26C3048C8F0A33D5DDD3C011369F9733A_inline((&___0_kvp), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
 		NullCheck(L_7);
 		bool L_9;
 		L_9 = Dictionary_2_Remove_mFFB70651C8FD1252EABC7F14646B4D3C6964D924(L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:126>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_10 = __this->___order;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m37D45ED7ED12019E66CD72A07CB84328E6682081(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:127>
 		return (bool)1;
 	}
 }
@@ -30748,7 +30748,7 @@ IL_0029:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m04B8FCDC3BBFFBAC41BBCDE9FEB75B5E86C58867_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:132>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = __this->___order;
 		int32_t L_2 = ___0_index;
@@ -30758,12 +30758,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_RemoveAt_m04B8FCDC3B
 		NullCheck(L_0);
 		bool L_4;
 		L_4 = Dictionary_2_Remove_mFFB70651C8FD1252EABC7F14646B4D3C6964D924(L_0, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 41));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:133>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_5 = __this->___order;
 		int32_t L_6 = ___0_index;
 		NullCheck(L_5);
 		List_1_RemoveAt_m37D45ED7ED12019E66CD72A07CB84328E6682081(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:134>
 		return;
 	}
 }
@@ -30773,14 +30773,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m730B975A1981
 	Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:138>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		int32_t L_1 = ___0_n1;
 		NullCheck(L_0);
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_2;
 		L_2 = List_1_get_Item_m07115CA481B2F150CE95DE46EF725C0265C825B5(L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_0 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:139>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_3 = __this->___order;
 		int32_t L_4 = ___0_n1;
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_5 = __this->___order;
@@ -30790,13 +30790,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m730B975A1981
 		L_7 = List_1_get_Item_m07115CA481B2F150CE95DE46EF725C0265C825B5(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		NullCheck(L_3);
 		List_1_set_Item_mA71BFB9537886CCF81E5EFA61981131DF1152DCB(L_3, L_4, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:140>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_8 = __this->___order;
 		int32_t L_9 = ___1_n2;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_10 = V_0;
 		NullCheck(L_8);
 		List_1_set_Item_mA71BFB9537886CCF81E5EFA61981131DF1152DCB(L_8, L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:141>
 		return;
 	}
 }
@@ -30804,7 +30804,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Switch_m730B975A1981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_m8E099142A5220736D60A25633845E5DF4FEE1A92_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:144>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30817,7 +30817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsKey_m8E09914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_mA067B40F483E1FA62B014C1FA3857B9D342F995A_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:145>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		RuntimeObject* L_1 = ___0_value;
 		NullCheck(L_0);
@@ -30830,7 +30830,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_ContainsValue_mA067B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_mF5E82EC9CA7C9E29EF211990197C1050721382C5_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 ___0_key, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:146>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_1 = ___0_key;
 		NullCheck(L_0);
@@ -30843,7 +30843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_mF5E82EC9CA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_Contains_mE5EC62E014CFD56D5EB98BD9EA6A572DFE97185C_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 ___0_kvp, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:147>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 L_1 = ___0_kvp;
 		NullCheck((RuntimeObject*)L_0);
@@ -30861,7 +30861,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_m0EB3B6D43360
 	memset((&V_2), 0, sizeof(V_2));
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:151>
 		RuntimeArray* L_0 = ___0_array;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -30898,7 +30898,7 @@ IL_0024:
 IL_002a:
 	{
 		V_0 = G_B3_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_10 = ___1_index;
 		V_1 = L_10;
 		goto IL_0060;
@@ -30906,7 +30906,7 @@ IL_002a:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:154>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_11 = __this->___order;
 		int32_t L_12 = V_1;
 		int32_t L_13 = ___1_index;
@@ -30914,7 +30914,7 @@ IL_002f:
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_14;
 		L_14 = List_1_get_Item_m07115CA481B2F150CE95DE46EF725C0265C825B5(L_11, ((int32_t)il2cpp_codegen_subtract(L_12, L_13)), il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_14;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:155>
 		RuntimeArray* L_15 = ___0_array;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_16 = V_2;
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_17 = __this->___dict;
@@ -30930,14 +30930,14 @@ IL_002f:
 		int32_t L_23 = V_1;
 		NullCheck(L_15);
 		Array_SetValue_mE9507B366ED84E91E92BF32649D36916F96C67B8(L_15, L_22, L_23, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0060:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:152>
 		int32_t L_25 = V_1;
 		int32_t L_26 = V_0;
 		if ((((int32_t)L_25) < ((int32_t)L_26)))
@@ -30946,7 +30946,7 @@ IL_0060:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:157>
 		return;
 	}
 }
@@ -30954,7 +30954,7 @@ IL_0060:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_m908C9C3B5DAB0E10EA3C981C7793CFB3799B3528_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, KeyValuePair_2U5BU5D_tA03F006C5FAA936BF4FF190060DF7B902EE15EE7* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:159>
 		KeyValuePair_2U5BU5D_tA03F006C5FAA936BF4FF190060DF7B902EE15EE7* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		DictionaryOrdered_2_CopyTo_m0EB3B6D43360914FA6037CF241FA878D2420FFBD(__this, (RuntimeArray*)L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 48));
@@ -30965,7 +30965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_m908C9C3B5DAB
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_CopyTo_mFF9B95DD6E135A3924DE32BDE474D7BB80C2EC1A_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:160>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_1 = ___0_array;
 		int32_t L_2 = ___1_index;
@@ -30984,7 +30984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_System_Collections_I
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:163>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -31002,7 +31002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:164>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		RuntimeObject* L_1;
@@ -31014,7 +31014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DictionaryOrdered_2_get_IsReadOnly_m7F8805AE673209AE0104CF5E60A5DF271CE47E2C_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:165>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = __this->___dict;
 		NullCheck((RuntimeObject*)L_0);
 		bool L_1;
@@ -31067,7 +31067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Col
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DictionaryOrdered_2_System_Collections_Generic_IEnumerableU3CTKeyU3E_GetEnumerator_mD7C4CD37BE42B98503246A919237B423372E4FC4_gshared (DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:177>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_tA2E4747CD0429A6CF5C68567F1AFE7E1A3C40979 L_1;
@@ -31082,19 +31082,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m19677A2A4BFE2
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:182>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:186>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_2 = ___0_keys;
 		NullCheck(L_2);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___1_values;
@@ -31105,7 +31105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m19677A2A4BFE2
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:187>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6D33135C3EC05838E465E33E39028194B0C245B9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
@@ -31113,21 +31113,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_m19677A2A4BFE2
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:189>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_5 = ___0_keys;
 		NullCheck(L_5);
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_6 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m08EB6C3A1418AF8E88339531D92490039A1DCB0A(L_6, ((int32_t)(((RuntimeArray*)L_5)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_6);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		V_0 = 0;
 		goto IL_005e;
 	}
 
 IL_0041:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:191>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_7 = __this->___dict;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_8 = ___0_keys;
 		int32_t L_9 = V_0;
@@ -31141,14 +31141,14 @@ IL_0041:
 		RuntimeObject* L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
 		NullCheck(L_7);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_7, L_11, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:190>
 		int32_t L_17 = V_0;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_18 = ___0_keys;
 		NullCheck(L_18);
@@ -31158,19 +31158,19 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:193>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_19 = ___0_keys;
 		NullCheck(L_19);
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_20 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mCB305F8FAE1D82DE2B312D275962D85D6E0A873C(L_20, ((int32_t)(((RuntimeArray*)L_19)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_20);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:194>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_21 = __this->___order;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_22 = ___0_keys;
 		NullCheck(L_21);
 		List_1_AddRange_m2BB9307593FB308FE1FF8270F41DA08D76C100B5(L_21, (RuntimeObject*)L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:195>
 		return;
 	}
 }
@@ -31180,47 +31180,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2__ctor_mC05731DAD45AA
 	int32_t V_0 = 0;
 	RuntimeObject* V_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:15>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		__this->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_0);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:16>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_1 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mFE351B2D5A1F0C9FBA717BECB37DC574491C3563(L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		__this->___order = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_1);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:198>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:202>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_2 = ___0_keys;
 		NullCheck(L_2);
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_3 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m08EB6C3A1418AF8E88339531D92490039A1DCB0A(L_3, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_3);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:203>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_4 = ___0_keys;
 		NullCheck(L_4);
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_5 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mCB305F8FAE1D82DE2B312D275962D85D6E0A873C(L_5, ((int32_t)(((RuntimeArray*)L_4)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_5);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:205>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_6 = ___0_keys;
 		NullCheck(L_6);
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_7 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m08EB6C3A1418AF8E88339531D92490039A1DCB0A(L_7, ((int32_t)(((RuntimeArray*)L_6)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		__this->___dict = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_7);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		V_0 = 0;
 		goto IL_0069;
 	}
 
 IL_004a:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:207>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_8 = __this->___dict;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_9 = ___0_keys;
 		int32_t L_10 = V_0;
@@ -31231,14 +31231,14 @@ IL_004a:
 		RuntimeObject* L_13 = V_1;
 		NullCheck(L_8);
 		Dictionary_2_Add_mFF6263BE3828B5A90A716EE87A3DE6BB9C500485(L_8, L_12, L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_14 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0069:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:206>
 		int32_t L_15 = V_0;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_16 = ___0_keys;
 		NullCheck(L_16);
@@ -31248,19 +31248,19 @@ IL_0069:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:209>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_17 = ___0_keys;
 		NullCheck(L_17);
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_18 = (List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 3));
 		List_1__ctor_mCB305F8FAE1D82DE2B312D275962D85D6E0A873C(L_18, ((int32_t)(((RuntimeArray*)L_17)->max_length)), il2cpp_rgctx_method(method->klass->rgctx_data, 8));
 		__this->___order = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___order), (void*)L_18);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:210>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_19 = __this->___order;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_20 = ___0_keys;
 		NullCheck(L_19);
 		List_1_AddRange_m2BB9307593FB308FE1FF8270F41DA08D76C100B5(L_19, (RuntimeObject*)L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:211>
 		return;
 	}
 }
@@ -31273,7 +31273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_TakeMatchingValuesFr
 	memset((&V_1), 0, sizeof(V_1));
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_0 = __this->___order;
 		NullCheck(L_0);
 		Enumerator_tA2E4747CD0429A6CF5C68567F1AFE7E1A3C40979 L_1;
@@ -31298,11 +31298,11 @@ FINALLY_003e:
 
 IL_000e_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_2;
 				L_2 = Enumerator_get_Current_m1A0BC8203DADE86C260991F975177F3F915B1D61_inline((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 63));
 				V_1 = L_2;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:219>
 				DictionaryOrdered_2_t9EC1B2D848EDAF73B93571BF5D00F4A821A50F56* L_3 = ___0_src;
 				NullCheck(L_3);
 				Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_4 = L_3->___dict;
@@ -31316,7 +31316,7 @@ IL_000e_1:
 				}
 			}
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:220>
 				Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_7 = __this->___dict;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_8 = V_1;
 				RuntimeObject* L_9 = V_2;
@@ -31326,7 +31326,7 @@ IL_000e_1:
 
 IL_0033_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:217>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mE9C1C44E384DBBAC58C4B3EBD4EBB86B74D6C8E3((&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 65));
 				if (L_10)
@@ -31346,7 +31346,7 @@ IL_0033_1:
 
 IL_004c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:222>
 		return;
 	}
 }
@@ -31360,41 +31360,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_t8F21066A954904507AAC8497FB9A201
 	Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:230>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:231>
 		int32_t L_1;
 		L_1 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_2 = (PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E*)(PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 68), (uint32_t)L_1);
 		V_1 = L_2;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:232>
 		int32_t L_3;
 		L_3 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 69), (uint32_t)L_3);
 		V_2 = L_4;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		V_3 = 0;
 		goto IL_0052;
 	}
 
 IL_0023:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:236>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_5 = __this->___order;
 		int32_t L_6 = V_3;
 		NullCheck(L_5);
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_7;
 		L_7 = List_1_get_Item_m07115CA481B2F150CE95DE46EF725C0265C825B5(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_4 = L_7;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:237>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_8 = V_1;
 		int32_t L_9 = V_3;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_10 = V_4;
 		NullCheck(L_8);
 		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4)L_10);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:238>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = V_2;
 		int32_t L_12 = V_3;
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_13 = __this->___dict;
@@ -31404,14 +31404,14 @@ IL_0023:
 		L_15 = Dictionary_2_get_Item_m76F7D47F698A7D437BF72793119DD515E54F84A1(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_11);
 		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (RuntimeObject*)L_15);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:234>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -31420,7 +31420,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:241>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_19 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = V_2;
 		ValueTuple_2_t8F21066A954904507AAC8497FB9A2017707642EE L_21;
@@ -31437,11 +31437,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mD660FAE2D
 	Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:246>
 		int32_t L_0;
 		L_0 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E** L_1 = ___0_keys;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_2 = *((PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E**)L_1);
 		NullCheck(L_2);
@@ -31452,7 +31452,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mD660FAE2D
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:247>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E** L_4 = ___0_keys;
 		int32_t L_5;
 		L_5 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -31463,7 +31463,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Serialize_mD660FAE2D
 
 IL_001b:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_7 = ___1_vals;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_7);
 		NullCheck(L_8);
@@ -31474,7 +31474,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:248>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_10 = ___1_vals;
 		int32_t L_11;
 		L_11 = DictionaryOrdered_2_get_Count_mA32D110C1EF6CD2F8E80838D8E0D91234073577D(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
@@ -31485,28 +31485,28 @@ IL_001b:
 
 IL_002f:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_0033:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:252>
 		List_1_tE84F960ECA5E7390B4A8B3F6196E57EF82CD9062* L_13 = __this->___order;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_15;
 		L_15 = List_1_get_Item_m07115CA481B2F150CE95DE46EF725C0265C825B5(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
 		V_2 = L_15;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:253>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E** L_16 = ___0_keys;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_17 = *((PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E**)L_16);
 		int32_t L_18 = V_1;
 		Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_19 = V_2;
 		NullCheck(L_17);
 		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4)L_19);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:254>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** L_20 = ___1_vals;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_21 = *((ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918**)L_20);
 		int32_t L_22 = V_1;
@@ -31517,14 +31517,14 @@ IL_0033:
 		L_25 = Dictionary_2_get_Item_m76F7D47F698A7D437BF72793119DD515E54F84A1(L_23, L_24, il2cpp_rgctx_method(method->klass->rgctx_data, 23));
 		NullCheck(L_21);
 		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (RuntimeObject*)L_25);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_26 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0061:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:250>
 		int32_t L_27 = V_1;
 		int32_t L_28 = V_0;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -31533,7 +31533,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:256>
 		return;
 	}
 }
@@ -31542,7 +31542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mB3084B6
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:260>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_0 = ___0_keys;
 		NullCheck(L_0);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_values;
@@ -31553,7 +31553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mB3084B6
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:261>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral65021EF4563F14D4BA8419FCA0C879B4FB56FA7B)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, method);
@@ -31561,16 +31561,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_Deserialize_mB3084B6
 
 IL_0013:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:263>
 		DictionaryOrdered_2_Clear_mE230904B47FA18B33E00FF2854EC405C38971421(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		V_0 = 0;
 		goto IL_0035;
 	}
 
 IL_001d:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:266>
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_3 = ___0_keys;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
@@ -31582,14 +31582,14 @@ IL_001d:
 		int32_t L_9 = L_8;
 		RuntimeObject* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
 		DictionaryOrdered_2_Add_m690406751986ED9EE46E61428C91D2748809A5FB(__this, L_6, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0035:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:265>
 		int32_t L_12 = V_0;
 		PrototypeU5BU5D_t97721FCFC30DE6E7086BD20C7A6097D4A0A4139E* L_13 = ___0_keys;
 		NullCheck(L_13);
@@ -31599,7 +31599,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:267>
 		return;
 	}
 }
@@ -31612,11 +31612,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryOrdered_2_ReCreateDictionary_m
 	KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:273>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_0 = (Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
 		Dictionary_2__ctor_m44D541F65DB0298F4926F09E003EE50FDFFD45E7(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
 		V_0 = L_0;
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_1 = __this->___dict;
 		NullCheck(L_1);
 		Enumerator_tD7F9978995E820B00DA3B6427FDD6DB43E672C87 L_2;
@@ -31641,11 +31641,11 @@ FINALLY_003b:
 
 IL_0014_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				KeyValuePair_2_t04BC52A46C920CBC9D68786001B0DD410820D7F3 L_3;
 				L_3 = Enumerator_get_Current_mE478A3D828DA4A00F9F6F4DFDCA5BF72FEF5A3A0_inline((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 78));
 				V_2 = L_3;
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:275>
 				Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_4 = V_0;
 				Prototype_tC4E3E1070B3E3AAE88617FFB148E8DC23498C7D4 L_5;
 				L_5 = KeyValuePair_2_get_Key_m7B825EE26C3048C8F0A33D5DDD3C011369F9733A_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 33));
@@ -31657,7 +31657,7 @@ IL_0014_1:
 
 IL_0030_1:
 			{
-				//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
+				//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:274>
 				bool L_7;
 				L_7 = Enumerator_MoveNext_mBDA64E5A38933989299D2DCFE95DAE5EC4AE2D97((&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 80));
 				if (L_7)
@@ -31677,11 +31677,11 @@ IL_0030_1:
 
 IL_0049:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:276>
 		Dictionary_2_tFD8036FBF2E44ABE612F0F406D37CD4C7D09F930* L_8 = V_0;
 		__this->___dict = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___dict), (void*)L_8);
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/OrderedDict.cs:277>
 		return;
 	}
 }

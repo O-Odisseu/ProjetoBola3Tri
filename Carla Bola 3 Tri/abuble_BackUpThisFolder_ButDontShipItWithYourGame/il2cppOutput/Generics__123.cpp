@@ -21622,11 +21622,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeConverter_2_Invoke_m22213A88AF14CB4C
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeDict_1_Clear_m967006DC0F64F9449856E3B1E671ACB92F6D462D_gshared (TypeDict_1_t1F895F9AFC91FD9DFFF27EE6951647CA5ACD9CD9* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:87>
 		Dictionary_2_t559DD9109DAD1A0403168C6790CA496A7521FD71* L_0 = __this->___dict;
 		NullCheck(L_0);
 		((  void (*) (Dictionary_2_t559DD9109DAD1A0403168C6790CA496A7521FD71*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:87>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:87>
 		return;
 	}
 }
@@ -21634,7 +21634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeDict_1_Clear_m967006DC0F64F9449856E3
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeDict_1__ctor_mC5E497F8A526C509E585AE409528A7D66708167A_gshared (TypeDict_1_t1F895F9AFC91FD9DFFF27EE6951647CA5ACD9CD9* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:60>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/TypeDict.cs:60>
 		Dictionary_2_t559DD9109DAD1A0403168C6790CA496A7521FD71* L_0 = (Dictionary_2_t559DD9109DAD1A0403168C6790CA496A7521FD71*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 1));
 		((  void (*) (Dictionary_2_t559DD9109DAD1A0403168C6790CA496A7521FD71*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)))(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		__this->___dict = L_0;

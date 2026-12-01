@@ -15537,7 +15537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_m3A3456DD87A045
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:757>
 		WeakReference_1_tED795563AD26F795CED3BBCD488AB1694E385BCE* L_0 = ___0_wr2;
 		NullCheck(L_0);
 		bool L_1;
@@ -15548,13 +15548,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_m3A3456DD87A045
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:757>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:757>
 		return (bool)0;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:758>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:758>
 		RuntimeObject* L_2 = ___1_t1;
 		RuntimeObject* L_3 = V_0;
 		return (bool)((((RuntimeObject*)(RuntimeObject*)L_2) == ((RuntimeObject*)(RuntimeObject*)L_3))? 1 : 0);
@@ -15565,7 +15565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_mA09E25A6E0D75F
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:764>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:764>
 		WeakReference_1_tED795563AD26F795CED3BBCD488AB1694E385BCE* L_0 = ___1_wr2;
 		NullCheck(L_0);
 		bool L_1;
@@ -15576,13 +15576,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_mA09E25A6E0D75F
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:764>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:764>
 		return (bool)0;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:765>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:765>
 		RuntimeObject* L_2 = ___0_t1;
 		RuntimeObject* L_3 = V_0;
 		return (bool)((((RuntimeObject*)(RuntimeObject*)L_2) == ((RuntimeObject*)(RuntimeObject*)L_3))? 1 : 0);
@@ -15594,7 +15594,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_m0B59692CC7ABE3
 	RuntimeObject* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:770>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:770>
 		WeakReference_1_tED795563AD26F795CED3BBCD488AB1694E385BCE* L_0 = ___0_wr1;
 		NullCheck(L_0);
 		bool L_1;
@@ -15605,13 +15605,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WeakRefComparer_1_Equals_m0B59692CC7ABE3
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:770>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:770>
 		return (bool)0;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:771>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:771>
 		WeakReference_1_tED795563AD26F795CED3BBCD488AB1694E385BCE* L_2 = ___1_wr2;
 		NullCheck(L_2);
 		bool L_3;
@@ -15622,13 +15622,13 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:771>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:771>
 		return (bool)0;
 	}
 
 IL_0018:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:772>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:772>
 		RuntimeObject* L_4 = V_0;
 		RuntimeObject* L_5 = V_1;
 		return (bool)((((RuntimeObject*)(RuntimeObject*)L_4) == ((RuntimeObject*)(RuntimeObject*)L_5))? 1 : 0);
@@ -15639,7 +15639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WeakRefComparer_1_GetHashCode_mEBBAB9
 {
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:777>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:777>
 		WeakReference_1_tED795563AD26F795CED3BBCD488AB1694E385BCE* L_0 = ___0_obj;
 		NullCheck(L_0);
 		bool L_1;
@@ -15650,13 +15650,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WeakRefComparer_1_GetHashCode_mEBBAB9
 		}
 	}
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:777>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:777>
 		return 0;
 	}
 
 IL_000c:
 	{
-		//<source_info:D:/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:778>
+		//<source_info:C:/Users/IFPR/Documents/GitHub/ProjetoBola3Tri/Carla Bola 3 Tri/Assets/Imported Assets/MapMagic/Tools/Extensions/Extensions.cs:778>
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_2);
 		int32_t L_3;

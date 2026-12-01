@@ -172,6 +172,14 @@
             "icon": null
           },
           {
+            "name": "FlareLayer",
+            "scenes": [
+              "Assets/Scenes/Prototype 1.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "GameManager",
             "scenes": [],
             "dependencyType": 1,
@@ -985,14 +993,6 @@
             "icon": null
           },
           {
-            "name": "CapsuleCollider",
-            "scenes": [
-              "Assets/Scenes/Prototype 1.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
             "name": "CharacterController",
             "scenes": [
               "Assets/Scenes/Prototype 1.unity"
@@ -1004,6 +1004,14 @@
             "name": "Collider",
             "scenes": [],
             "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "MeshCollider",
+            "scenes": [
+              "Assets/Scenes/Prototype 1.unity"
+            ],
+            "dependencyType": 0,
             "icon": null
           },
           {
